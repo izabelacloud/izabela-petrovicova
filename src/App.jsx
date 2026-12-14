@@ -3,6 +3,7 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navigation from './components/Navigation';
 import Footer from './components/Footer';
+import ExpeditionHome from './pages/ExpeditionHome';
 import Home from './pages/Home';
 import Work from './pages/Work';
 import Adventures from './pages/Adventures';
@@ -28,7 +29,7 @@ function PageTransition({ children }) {
 }
 
 const routes = [
-  { path: '/', element: Home },
+  { path: '/profile', element: Home },
   { path: '/work', element: Work },
   { path: '/adventures', element: Adventures },
   { path: '/adventures/:category', element: AdventureCategory },
@@ -43,8 +44,12 @@ export default function App() {
   const location = useLocation();
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [location.pathname]);
+    const target = document.getElementById(location.hash.slice(1));
+    if (target && location.pathname === '/') target.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, [location.pathname, location.hash]);
+
+  if (location.pathname === '/') return <ExpeditionHome />;
 
   return (
     <div className="flex min-h-screen flex-col">
