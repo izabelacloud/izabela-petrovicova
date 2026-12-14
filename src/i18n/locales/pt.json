@@ -701,7 +701,6 @@
     "tech": "Tecnologia",
     "peace": "Nunca me senti tão viva, tão presente e tão em paz como nas montanhas. Numa encosta íngreme, o meu mundo cabe numa respiração e no próximo passo.",
     "hope": "Essa calma ajudou-me nos momentos difíceis. Fui mais longe do que imaginava. Adoraria que uma história te levasse lá fora, nem que fosse a um trilho perto de casa.",
-    "shasta": "Sou da Eslováquia. Vi o sol nascer no Kilimanjaro e passei o Ano Novo no Aconcágua. No Shasta voltei antes do Helen Lake e depois pratiquei resgate em avalanche. Em maio de 2025 cheguei sozinha ao cume após 16 horas. Os regressos também fazem parte da história.",
     "race": "Em 2026 corri 44,6 km na Great Ocean Road e as maratonas de Sydney e Melbourne. Em Melbourne fiz o meu recorde de 5:19:56. Completei várias meias maratonas e o meu primeiro triatlo sprint.",
     "water": "O que posso escalar? Onde posso esquiar? O que há debaixo de água? Como PADI Divemaster, dou tanta atenção à última pergunta como às outras.",
     "summary": "Lidero a arquitetura empresarial na Salesforce na Austrália. Trabalho há mais de 16 anos em tecnologia, 13 no ecossistema Salesforce. Na Europa, América do Norte e Ásia-Pacífico trabalhei em estratégia de dados, IA e sistemas de vendas.",
@@ -709,5 +708,15 @@
     "deal": "Processamento mais rápido em três projetos de 1,5 milhões USD cada",
     "users": "Utilizadores dos sistemas de propostas e contratos em mais de 80 países",
     "portfolio": "Carteira de contratos para a qual defini prioridades de produto"
+  },
+  "story": {
+    "title": "A minha história",
+    "roots": "Sou a Izabela, da Eslováquia. Vi o sol nascer no Kilimanjaro e passei o Ano Novo no Aconcágua. Mas a montanha de que mais falo fica na Califórnia.",
+    "tries": "Três tentativas no monte Shasta",
+    "first": "Na primeira vez ficámos abaixo do lago Helen. Treinámos como travar uma queda na neve e voltámos para trás. Esse dia também conta.",
+    "second": "Voltei em cordada. O tempo voltou a impedir a chegada ao cume. Praticámos resgate em avalanches e fendas na própria montanha.",
+    "third": "Voltei sozinha. Já conhecia as encostas inferiores. Após dezasseis horas de subida, de noite e de dia, cheguei finalmente ao cume.",
+    "quote": "Também registo os dias em que voltei para trás. São metade da história.",
+    "question": "Sobre que subida gostaria de saber mais?"
   }
 }

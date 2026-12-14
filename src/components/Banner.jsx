@@ -16,7 +16,7 @@ export default function Banner() {
   );
   const place = locations.find((l) => l.slug === category);
   const titles = {
-    profile: 'site.about',
+    profile: 'story.title',
     work: 'work.title',
     contact: 'contact.sendButton',
     destinations: 'site.world',

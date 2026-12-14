@@ -701,7 +701,6 @@
     "tech": "Tecnología",
     "peace": "Nunca me he sentido tan viva, tan presente y tan en paz como en las montañas. En una pendiente pronunciada, mi mundo cabe en una respiración y el siguiente paso.",
     "hope": "Esa calma me sostuvo en tiempos difíciles. Llegué más lejos de lo que imaginaba. Me encantaría que una historia te animara a salir, aunque fuera a un sendero cerca de casa.",
-    "shasta": "Soy de Eslovaquia. Vi amanecer en el Kilimanjaro y recibí el año en el Aconcagua. En el Shasta primero volví antes de Helen Lake y después practiqué rescate en avalanchas. En mayo de 2025 llegué sola a la cima tras 16 horas. También cuento los días en que di la vuelta.",
     "race": "En 2026 corrí 44,6 km por la Great Ocean Road y los maratones de Sídney y Melbourne. En Melbourne logré mi mejor marca de 5:19:56. También hice varias medias maratones y mi primer triatlón sprint.",
     "water": "¿Qué puedo escalar? ¿Dónde puedo esquiar? ¿Qué hay bajo el agua? Como PADI Divemaster, al viajar me importa tanto la última pregunta como las otras dos.",
     "summary": "Dirijo la arquitectura empresarial de Salesforce en Australia. Llevo más de 16 años en tecnología, 13 en Salesforce y su ecosistema. He trabajado en Europa, Norteamérica y Asia-Pacífico en estrategia de datos, IA y sistemas de ventas.",
@@ -709,5 +708,15 @@
     "deal": "Agilización de operaciones en tres proyectos de 1,5 millones USD cada uno",
     "users": "Usuarios de sistemas de presupuestos y contratos en más de 80 países",
     "portfolio": "Cartera de contratos para la que definí prioridades de producto"
+  },
+  "story": {
+    "title": "Mi historia",
+    "roots": "Soy Izabela, de Eslovaquia. Vi amanecer en el Kilimanjaro y recibí el año en el Aconcagua. Pero la montaña de la que más hablo está en California.",
+    "tries": "Tres intentos en el monte Shasta",
+    "first": "La primera vez nos quedamos por debajo del lago Helen. Practicamos cómo frenar una caída en la nieve y dimos la vuelta. Ese día también cuenta.",
+    "second": "Volví en cordada. El tiempo volvió a impedirnos llegar a la cima. Practicamos rescates en avalanchas y grietas en la propia montaña.",
+    "third": "Volví sola. Ya conocía las laderas inferiores. Tras dieciséis horas de ascenso, de noche y de día, por fin llegué a la cima.",
+    "quote": "También anoto los días en que di la vuelta. Son la mitad de la historia.",
+    "question": "¿De qué ascenso te gustaría saber más?"
   }
 }

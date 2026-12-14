@@ -30,7 +30,7 @@ export default function Navigation({ home = false }) {
       </a>
       <nav id="nav">
         <a href="#/#expeditions">{t('site.exp')}</a>
-        <a href={home ? '#/#about' : '#/profile'}>{t('site.about')}</a>
+        <a href="#/profile">{t('site.about')}</a>
         <Link to="/destinations">{t('nav.worldMap')}</Link>
         <Link to="/work">{t('nav.work')}</Link>
       </nav>

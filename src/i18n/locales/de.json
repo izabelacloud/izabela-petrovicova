@@ -701,7 +701,6 @@
     "tech": "Technologie",
     "peace": "Nirgends fühle ich mich so lebendig, so gegenwärtig und so im Frieden wie in den Bergen. Am steilen Hang besteht meine Welt aus einem Atemzug und dem nächsten Schritt.",
     "hope": "Diese Stille hat mich durch schwere Zeiten getragen. Ich bin weiter gekommen, als ich je dachte. Wenn dich eine Geschichte nach draußen lockt, auch nur auf einen Weg vor der Haustür, freut mich das.",
-    "shasta": "Ich komme aus der Slowakei. Am Kilimandscharo sah ich den Sonnenaufgang, am Aconcagua feierte ich Neujahr. Am Shasta kehrte ich zuerst unterhalb des Helen Lake um, beim zweiten Mal übte ich Lawinenrettung. Im Mai 2025 stand ich nach 16 Stunden allein oben. Auch die Umkehr gehört ins Tourenbuch.",
     "race": "2026 lief ich 44,6 km auf der Great Ocean Road und dann die Marathons in Sydney und Melbourne. In Melbourne lief ich Bestzeit in 5:19:56. Dazu kamen mehrere Halbmarathons und mein erster Sprinttriathlon.",
     "water": "Wohin kann ich steigen, wo Ski fahren und was liegt unter Wasser? Als PADI Divemaster ist mir die letzte Frage bei der Reiseplanung genauso wichtig.",
     "summary": "Ich leite die Unternehmensarchitektur bei Salesforce in Australien. Seit über 16 Jahren arbeite ich in der IT, davon 13 im Salesforce-Umfeld. In Europa, Nordamerika und im asiatisch-pazifischen Raum unterstütze ich Teams bei Datenstrategie, KI und Vertriebssystemen.",
@@ -709,5 +708,15 @@
     "deal": "Schnellere Auftragsbearbeitung in drei Projekten zu je 1,5 Mio. USD",
     "users": "Nutzer der Angebots- und Vertragssysteme in über 80 Ländern",
     "portfolio": "Vertragsvolumen, für das ich Produktprioritäten festlegte"
+  },
+  "story": {
+    "title": "Meine Geschichte",
+    "roots": "Ich bin Izabela und komme aus der Slowakei. Ich habe am Kilimandscharo den Sonnenaufgang erlebt und am Aconcagua Neujahr gefeiert. Am häufigsten erzähle ich aber von einem Berg in Kalifornien.",
+    "tries": "Drei Anläufe am Mount Shasta",
+    "first": "Beim ersten Mal kamen wir bis unterhalb des Helen Lake. Wir übten, einen Sturz im Schnee zu bremsen, und kehrten um. Auch dieser Tag zählt.",
+    "second": "Ich kam in einer Seilschaft zurück. Das Wetter hielt uns erneut vom Gipfel fern. Wir übten die Lawinen- und Spaltenrettung direkt am Berg.",
+    "third": "Diesmal ging ich allein. Die unteren Hänge kannte ich schon. Nach sechzehn Stunden durch die Nacht und in den Tag stand ich endlich oben.",
+    "quote": "Auch die Tage, an denen ich umkehrte, gehören in mein Tourenbuch. Sie erzählen die Hälfte der Geschichte.",
+    "question": "Worüber möchtest du mehr erfahren?"
   }
 }

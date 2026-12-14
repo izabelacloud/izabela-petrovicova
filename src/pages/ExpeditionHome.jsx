@@ -116,29 +116,8 @@ export default function ExpeditionHome() {
             <h2>{t('home.heroEyebrow')} Izabela.</h2>
             <p>{t('site.peace')}</p>
             <p>{t('site.hope')}</p>
-            {i18n.resolvedLanguage === 'en' ? (
-              <>
-                <p>
-                  I’m from Slovakia. I’ve watched the sun rise from Kilimanjaro
-                  and spent New Year’s on Aconcagua. The mountain I keep coming
-                  back to in conversation is one in California that took me
-                  three tries.
-                </p>
-                <p>
-                  On my first trip up Mount Shasta, I turned around below Helen
-                  Lake. A year later, I came home with more avalanche rescue
-                  practice and still no summit. In May 2025, I went back on my
-                  own. Sixteen hours of climbing, through the night and into
-                  daylight, finally took me to the top.
-                </p>
-                <p>
-                  There’s a reason I keep the turnaround days in my climbing
-                  log. They’re half the story.
-                </p>
-              </>
-            ) : (
-              <p>{t('site.shasta')}</p>
-            )}
+            <p>{t('story.roots')}</p>
+            <Link className="cta" to="/profile">{t('story.title')} →</Link>
           </div>
         </section>
         <section id="beyond" className="pad">

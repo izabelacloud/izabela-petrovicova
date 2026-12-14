@@ -584,7 +584,6 @@
     "tech": "In technology",
     "peace": "I’ve never felt more alive, more present or more at peace than I do in the mountains. On a steep slope, my whole world gets small enough to fit into one breath and the next step.",
     "hope": "That quiet has carried me through some of the hardest chapters of my life. I’ve gone further than I once imagined possible. If one of my stories gets you out the door, even for a walk on a trail close to home, I’d love that.",
-    "shasta": "Mount Shasta took me three tries.",
     "race": "In 2026 I ran 44.6 km along the Great Ocean Road, then Sydney and Melbourne. I finished Melbourne in 5:19:56, a personal best. I also ran several half marathons and completed my first sprint triathlon.",
     "water": "When I’m planning a trip, I look for three things. What can I climb? Where can I ski? And what’s under the water? As a PADI Divemaster, I give the last question just as much thought as the first two.",
     "summary": "I lead enterprise architecture at Salesforce in Australia. In over 16 years in technology, including 13 in the Salesforce ecosystem, I’ve worked across Europe, North America and Asia Pacific. I help teams use data and AI in their everyday work and design systems for sales and revenue.",
@@ -592,5 +591,15 @@
     "deal": "Faster deal processing across three $1.5M workstreams",
     "users": "Users of quoting and contract systems in over 80 countries",
     "portfolio": "Value of contracts for which I set product priorities"
+  },
+  "story": {
+    "title": "My story",
+    "roots": "I’m from Slovakia. I’ve watched the sun rise from Kilimanjaro and spent New Year’s on Aconcagua. But ask me which mountain I keep talking about and I’ll take you back to California.",
+    "tries": "Three tries on Mount Shasta",
+    "first": "My first climb ended below Helen Lake. We practised stopping a fall in the snow, then turned back. I still count that day.",
+    "second": "I came back with a rope team. The weather kept us off the summit again. This time we practised avalanche and crevasse rescue on the mountain.",
+    "third": "I went back alone. I knew the lower slopes by then. Sixteen hours of climbing, through the night and into daylight, finally took me to the top.",
+    "quote": "There’s a reason I keep the turnaround days in my climbing log. They’re half the story.",
+    "question": "Which part of a climb would you like to hear more about?"
   }
 }

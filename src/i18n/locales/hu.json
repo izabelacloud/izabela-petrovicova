@@ -701,7 +701,6 @@
     "tech": "A technológia világában",
     "peace": "Sehol sem érzem magam annyira élőnek, jelenlévőnek és békésnek, mint a hegyekben. A meredek lejtőn a világom egy lélegzetvétel és a következő lépés.",
     "hope": "Ez a csend átsegített a legnehezebb időszakokon. Messzebbre jutottam, mint hittem. Örülnék, ha egy történetem téged is kicsalogatna akár csak egy közeli ösvényre.",
-    "shasta": "Szlovákiából származom. Láttam a napfelkeltét a Kilimandzsárón, és az Aconcaguán köszöntöttem az új évet. A Shastán először a Helen-tó alatt fordultam vissza, másodszor lavinamentést gyakoroltam. 2025 májusában 16 óra alatt egyedül értem fel. A visszafordulások is a történet részei.",
     "race": "2026-ban 44,6 km-t futottam a Great Ocean Roadon, majd Sydney-ben és Melbourne-ben maratont. Melbourne-ben 5:19:56-os egyéni csúcsot értem el. Több félmaratont és az első sprinttriatlonomat is teljesítettem.",
     "water": "Utazás előtt mindig azt kérdezem, mit mászhatok meg, hol síelhetek és mit rejt a víz. PADI Divemasterként az utolsó kérdés ugyanúgy érdekel.",
     "summary": "Ausztráliában a Salesforce vállalati architektúráját vezetem. Több mint 16 éve dolgozom a technológiában, ebből 13 éve a Salesforce világában. Európában, Észak-Amerikában és az ázsiai és csendes-óceáni térségben adatokkal, MI-vel és értékesítési rendszerekkel foglalkozom.",
@@ -709,5 +708,15 @@
     "deal": "Gyorsabb ügyletfeldolgozás három 1,5 millió dolláros projektben",
     "users": "Felhasználó több mint 80 ország ajánlat- és szerződéskezelő rendszereiben",
     "portfolio": "Szerződésállomány, amelyhez termékprioritásokat határoztam meg"
+  },
+  "story": {
+    "title": "A történetem",
+    "roots": "Izabela vagyok, Szlovákiából származom. Láttam a napfelkeltét a Kilimandzsárón, az új évet pedig az Aconcaguán köszöntöttem. Mégis egy kaliforniai hegyről mesélek a legtöbbet.",
+    "tries": "Három próbálkozás a Shastán",
+    "first": "Először a Helen-tó alatt álltunk meg. A havon az önfékezést gyakoroltuk, majd visszafordultunk. Ezt a napot is számontartom.",
+    "second": "Kötélpartiban tértem vissza. Az időjárás ismét megállított minket. A hegyen lavina- és hasadékmentést gyakoroltunk.",
+    "third": "Egyedül indultam. Az alsó lejtőket már ismertem. Tizenhat órát másztam éjjel és nappal, mire végre a csúcsra értem.",
+    "quote": "A visszafordulások is bekerülnek a naplómba. Ezek adják a történet felét.",
+    "question": "Melyik mászásról meséljek még?"
   }
 }

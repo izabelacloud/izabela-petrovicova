@@ -701,7 +701,6 @@
     "tech": "Technologies",
     "peace": "Je ne me suis jamais sentie aussi vivante, aussi présente et aussi sereine qu’en montagne. Dans la pente, mon monde tient en un souffle et un pas.",
     "hope": "Ce calme m’a portée dans les moments difficiles. Je suis allée plus loin que je ne l’imaginais. J’aimerais qu’un de mes récits vous donne envie de sortir, même sur un sentier près de chez vous.",
-    "shasta": "Je viens de Slovaquie. J’ai vu le soleil se lever au Kilimandjaro et passé le Nouvel An sur l’Aconcagua. Au Shasta, j’ai fait demi-tour sous Helen Lake puis pratiqué le secours en avalanche. En mai 2025, après 16 heures en solo, j’ai atteint le sommet. Les demi-tours font partie de l’histoire.",
     "race": "En 2026, j’ai couru 44,6 km sur la Great Ocean Road puis les marathons de Sydney et Melbourne. À Melbourne, j’ai battu mon record en 5:19:56. J’ai aussi terminé plusieurs semi-marathons et mon premier triathlon sprint.",
     "water": "Où grimper, où skier et que cache l’eau ? En tant que PADI Divemaster, la dernière question compte autant que les deux autres quand je prépare un voyage.",
     "summary": "Je dirige l’architecture d’entreprise chez Salesforce en Australie. Je travaille depuis plus de 16 ans dans la technologie, dont 13 dans l’écosystème Salesforce. En Europe, Amérique du Nord et Asie-Pacifique, j’accompagne les équipes sur les données, l’IA et les systèmes de vente.",
@@ -709,5 +708,15 @@
     "deal": "Traitement accéléré des ventes dans trois projets de 1,5 million USD chacun",
     "users": "Utilisateurs de systèmes de devis et contrats dans plus de 80 pays",
     "portfolio": "Portefeuille de contrats dont j’ai défini les priorités produit"
+  },
+  "story": {
+    "title": "Mon histoire",
+    "roots": "Je m’appelle Izabela et je viens de Slovaquie. J’ai vu le soleil se lever au Kilimandjaro et passé le Nouvel An sur l’Aconcagua. Pourtant, la montagne dont je parle le plus se trouve en Californie.",
+    "tries": "Trois tentatives au mont Shasta",
+    "first": "La première fois, nous nous sommes arrêtés sous le lac Helen. Nous avons appris à freiner une chute sur la neige avant de faire demi-tour. Cette journée compte aussi.",
+    "second": "Je suis revenue en cordée. La météo nous a encore privés du sommet. Sur place, nous avons travaillé le secours en avalanche et en crevasse.",
+    "third": "Je suis revenue seule. Je connaissais déjà les premières pentes. Après seize heures de montée, de nuit puis de jour, j’ai enfin atteint le sommet.",
+    "quote": "Je garde aussi dans mon carnet les jours où j’ai fait demi-tour. Ils racontent la moitié de l’histoire.",
+    "question": "De quelle ascension aimeriez-vous en savoir plus ?"
   }
 }

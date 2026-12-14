@@ -701,7 +701,6 @@
     "tech": "V technológiách",
     "peace": "Nikde sa necítim taká živá, taká prítomná a pokojná ako v horách. Na strmom svahu sa celý môj svet zmestí do jedného nádychu a ďalšieho kroku.",
     "hope": "To ticho ma prenieslo cez najťažšie obdobia. Dostala som sa ďalej, než som si vedela predstaviť. Poteší ma, ak vás môj príbeh vytiahne von, hoci len na chodník za domom.",
-    "shasta": "Pochádzam zo Slovenska. Zažila som svitanie na Kilimandžáre aj Nový rok na Aconcague. Na Shastu som sa dostala až na tretí pokus. Najprv som sa otočila pod Helen Lake, o rok neskôr som si precvičila lavínovú záchranu. V máji 2025 som po 16 hodinách sama dosiahla vrchol. Aj návraty patria do môjho denníka.",
     "race": "V roku 2026 som zabehla 44,6 km po Great Ocean Road, potom maratóny v Sydney a Melbourne. V Melbourne som si časom 5:19:56 vytvorila osobný rekord. Pridala som niekoľko polmaratónov a prvý šprint triatlon.",
     "water": "Pri plánovaní cesty ma zaujíma, kam môžem vystúpiť, kde sa dá lyžovať a čo je pod hladinou. Ako PADI Divemaster venujem poslednej otázke rovnakú pozornosť.",
     "summary": "V Salesforce v Austrálii vediem podnikovú architektúru. V technológiách pôsobím vyše 16 rokov, z toho 13 v ekosystéme Salesforce. V Európe, Severnej Amerike a Ázii a Tichomorí pomáham tímom využívať dáta a AI a navrhujem predajné systémy.",
@@ -709,5 +708,15 @@
     "deal": "Rýchlejšie spracovanie obchodov v troch projektoch po 1,5 mil. USD",
     "users": "Používateľov systémov ponúk a zmlúv vo vyše 80 krajinách",
     "portfolio": "Hodnota portfólia zmlúv, pre ktoré som určovala priority produktu"
+  },
+  "story": {
+    "title": "Môj príbeh",
+    "roots": "Pochádzam zo Slovenska. Na Kilimandžáre som zažila východ slnka a na Aconcague Nový rok. Keď sa ma však spýtate, o ktorej hore rozprávam najčastejšie, vrátim sa do Kalifornie.",
+    "tries": "Trikrát na Mount Shaste",
+    "first": "Prvý výstup sa skončil pod jazerom Helen Lake. Na snehu sme trénovali brzdenie pádu a potom sme sa otočili. Aj ten deň sa počíta.",
+    "second": "Vrátila som sa v lanovom družstve. Počasie nás opäť nepustilo na vrchol. Priamo na hore sme nacvičovali záchranu z lavíny aj z ľadovcovej trhliny.",
+    "third": "Tentoraz som išla sama. Spodné svahy som už poznala. Po šestnástich hodinách výstupu cez noc až do dňa som konečne stála na vrchole.",
+    "quote": "Aj dni, keď som sa otočila, patria do môjho denníka. Tvoria polovicu príbehu.",
+    "question": "Čo by ste sa chceli dozvedieť o mojich výstupoch?"
   }
 }
