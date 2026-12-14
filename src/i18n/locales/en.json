@@ -1,14 +1,14 @@
 {
   "nav": {
     "home": "Home",
-    "work": "Experience",
+    "work": "Résumé",
     "leadership": "Leadership",
     "adventures": "Adventures",
     "worldMap": "World Map",
     "about": "About",
     "fieldNotes": "Field Notes",
     "contact": "Contact",
-    "now": "Now"
+    "now": "Roadmap"
   },
   "common": {
     "exploreArrow": "Explore →",
@@ -101,7 +101,7 @@
     "mountainsSubtitle": "6 of 7 continents climbed.",
     "divingSubtitle": "PADI Divemaster. 6 of 7 continents dived.",
     "skiingSubtitle": "4 of 7 continents skied.",
-    "empty": "[VERIFY: add expeditions for this category]",
+    "empty": "More stories to come. Explore the climbing log and world map in the meantime.",
     "divingCertsHeading": "Certifications",
     "summitted": "Summitted",
     "reached": "Reached",
@@ -148,10 +148,10 @@
   },
   "work": {
     "eyebrow": "Work",
-    "title": "Enterprise Architecture and Leadership",
+    "title": "Technical Architecture Director",
     "subtitle": "A selection of the problems I've been trusted to solve. Client and implementation details are anonymized or generalized to respect confidentiality.",
     "clientsHeading": "Clients I've worked with",
-    "executiveSummaryHeading": "Executive summary",
+    "executiveSummaryHeading": "Selected results",
     "experienceHeading": "Experience",
     "certificationsHeading": "Certifications"
   },
@@ -178,7 +178,7 @@
     "sendingButton": "Sending...",
     "removeButton": "Remove",
     "successMessage": "Your email was sent! I'll get back to you soon.",
-    "errorMessage": "Something went wrong sending your message. Please try again or email me directly.",
+    "errorMessage": "Your message could not be sent. Please try again later.",
     "nameRequired": "Name is required.",
     "emailRequired": "Email is required.",
     "emailInvalid": "Please enter a valid email address.",

@@ -9,6 +9,7 @@ const links = [
   { to: '/work', key: 'work' },
   { to: '/adventures', key: 'adventures' },
   { to: '/destinations', key: 'worldMap' },
+  { to: '/now', key: 'now' },
   { to: '/contact', key: 'contact' },
 ];
 
@@ -45,7 +46,7 @@ export default function Navigation() {
     <header className="sticky top-0 z-50 border-b border-black/5 bg-surface/80 backdrop-blur-md dark:border-white/10 dark:bg-surface-dark/80">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <NavLink to="/" className="font-display text-xl font-semibold tracking-tight">
-          <span className="gradient-text">{t('common.fullName')}</span>
+          <span className="text-ink dark:text-warm">{t('common.fullName')}</span>
         </NavLink>
 
         <ul className="hidden items-center gap-1 lg:flex">
@@ -54,9 +55,9 @@ export default function Navigation() {
               <NavLink
                 to={link.to}
                 className={({ isActive }) =>
-                  `rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
+                  `rounded-full px-2 py-2 text-sm font-semibold transition-colors ${
                     isActive
-                      ? 'bg-accent text-warm'
+                      ? 'bg-accent text-ink'
                       : 'text-ink/70 hover:bg-accent/10 hover:text-ink dark:text-stone dark:hover:text-warm'
                   }`
                 }
@@ -117,7 +118,7 @@ export default function Navigation() {
                 onClick={() => setOpen(false)}
                 className={({ isActive }) =>
                   `block rounded-lg px-3 py-2 text-sm font-semibold ${
-                    isActive ? 'bg-accent text-warm' : 'text-ink/70 dark:text-stone'
+                    isActive ? 'bg-accent text-ink' : 'text-ink/70 dark:text-stone'
                   }`
                 }
               >

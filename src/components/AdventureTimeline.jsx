@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 
@@ -22,7 +23,7 @@ export default function AdventureTimeline({ items }) {
           />
           <p className="text-xs font-semibold uppercase tracking-wide text-muted">{item.date}</p>
           <h3 className="mt-1 font-display text-lg font-medium">
-            {t(`expeditions.items.${item.slug}.title`, { defaultValue: item.title })}
+            <Link className="underline underline-offset-4" to={'/adventures/'+item.category+'/'+item.slug}>{t(`expeditions.items.${item.slug}.title`, { defaultValue: item.title })}</Link>
           </h3>
           <div className="mt-0.5 flex flex-wrap items-center gap-2 text-sm">
             <span className="font-semibold text-accent">

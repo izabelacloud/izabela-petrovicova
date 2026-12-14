@@ -4,22 +4,42 @@ import SectionHeading from '../components/SectionHeading';
 import AdventureTimeline from '../components/AdventureTimeline';
 import MountainsMap from '../components/MountainsMap';
 import expeditions from '../data/expeditions';
+import { atlas, dateLabel } from '../data/atlas';
 import divingCerts from '../data/divingCerts';
 import { parseFirstDate } from '../utils/helpers';
-import { MountainIcon, DivingIcon, SkiingIcon } from '../components/AdventureIcons';
+import {
+  MountainIcon,
+  DivingIcon,
+  SkiingIcon,
+} from '../components/AdventureIcons';
 
 const meta = {
-  mountains: { labelKey: 'mountainsLabel', subtitleKey: 'mountainsSubtitle', Icon: MountainIcon },
-  diving: { labelKey: 'divingLabel', subtitleKey: 'divingSubtitle', Icon: DivingIcon },
-  skiing: { labelKey: 'skiingLabel', subtitleKey: 'skiingSubtitle', Icon: SkiingIcon },
+  mountains: {
+    labelKey: 'mountainsLabel',
+    subtitleKey: 'mountainsSubtitle',
+    Icon: MountainIcon,
+  },
+  diving: {
+    labelKey: 'divingLabel',
+    subtitleKey: 'divingSubtitle',
+    Icon: DivingIcon,
+  },
+  skiing: {
+    labelKey: 'skiingLabel',
+    subtitleKey: 'skiingSubtitle',
+    Icon: SkiingIcon,
+  },
 };
 
 // Only the placeholder stub rows (one per unstarted category) have these fields
 // left as literal "[VERIFY ...]" markers; real entries always have a real title/date.
 function isPlaceholderStub(expedition) {
-  return [expedition.slug, expedition.title, expedition.date, expedition.moment].some(
-    (value) => typeof value === 'string' && value.includes('[VERIFY')
-  );
+  return [
+    expedition.slug,
+    expedition.title,
+    expedition.date,
+    expedition.moment,
+  ].some((value) => typeof value === 'string' && value.includes('[VERIFY'));
 }
 
 export default function AdventureCategory() {
@@ -29,13 +49,17 @@ export default function AdventureCategory() {
   const items = expeditions
     .filter((e) => e.category === category && !isPlaceholderStub(e))
     .map((e) => ({ ...e, achievement: e.moment }))
-    .sort((a, b) => (parseFirstDate(b.date) ?? 0) - (parseFirstDate(a.date) ?? 0));
+    .sort(
+      (a, b) => (parseFirstDate(b.date) ?? 0) - (parseFirstDate(a.date) ?? 0),
+    );
 
   if (!info) {
     return (
       <div className="py-10">
         <p>{t('common.categoryNotFound')}</p>
-        <Link to="/adventures" className="text-accent hover:underline">{t('common.backToAdventures')}</Link>
+        <Link to="/adventures" className="text-accent hover:underline">
+          {t('common.backToAdventures')}
+        </Link>
       </div>
     );
   }
@@ -58,7 +82,9 @@ export default function AdventureCategory() {
 
       {category === 'diving' && (
         <div>
-          <h2 className="font-display text-xl font-medium">{t('adventureCategory.divingCertsHeading')}</h2>
+          <h2 className="font-display text-xl font-medium">
+            {t('adventureCategory.divingCertsHeading')}
+          </h2>
           <ul className="mt-4 flex flex-wrap gap-2">
             {divingCerts.map((cert) => (
               <li
@@ -72,7 +98,27 @@ export default function AdventureCategory() {
         </div>
       )}
 
-      {items.length > 0 ? (
+      {category === 'diving' ? (
+        <section>
+          <h2 className="font-display text-2xl">Dive log</h2>
+          <Link to="/destinations?activity=Diving" className="underline">
+            Explore dives on the map
+          </Link>
+          <ul className="divide-y divide-stone/40 my-6">
+            {atlas
+              .filter((a) => a.kind === 'Diving')
+              .map((a) => (
+                <li key={a.id} className="py-3">
+                  <strong>{a.title}</strong>
+                  <p>
+                    {a.dates.map(dateLabel).join(', ')}
+                    {a.depth ? ' · ' + a.depth + ' m' : ''}
+                  </p>
+                </li>
+              ))}
+          </ul>
+        </section>
+      ) : items.length > 0 ? (
         <>
           {category === 'mountains' && <MountainsMap items={items} />}
           <AdventureTimeline items={items} />
@@ -81,7 +127,10 @@ export default function AdventureCategory() {
         <p className="text-muted">{t('adventureCategory.empty')}</p>
       )}
 
-      <Link to="/adventures" className="inline-block text-sm font-semibold text-accent hover:underline">
+      <Link
+        to="/adventures"
+        className="inline-block text-sm font-semibold text-accent hover:underline"
+      >
         {t('common.backToAdventures')}
       </Link>
     </div>

@@ -7,7 +7,6 @@ const social = {
   spotify: 'https://open.spotify.com/user/12128747842',
   youtube: 'https://www.youtube.com/@izabelapetrovicova436',
   trailblazer: 'https://trailblazer.me/id/ipetrovicova',
-  email: 'i.petrovicova@gmail.com',
 };
 
 export default social;

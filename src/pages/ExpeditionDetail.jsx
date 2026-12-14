@@ -1,3 +1,4 @@
+import { Facts, Relief } from '../components/ClimbJourney';
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SectionHeading from '../components/SectionHeading';
@@ -32,7 +33,14 @@ export default function ExpeditionDetail() {
         }
       />
 
-      <div className="grid gap-8 sm:grid-cols-2">
+      {expedition.terrain && <div className="grid items-center gap-6 md:grid-cols-2">
+ <Relief item={expedition}/>
+ <div><Facts item={expedition}/>
+ {expedition.team && !expedition.team.includes('[VERIFY') && <p className="font-semibold">{expedition.team}</p>}
+ <ul className="list-disc pl-5 mt-3 space-y-1">{expedition.conditions.map(c=><li key={c}>{c}</li>)}</ul>
+ <Link className="inline-block underline mt-5" to={'/?climb='+slug+'#expeditions'}>Return to this climb on the timeline</Link>
+ </div></div>}
+ <div className="grid gap-8 sm:grid-cols-2">
         <div>
           <h2 className="font-display text-xl font-medium">{t('expeditionDetail.why')}</h2>
           <p className="mt-2 text-ink/70 dark:text-stone">{tx('why')}</p>

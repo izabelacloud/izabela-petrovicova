@@ -1,0 +1,111 @@
+.expeditionHome .journey {
+  display: grid;
+  grid-template-columns: 31% minmax(0, 1fr);
+  gap: 5vw;
+  align-items: start;
+}
+.chooser {
+  display: flex;
+  gap: 14px;
+  height: clamp(475px, 65vh, 670px);
+  position: sticky;
+  top: 2rem;
+}
+.chooser input {
+  writing-mode: vertical-lr;
+  direction: ltr;
+  accent-color: #b55225;
+  width: 26px;
+  cursor: grab;
+}
+.dates {
+  overflow-y: auto;
+  position: relative;
+  flex: 1;
+  scrollbar-width: thin;
+}
+.expeditionHome .dates button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border-bottom: 1px solid #cad4dc;
+  padding: 17px 12px;
+  font-weight: bold;
+  font-size: 1.07rem;
+}
+.dates button span {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+.expeditionHome .dates button:hover {
+  background: #edf2f5;
+}
+.expeditionHome .dates button[aria-current] {
+  background: #101d2c;
+  color: white;
+}
+.dates button[aria-current] span {
+  color: #ffb47c;
+}
+.expeditionHome .stage h3 {
+  font-size: clamp(2rem, 4vw, 4.1rem);
+}
+.stage > a {
+  font-weight: bold;
+  border-bottom: 2px solid var(--sun);
+  padding-bottom: 4px;
+}
+.facts {
+  margin: 12px 0 18px;
+}
+.facts p,
+.expeditionHome .facts p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+.relief {
+  background: linear-gradient(#0c192a, #21394d);
+  color: #e5edf2;
+  margin: 0;
+  overflow: hidden;
+}
+.relief canvas {
+  width: 100%;
+  display: block;
+}
+.relief figcaption {
+  padding: 6px 14px 14px;
+  font:
+    0.8rem/1.5 Arial,
+    sans-serif;
+}
+.relief figcaption a,
+.expeditionHome .relief figcaption a {
+  text-decoration: underline;
+}
+@media (max-width: 740px) {
+  .expeditionHome .journey {
+    display: block;
+  }
+  .chooser {
+    height: 178px;
+    position: relative;
+    top: 0;
+    margin-bottom: 24px;
+  }
+  .expeditionHome .dates button {
+    padding: 10px;
+    font-size: 1rem;
+  }
+  .expeditionHome .dates button span {
+    margin-bottom: 3px;
+  }
+  .expeditionHome .stage p {
+    font-size: 1rem;
+  }
+}

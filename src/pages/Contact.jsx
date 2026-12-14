@@ -12,7 +12,7 @@ const SHOW_ATTACHMENTS = false;
 const SHOW_CALENDLY = false;
 const CALENDLY_URL = 'https://calendly.com/izabelapetrovicova';
 
-export default function Contact() {
+export default function Contact({embedded=false}) {
   const { t } = useTranslation();
   const [formState, setFormState] = useState(initialState);
   const [errors, setErrors] = useState({});
@@ -72,6 +72,7 @@ export default function Contact() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    if(!WEB3FORMS_ACCESS_KEY){setStatus('preview');return;}
     setStatus('sending');
     try {
       const data = new FormData();
@@ -88,7 +89,7 @@ export default function Contact() {
         body: data,
       });
       const result = await response.json();
-      if (result.success) {
+      if (response.ok && result.success) {
         setStatus('success');
         setFormState(initialState);
         setFiles([]);
@@ -108,7 +109,7 @@ export default function Contact() {
 
   return (
     <section>
-      <PageHeading title={t('contact.title')} subtitle={t('contact.subtitle')} />
+      {!embedded && <PageHeading title={t('contact.title')} subtitle={t('contact.subtitle')} />}
 
       <form onSubmit={handleSubmit} noValidate className="max-w-lg space-y-5">
         {fields.map((field) => (
@@ -199,14 +200,15 @@ export default function Contact() {
         <button
           type="submit"
           disabled={status === 'sending'}
-          className="rounded-full bg-accent px-6 py-2.5 font-bold text-warm shadow-sm transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60"
+          className="rounded-full bg-accent px-6 py-2.5 font-bold text-ink shadow-sm transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60"
         >
           {status === 'sending' ? t('contact.sendingButton') : t('contact.sendButton')}
         </button>
 
+        <div role="status">{status==='preview' && <p>Message delivery is unavailable in this preview. Your message has not been sent.</p>}</div>
         <AnimatePresence>
           {status === 'success' && (
-            <motion.p
+            <motion.p role="status"
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
@@ -216,7 +218,7 @@ export default function Contact() {
             </motion.p>
           )}
           {status === 'error' && (
-            <motion.p
+            <motion.p role="status"
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}

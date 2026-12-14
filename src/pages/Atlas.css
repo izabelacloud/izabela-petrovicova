@@ -1,0 +1,181 @@
+.atlas {
+  font:
+    1rem/1.55 Arial,
+    sans-serif;
+  --accent: #ffae70;
+}
+.atlas h1,
+.resume h1,
+.roadmap h1 {
+  font:
+    700 clamp(3rem, 6vw, 5.5rem) / 1 Barlow,
+    sans-serif;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+.atlas h2,
+.resume h2,
+.roadmap h2 {
+  font:
+    700 2.15rem/1.05 Barlow,
+    sans-serif;
+  text-transform: uppercase;
+  margin: 36px 0 18px;
+}
+.atlas button,
+.yearLine select,
+.mapTools input,
+.globeToggle {
+  padding: 9px 13px;
+  border: 1px solid #8b939b;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.atlas button:is(:hover, [aria-pressed='true']),
+.atlas .globeToggle {
+  background: #13283b;
+  color: white;
+}
+.atlas button:disabled {
+  opacity: 0.45;
+}
+.mapTools,
+.yearLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+.mapTools input {
+  flex: 1;
+  min-width: 180px;
+  cursor: text;
+}
+.mapTools i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 7px;
+  box-shadow: 0 0 0 1px #8a9399;
+}
+.yearLine input {
+  flex: 1;
+  min-width: 80px;
+  accent-color: #b55323;
+}
+.yearLine option {
+  color: #102335;
+  background: white;
+}
+.mapLayout {
+  display: grid;
+  grid-template-columns: 2.15fr 1fr;
+  color: white;
+  background: #0c192a;
+  scroll-margin-top: 90px;
+}
+.mapPanel {
+  align-self: center;
+  padding: 10px;
+  min-width: 0;
+}
+.mapPanel svg {
+  width: 100%;
+  overflow: hidden;
+}
+.mapPanel g {
+  cursor: pointer;
+}
+.mapPanel g:focus circle {
+  stroke: white;
+}
+.mapPanel .mapTools {
+  margin: 6px;
+  font-size: 0.85rem;
+}
+.atlasPreview {
+  background: #1c3449;
+  overflow: auto;
+  max-height: 540px;
+}
+.atlasPreview > div {
+  padding: 22px;
+}
+.atlasPreview h2 {
+  margin: 10px 0 12px;
+  font-size: 1.85rem;
+}
+.atlasPreview span {
+  color: var(--accent);
+}
+.atlasPreview p,
+.mapNote {
+  margin: 12px 0;
+  font-size: 0.93rem;
+}
+.atlasPreview a,
+.mapNote a,
+.countryList a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.atlasArt {
+  width: 100%;
+  background: #13283b;
+}
+.logList,
+.countryList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 8px;
+}
+.logList {
+  max-height: 360px;
+  overflow: auto;
+}
+.logList button {
+  text-align: left;
+}
+.logList small {
+  display: block;
+  opacity: 0.84;
+}
+.countryList a {
+  border-bottom: 1px solid #8997a455;
+  padding: 6px 0;
+}
+.globeToggle {
+  margin: 28px 0;
+}
+@media (max-width: 780px) {
+  .mapLayout {
+    grid-template-columns: 1fr;
+  }
+  .atlasPreview {
+    max-height: none;
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    align-items: center;
+  }
+  .atlasPreview > div {
+    padding: 12px;
+  }
+  .atlasPreview h2 {
+    font-size: 1.45rem;
+  }
+  .atlasPreview .relief figcaption {
+    font-size: 0.75rem;
+    padding: 6px;
+  }
+  .mapTools button {
+    font-size: 0.875rem;
+  }
+  .atlas .yearLine > * {
+    padding: 5px;
+  }
+  .mapPanel .mapTools {
+    font-size: 0.78rem;
+  }
+}

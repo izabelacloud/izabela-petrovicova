@@ -37,6 +37,7 @@ const routes = [
   { path: '/destinations', element: WorldMapPage },
   { path: '/destinations/:slug', element: DestinationDetail },
   { path: '/now', element: Now },
+  { path: '/roadmap', element: Now },
   { path: '/contact', element: Contact },
 ];
 

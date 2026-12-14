@@ -1,3 +1,4 @@
+import additions from "./extraCountries.json";
 // Countries and cities sourced from Izabela's own flight-tracker spreadsheet.
 // Coordinates are the real-world position of the primary city visited in each country,
 // used to place a single marker per country on the map.
@@ -59,4 +60,4 @@ const locations = [
   { slug: 'vietnam', country: 'Vietnam', coordinates: [105.8342, 21.0278], timezone: 'Asia/Ho_Chi_Minh', cities: ['Da Nang', 'Hanoi', 'Ho Chi Minh City'], yearsVisited: [2011, 2016] },
 ];
 
-export default locations;
+export default [...locations,...additions];

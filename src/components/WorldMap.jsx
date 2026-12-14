@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { geoOrthographic, geoPath, geoGraticule10, geoDistance, geoCircle } from 'd3-geo';
 import { feature } from 'topojson-client';
+import {transit} from '../data/atlas';
 import locations from '../data/locations';
 import worldTopology from 'world-atlas/countries-110m.json';
 
@@ -53,7 +54,7 @@ export default function WorldMap() {
   const [zoom, setZoom] = useState(1);
   const [rotation, setRotation] = useState([0, -20, 0]);
   const [now, setNow] = useState(() => new Date());
-  const spinning = useRef(true);
+  const spinning = useRef(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   const dragRef = useRef(null);
   const rotationRef = useRef(rotation);
   rotationRef.current = rotation;
@@ -111,7 +112,7 @@ export default function WorldMap() {
     []
   );
 
-  const visibleMarkers = locations
+  const visibleMarkers = locations.filter(l=>!transit.has(l.country))
     .map((loc) => ({
       loc,
       visible: geoDistance(center, loc.coordinates) < Math.PI / 2,
@@ -121,6 +122,7 @@ export default function WorldMap() {
 
   function handlePointerDown(e) {
     spinning.current = false;
+    if(e.target.tagName==='circle')return;
     dragRef.current = { x: e.clientX, y: e.clientY, rotation };
     e.currentTarget.setPointerCapture(e.pointerId);
   }
