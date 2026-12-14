@@ -17,7 +17,7 @@ try {
   const paths = [
     '/',
     '/profile',
-    '/work',
+
     '/contact',
     '/destinations',
     '/adventures',
@@ -53,6 +53,9 @@ try {
           )?.[0],
       );
       assert(html.includes('<h1'), path);
+      assert.equal(html.split('class="language"').length, 2, path);
+      assert(!html.includes('href="/work"'), path);
+      assert(html.includes('YouTube'), path);
       assert(html.includes('lang="' + code + '"'), code);
     }
     i18n.t = original;

@@ -1,3 +1,4 @@
+import TrailRail from './TrailRail';
 import { date, field } from '../i18n/format';
 import { useTranslation } from 'react-i18next';
 import { useLayoutEffect, lazy, Suspense, useRef, useState } from 'react';
@@ -73,11 +74,6 @@ function TerrainView({ item }) {
 }
 const recent = [...chronological].reverse();
 const last = chronological.length - 1;
-const nodes = chronological.map((e, i) => [
-  32 + 17 * Math.sin(i * 1.32) + 7 * Math.cos(i * 2.7),
-  12 + (i / last) * 476,
-]);
-const trail = nodes.map((pair) => pair.join(',')).join(' ');
 const year = (e) => e.date.split(' to ')[0].slice(-4);
 function scrollToEntry(element, i) {
   const span = element.offsetHeight - element.firstElementChild.offsetHeight;
@@ -99,7 +95,7 @@ export default function ClimbJourney({ stories }) {
   const [index, setIndex] = useState(0);
   const section = useRef(null);
   const item = climbs[index];
-  const position = nodes[index];
+
   useLayoutEffect(() => {
     const root = section.current;
     let pending = 0;
@@ -175,61 +171,15 @@ export default function ClimbJourney({ stories }) {
           <a href="#/#journey-end">{t('site.skip')}</a>
         </div>
         <div className="journeyBody">
-          <div className="trailRail">
-            <span>{year(climbs[0])}</span>
-            <div>
-              <svg
-                viewBox="0 0 66 500"
-                preserveAspectRatio="none"
-                aria-hidden="true"
-              >
-                <polyline
-                  points={trail}
-                  stroke="#ffffff70"
-                  strokeDasharray="4 5"
-                  strokeWidth="2"
-                  fill="none"
-                />
-                <polyline
-                  points={nodes
-                    .slice(0, index + 1)
-                    .map((pair) => pair.join(','))
-                    .join(' ')}
-                  stroke="#ffae70"
-                  strokeWidth="2.6"
-                  fill="none"
-                />
-                {nodes.map(([x, y], i) => (
-                  <circle
-                    key={i}
-                    cx={x}
-                    cy={y}
-                    r={i === index ? 6 : 3.1}
-                    fill={i <= index ? '#ffae70' : 'white'}
-                  />
-                ))}
-              </svg>
-              <span
-                className="currentStop"
-                style={{
-                  top: position[1] / 5 + '%',
-                  left: (position[0] / 66) * 100 + '%',
-                }}
-              />
-              <input
-                type="range"
-                min="0"
-                max={last}
-                step="1"
-                value={index}
-                aria-label={t('site.timeline')}
-                aria-orientation="vertical"
-                aria-valuetext={dates(item) + ' ' + shortName(item)}
-                onChange={(e) => pick(+e.target.value)}
-              />
-            </div>
-            <span>{year(climbs[last])}</span>
-          </div>
+          <TrailRail
+            count={climbs.length}
+            index={index}
+            pick={pick}
+            start={year(climbs[0])}
+            end={year(climbs[last])}
+            label={t('site.timeline')}
+            value={dates(item) + ' ' + shortName(item)}
+          />
           <div className="journeyText" aria-live="polite">
             <div className="where">
               {field(item, 'location')} · {item.elevation}

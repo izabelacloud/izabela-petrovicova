@@ -1,21 +1,21 @@
-import { country, title, field, note, date } from '../i18n/format';
+import { country, title, note, date } from '../i18n/format';
 import { useTranslation } from 'react-i18next';
-import { useMemo, useState, useRef } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { useState, useRef } from 'react';
+import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { geoEqualEarth, geoPath, geoGraticule10 } from 'd3-geo';
 import { feature } from 'topojson-client';
 import topology from 'world-atlas/countries-110m.json';
-import WorldMap from '../components/WorldMap';
+import Navigation from '../components/Navigation';
 import { Relief } from '../components/ClimbJourney';
-import locations from '../data/locations';
-import { atlas, dateLabel } from '../data/atlas';
+import { sports, photoUrl } from '../data/sports';
+import { atlas } from '../data/atlas';
 import './Atlas.css';
 
 const colours = {
-  Countries: '#ffb47c',
-  Climbing: '#fff',
-  Diving: '#4cdbec',
-  Running: '#ff7897',
+  Climbing: '#ffb275',
+  Diving: '#55e5e0',
+  Running: '#ff8199',
+  Skiing: '#c5beff',
 };
 const projection = geoEqualEarth().fitExtent(
   [
@@ -25,515 +25,355 @@ const projection = geoEqualEarth().fitExtent(
   { type: 'Sphere' },
 );
 const path = geoPath(projection);
-const land = feature(topology, topology.objects.countries).features;
+const land = feature(topology, topology.objects.countries).features.map(
+  (c) => ({ ...c, outline: path(c) }),
+);
 const grid = path(geoGraticule10());
-const years = [
-  ...new Set(atlas.flatMap((a) => a.dates.map((d) => d.slice(0, 4)))),
-].sort();
-
-const countries = [...locations];
-const places = atlas.map((e) => ({ ...e, xy: projection(e.coordinates) }));
-
 const countryName = (name) =>
   ({ USA: 'United States of America', 'North Macedonia': 'Macedonia' })[name] ||
   name;
-function Silhouette({ item }) {
-  const dive = item.kind === 'Diving',
-    run = item.kind === 'Running';
-  const shape = land.find(
-    (c) => c.properties.name === countryName(item.country),
-  );
-  return (
-    <svg viewBox="0 0 320 120" aria-hidden="true" className="atlasArt">
-      <circle cx="240" cy="43" r="28" fill={colours[item.kind]} />
-      {dive ? (
-        <>
-          <path
-            fill="#2b647b"
-            d="M0 38 Q40 24 80 38 T160 38T240 38T320 38V120H0Z"
-          />
-          <path
-            fill="#0e2335"
-            d="M60 77q54-46 103-16l32-16-6 30-26-6q-30 24-103 8M118 52l13-17 6 20M0 116l40-17 44 14 98-7 60-18 30 8 48-19v45H0"
-          />
-          <g fill="none" stroke="#bcecf1">
-            <circle cx="55" cy="64" r="4" />
-            <circle cx="44" cy="52" r="3" />
-          </g>
-        </>
-      ) : run ? (
-        <>
-          <path
-            fill="#385366"
-            d="M0 87L55 52 112 83 184 45 250 83 320 56V120H0Z"
-          />
-          <path fill="#0c1e30" d="M0 98 Q130 82 320 97V120H0Z" />
-          <g
-            stroke="#ffd2a5"
-            fill="none"
-            strokeWidth="6"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M168 37l-16 27 18 8 9 22M152 64l-15 21-23-6M144 53l13-16 20 19 12-10" />
-            <circle fill="#ffd2a5" cx="174" cy="25" r="5" />
-          </g>
-        </>
-      ) : shape ? (
-        <path
-          fill="#9ebdcc"
-          d={geoPath(
-            geoEqualEarth().fitExtent(
-              [
-                [22, 10],
-                [290, 110],
-              ],
-              shape,
-            ),
-          )(shape)}
-        />
-      ) : (
-        <path
-          fill="#638499"
-          d="M0 110 68 55 90 79 150 34 222 95 258 65 320 110Z"
-        />
-      )}
-    </svg>
-  );
-}
 
-function Preview({ item, year }) {
+const countries = atlas
+  .filter((e) => e.kind === 'Countries')
+  .map((l) => ({ ...l, xy: projection(l.coordinates) }));
+const visited = new Map(countries.map((l) => [countryName(l.country), l]));
+const activities = [
+  ...atlas.filter((e) => e.terrain).reverse(),
+  ...Object.values(sports).flat(),
+].map((e) => ({ ...e, xy: projection(e.coordinates) }));
+const tiny = countries.filter(
+  (l) => !land.some((c) => c.properties.name === countryName(l.country)),
+);
+const key = (k) => (k === 'Skiing' ? 'adventures.skiingLabel' : 'site.' + k);
+
+function Deck({ items, selected, choose }) {
   const { t } = useTranslation();
-  const loc = locations.find((l) => l.country === item.country);
+  if (!selected) return null;
+  const pos = items.indexOf(selected);
+  const route = selected.terrain
+    ? '/adventures/mountains/' + selected.slug
+    : '/adventures/' + selected.kind.toLowerCase() + '?entry=' + selected.id;
   return (
-    <aside className="atlasPreview" aria-live="polite">
-      {item.terrain ? (
-        <Relief item={item} compact />
+    <section className="deck" aria-live="polite">
+      {selected.terrain ? (
+        <Relief item={selected} compact />
       ) : (
-        <Silhouette item={item} />
+        <img src={photoUrl(selected.photo)} alt="" />
       )}
-      <div>
-        <span>
-          {item.kind === 'Countries'
-            ? t('site.visits')
-            : t('site.' + item.kind) + ' · ' + country(item.country)}
-        </span>
-        <h2>{title(item)}</h2>
+      <div className="deckCopy">
+        <small style={{ color: colours[selected.kind] }}>
+          {t(key(selected.kind))} · {country(selected.country)}
+        </small>
+        <h2>
+          <Link to={route}>{title(selected)} →</Link>
+        </h2>
         <p>
-          {(item.date && date(item.date)) ||
-            item.dates
-              .filter((d) => year === 'All years' || d.startsWith(year))
-              .map(dateLabel)
-              .join(' · ') ||
-            t('site.undated')}
+          {[
+            selected.date
+              ? date(selected.date)
+              : selected.dates.map(date).join(' · '),
+            selected.elevation,
+            selected.distance,
+            selected.depth ? t('site.depth') + ' ' + selected.depth + ' m' : '',
+            note(selected.note),
+          ]
+            .filter(Boolean)
+            .join(' · ')}
         </p>
-        {item.terrain && (
-          <>
-            <p>
-              {item.elevation} ·{' '}
-              {item.summitted
-                ? item.summitDate
-                  ? t('adventureCategory.reached') + ' ' + date(item.summitDate)
-                  : t('adventureCategory.reached')
-                : t('site.turn')}
-            </p>
-            <p>{field(item, 'moment')}</p>
-          </>
-        )}
-        {item.depth && (
-          <p>
-            {t('site.depth')} · {item.depth} m
-          </p>
-        )}
-        {item.note && <p>{note(item.note)}</p>}
-        {item.terrain ? (
-          <Link to={'/adventures/mountains/' + item.slug}>
-            {t('site.read')}
-          </Link>
-        ) : loc ? (
-          <Link to={'/destinations/' + loc.slug}>{country(loc.country)} →</Link>
-        ) : null}
       </div>
-    </aside>
+      {items.length > 1 && (
+        <div className="stack">
+          <button
+            aria-label={t('site.previous')}
+            onClick={() =>
+              choose(items[(pos + items.length - 1) % items.length])
+            }
+          >
+            ←
+          </button>
+          <span>
+            {pos + 1} / {items.length}
+          </span>
+          <button
+            aria-label={t('site.next')}
+            onClick={() => choose(items[(pos + 1) % items.length])}
+          >
+            →
+          </button>
+        </div>
+      )}
+    </section>
   );
 }
 
 export default function WorldMapPage() {
   const { t, i18n } = useTranslation();
-  const yearName = (y) =>
-    y === 'All years'
-      ? t('site.years')
-      : y === 'Undated'
-        ? t('site.undated')
-        : y;
-  const lang = i18n.resolvedLanguage;
-  const [newest, setNewest] = useState(true);
-  const allYears = [
-    'All years',
-    ...(newest ? [...years].reverse() : years),
-    'Undated',
-  ];
   const [params] = useSearchParams();
-  const drag = useRef(null);
+  const slug = useLocation().pathname.split('/')[2];
+  const initial = activities.find((a) => String(a.id) === params.get('entry'));
   const [filter, setFilter] = useState(
-      Object.hasOwn(colours, params.get('activity'))
-        ? params.get('activity')
-        : 'All',
-    ),
-    [year, setYear] = useState('All years'),
-    [query, setQuery] = useState(''),
-    [choice, setChoice] = useState(null),
-    [zoom, setZoom] = useState(1),
-    [center, setCenter] = useState([500, 267]),
-    [globe, setGlobe] = useState(false);
-  const filtered = useMemo(
-    () =>
-      places
-        .filter(
-          (a) =>
-            (filter === 'All' || filter === a.kind) &&
-            (year === 'All years' ||
-              (year === 'Undated'
-                ? !a.dates.length
-                : a.dates.some((d) => d.startsWith(year)))) &&
-            [
-              title(a),
-              a.title,
-              country(a.country),
-              a.country,
-              a.subtitle,
-              i18n.getFixedT(lang)('site.' + a.kind),
-            ]
-              .join(' ')
-              .toLowerCase()
-              .includes(query.toLowerCase().trim()),
-        )
-        .sort((a, b) =>
-          !a.dates.length || !b.dates.length
-            ? b.dates.length - a.dates.length
-            : newest
-              ? b.dates.at(-1).localeCompare(a.dates.at(-1))
-              : a.dates[0].localeCompare(b.dates[0]),
-        ),
-    [filter, year, query, lang, i18n, newest],
+    Object.hasOwn(colours, params.get('activity'))
+      ? params.get('activity')
+      : 'All',
   );
-  const selected = filtered.find((e) => e.id === choice) || filtered[0];
-  const visited = new Map(
-    filtered
-      .filter((x) => x.kind === 'Countries')
-      .map((x) => [countryName(x.country), x]),
+  const [focus, setFocus] = useState(
+    initial?.country || countries.find((c) => c.slug === slug)?.country || '',
   );
+  const [choice, setChoice] = useState(initial?.id);
+  const [hover, setHover] = useState('');
+  const [zoom, setZoom] = useState(1);
+  const [center, setCenter] = useState([500, 267]);
+  const drag = useRef(null);
+  const allowed = activities.filter(
+    (a) => filter === 'All' || a.kind === filter,
+  );
+  const items = allowed.filter((a) => a.country === focus);
+  const selected = items.find((a) => a.id === choice) || items[0];
+  const active = hover.country || focus;
+  const preview = allowed.includes(hover) ? hover : null;
+  const highlight = countries.find((c) => c.country === active);
   const groups = new Map();
-  for (const e of filtered) {
-    const k = e.xy.join();
+  for (const a of allowed) {
+    const k = a.xy.join();
     if (!groups.has(k)) groups.set(k, []);
-    groups.get(k).push(e);
+    groups.get(k).push(a);
   }
-  const nearby = selected ? groups.get(selected.xy.join()) : [];
-  function reset() {
-    setChoice(null);
-    setZoom(1);
-    setCenter([500, 267]);
-  }
-  function choose(e) {
-    setChoice(e.id);
-    if (zoom > 1) setCenter(e.xy);
+  function choose(a) {
+    setFocus(a.country);
+    setChoice(a.id);
+    setHover('');
+    if (zoom > 1) setCenter(a.xy);
   }
   function resize(z) {
     setZoom(z);
-    setCenter(z === 1 ? [500, 267] : selected?.xy || [500, 267]);
+    setCenter(z === 1 ? [500, 267] : selected?.xy || highlight?.xy || center);
+  }
+  function reset() {
+    setFocus('');
+    setChoice(null);
+    setHover('');
+    setFilter('All');
+    resize(1);
   }
   const w = 1000 / zoom,
     h = 534 / zoom;
+  function control(a) {
+    return {
+      role: 'button',
+      tabIndex: 0,
+      'aria-label': title(a),
+      onFocus: () => setHover(a),
+      onBlur: () => setHover(''),
+      onMouseEnter: () => {
+        if (!drag.current) setHover(a);
+      },
+      onMouseLeave: () => setHover(''),
+      onClick: () => choose(a),
+      onKeyDown: (e) => {
+        if (['Enter', ' '].includes(e.key)) {
+          e.preventDefault();
+          choose(a);
+        }
+      },
+    };
+  }
   return (
-    <section className="atlas">
-      <p className="totals">
-        {['regions', 'climbs', 'dives', 'runs'].map((k, i) => (
-          <span key={k}>
-            <b>
-              {atlas.filter((a) => a.kind === Object.keys(colours)[i]).length}
-            </b>{' '}
-            {t('site.' + k)}
-          </span>
-        ))}
-      </p>
-      <div className="mapTools mapFilters">
-        {['All', ...Object.keys(colours)].map((k) => (
-          <button
-            key={k}
-            aria-pressed={filter === k}
-            onClick={() => {
-              setFilter(k);
-              reset();
-            }}
-          >
-            {colours[k] && <i style={{ background: colours[k] }} />}
-            {t('site.' + k)}
-          </button>
-        ))}
-        <input
-          type="search"
-          aria-label={t('site.search')}
-          placeholder={t('site.search')}
-          value={query}
-          onChange={(e) => {
-            setQuery(e.target.value);
-            reset();
-          }}
-        />
-      </div>
-      <div className="yearLine">
-        <button onClick={() => setNewest(!newest)}>
-          ⇅ {t(newest ? 'site.newest' : 'site.oldest')}
-        </button>
-        <select
-          aria-label={t('site.year')}
-          value={year}
-          onChange={(e) => {
-            setYear(e.target.value);
-            reset();
-          }}
-        >
-          {allYears.map((y) => (
-            <option value={y} key={y}>
-              {yearName(y)}
-            </option>
-          ))}
-        </select>
-        <input
-          type="range"
-          aria-label={t('site.year')}
-          aria-valuetext={yearName(year)}
-          min="0"
-          max={allYears.length - 1}
-          value={allYears.indexOf(year)}
-          onChange={(e) => {
-            setYear(allYears[e.target.value]);
-            reset();
-          }}
-        />
-        <button
-          onClick={() => {
-            setNewest(true);
-            setFilter('All');
-            setYear('All years');
-            setQuery('');
-            reset();
-          }}
-        >
-          {t('site.reset')}
-        </button>
-      </div>
-      <div className="mapLayout">
-        <div className="mapPanel">
-          <svg
-            viewBox={[center[0] - w / 2, center[1] - h / 2, w, h].join(' ')}
-            aria-label={t('nav.worldMap')}
-            style={{
-              touchAction: zoom > 1 ? 'none' : 'pan-y',
-              cursor: zoom > 1 ? 'grab' : 'default',
-            }}
-            onPointerDown={(e) => {
-              if (zoom === 1 || e.target.closest('[role="button"]')) return;
-              e.currentTarget.setPointerCapture(e.pointerId);
-              drag.current = { x: e.clientX, y: e.clientY, center };
-            }}
-            onPointerMove={(e) => {
-              if (!drag.current) return;
-              const start = drag.current,
-                unit = w / e.currentTarget.getBoundingClientRect().width;
-              setCenter([
-                Math.max(
-                  0,
-                  Math.min(
-                    1000,
-                    start.center[0] - (e.clientX - start.x) * unit,
-                  ),
-                ),
-                Math.max(
-                  0,
-                  Math.min(534, start.center[1] - (e.clientY - start.y) * unit),
-                ),
-              ]);
-            }}
-            onLostPointerCapture={() => {
-              drag.current = null;
-            }}
-          >
-            <path
-              d={grid}
-              stroke="#304459"
-              fill="none"
-              strokeWidth={0.6 / zoom}
-            />
-            {land.map((c) => (
-              <path
-                key={c.id || c.properties.name}
-                fill={
-                  countryName(selected?.country) === c.properties.name
-                    ? '#bc7751'
-                    : visited.has(c.properties.name)
-                      ? '#517c8e'
-                      : '#263d52'
-                }
+    <main className="expeditionHome atlas">
+      <Navigation />
+      <div className="atlasWrap">
+        <div className="atlasHead">
+          <h1>
+            {t('nav.worldMap')}
+            <span>.</span>
+          </h1>
+          <div className="layers">
+            {['All', ...Object.keys(colours)].map((k) => (
+              <button
+                key={k}
+                aria-pressed={filter === k}
                 onClick={() => {
-                  const hit = visited.get(c.properties.name);
-                  if (hit) choose(hit);
+                  setFilter(k);
+                  setChoice(null);
                 }}
-                style={{
-                  cursor: visited.has(c.properties.name)
-                    ? 'pointer'
-                    : undefined,
-                }}
-                stroke="#14283c"
-                strokeWidth={0.7 / zoom}
-                d={path(c)}
-              />
+              >
+                {colours[k] && <i style={{ background: colours[k] }} />}
+                {t(key(k))}
+              </button>
             ))}
-            {[...groups.values()].map((group) => {
-              const a = group.includes(selected) ? selected : group[0];
-              return (
-                <g
-                  key={a.xy.join()}
-                  transform={'translate(' + a.xy + ') scale(' + 1 / zoom + ')'}
-                  role="button"
-                  tabIndex={0}
-                  aria-label={
-                    a.kind === 'Countries'
-                      ? title(a)
-                      : title(a) + ' ' + country(a.country)
-                  }
-                  onFocus={(e) => {
-                    if (e.target.matches(':focus-visible')) choose(a);
-                  }}
-                  onMouseEnter={() => {
-                    if (!drag.current) setChoice(a.id);
-                  }}
-                  onClick={() => choose(a)}
-                  onKeyDown={(e) => {
-                    if (['Enter', ' '].includes(e.key)) {
-                      e.preventDefault();
-                      choose(a);
-                    }
-                  }}
-                >
-                  <circle r="10" fill="transparent" />
-                  <circle
-                    r={group.length > 1 ? 7 : 5}
-                    fill={colours[a.kind]}
-                    stroke="#102335"
-                    strokeWidth="1.4"
-                  />
-                </g>
-              );
-            })}
-            {selected && (
-              <circle
-                pointerEvents="none"
-                cx={selected.xy[0]}
-                cy={selected.xy[1]}
-                r={11 / zoom}
-                stroke="white"
-                fill="none"
-                strokeWidth={2 / zoom}
-              />
-            )}
-          </svg>
-          <div className="mapTools">
-            <button
-              onClick={() => resize(Math.max(1, zoom / 2))}
-              disabled={zoom === 1}
-              aria-label={t('map.zoomOut')}
-            >
-              −
-            </button>
-            <button
-              onClick={() => resize(Math.min(32, zoom * 2))}
-              disabled={zoom === 32}
-              aria-label={t('map.zoomIn')}
-            >
-              +
-            </button>{' '}
-            <span>
-              {zoom}× · {zoom > 1 ? t('site.move') : t('site.select')}
-            </span>
           </div>
         </div>
-        {selected ? (
-          <Preview item={selected} year={year} />
-        ) : (
-          <p role="status">{t('site.none')}</p>
-        )}
-      </div>
-      {nearby.length > 1 && (
-        <div className="mapTools">
-          <span>{t('site.here')}</span>
-          {nearby.map((a) => (
-            <button
-              key={a.id}
-              aria-pressed={a === selected}
-              onClick={() => choose(a)}
+        <div className="atlasGrid">
+          <div className="mapPanel">
+            <svg
+              viewBox={[center[0] - w / 2, center[1] - h / 2, w, h].join(' ')}
+              aria-label={t('nav.worldMap')}
+              style={{
+                touchAction: zoom > 1 ? 'none' : 'pan-y',
+                cursor: zoom > 1 ? 'grab' : 'default',
+              }}
+              onPointerDown={(e) => {
+                if (zoom === 1 || e.target.closest('[role="button"]')) return;
+                e.currentTarget.setPointerCapture(e.pointerId);
+                drag.current = { x: e.clientX, y: e.clientY, center };
+              }}
+              onPointerMove={(e) => {
+                if (!drag.current) return;
+                const start = drag.current,
+                  unit = w / e.currentTarget.getBoundingClientRect().width;
+                setCenter([
+                  Math.max(
+                    0,
+                    Math.min(
+                      1000,
+                      start.center[0] - (e.clientX - start.x) * unit,
+                    ),
+                  ),
+                  Math.max(
+                    0,
+                    Math.min(
+                      534,
+                      start.center[1] - (e.clientY - start.y) * unit,
+                    ),
+                  ),
+                ]);
+              }}
+              onLostPointerCapture={() => {
+                drag.current = null;
+              }}
             >
-              {title(a)} ·{' '}
-              {a.dates.length
-                ? dateLabel(
-                    a.dates.find((d) => d.startsWith(year)) || a.dates[0],
-                  )
-                : t('site.undated')}
-            </button>
-          ))}
+              <path
+                d={grid}
+                stroke="#a6d5ed20"
+                fill="none"
+                strokeWidth={0.65 / zoom}
+              />
+              {land.map((c) => {
+                const hit = visited.get(c.properties.name);
+                return (
+                  <path
+                    key={c.id || c.properties.name}
+                    d={c.outline}
+                    fill={
+                      hit
+                        ? active === hit.country
+                          ? '#ffc085'
+                          : '#83b4c5'
+                        : '#284359'
+                    }
+                    stroke="#11283b"
+                    strokeWidth={0.75 / zoom}
+                    {...(hit ? control(hit) : {})}
+                  />
+                );
+              })}
+              {tiny.map((l) => (
+                <circle
+                  key={l.slug}
+                  cx={l.xy[0]}
+                  cy={l.xy[1]}
+                  r={5 / zoom}
+                  fill={active === l.country ? '#ffc085' : '#a6d9e4'}
+                  {...control(l)}
+                />
+              ))}
+              {[...groups.values()].map((group) => {
+                const a = group.includes(selected) ? selected : group[0];
+                return (
+                  <g
+                    key={a.xy.join()}
+                    transform={
+                      'translate(' + a.xy + ') scale(' + 1 / zoom + ')'
+                    }
+                    {...control(a)}
+                  >
+                    <circle r="10" fill="transparent" />
+                    <circle
+                      r={group.length > 1 ? 6 : 4.8}
+                      stroke="#102336"
+                      strokeWidth="1.6"
+                      fill={colours[a.kind]}
+                    />
+                  </g>
+                );
+              })}
+              {highlight && (
+                <circle
+                  pointerEvents="none"
+                  cx={(hover || selected || highlight).xy[0]}
+                  cy={(hover || selected || highlight).xy[1]}
+                  r={11 / zoom}
+                  fill="none"
+                  stroke="white"
+                  strokeWidth={2 / zoom}
+                />
+              )}
+            </svg>
+            <div className="chartTools">
+              <span>{active ? country(active) : t('site.select')}</span>
+              <button
+                onClick={() => resize(Math.max(1, zoom / 2))}
+                aria-label={t('map.zoomOut')}
+                disabled={zoom === 1}
+              >
+                −
+              </button>
+              <button
+                onClick={() => resize(Math.min(16, zoom * 2))}
+                aria-label={t('map.zoomIn')}
+                disabled={zoom === 16}
+              >
+                +
+              </button>
+              <button onClick={reset}>{t('site.reset')}</button>
+            </div>
+            <Deck
+              items={
+                preview ? allowed.filter((a) => a.country === active) : items
+              }
+              selected={preview || selected}
+              choose={choose}
+            />
+          </div>
+          <section className="countryIndex">
+            <h2>
+              {t('site.regions')} <span>{countries.length}</span>
+            </h2>
+            <div>
+              {[...countries]
+                .sort((a, b) =>
+                  country(a.country).localeCompare(
+                    country(b.country),
+                    i18n.resolvedLanguage,
+                  ),
+                )
+                .map((l) => (
+                  <button
+                    key={l.slug}
+                    {...control(l)}
+                    aria-pressed={active === l.country}
+                  >
+                    <span>{country(l.country)}</span>
+                    <span>
+                      {Object.keys(colours)
+                        .filter((k) =>
+                          allowed.some(
+                            (a) => a.country === l.country && a.kind === k,
+                          ),
+                        )
+                        .map((k) => (
+                          <i
+                            title={t(key(k))}
+                            key={k}
+                            style={{ background: colours[k] }}
+                          />
+                        ))}
+                    </span>
+                  </button>
+                ))}
+            </div>
+          </section>
         </div>
-      )}
-      <p className="mapNote">{t('site.note')}</p>
-      <h2>
-        {t('site.journal')} · {filtered.length}
-      </h2>
-      <div className="logList">
-        {filtered.map((a) => (
-          <button
-            key={a.id}
-            aria-pressed={a === selected}
-            onClick={() => {
-              choose(a);
-              document
-                .querySelector('.mapLayout')
-                .scrollIntoView({ block: 'center' });
-            }}
-          >
-            <span>{title(a)}</span>
-            <small>
-              {a.kind === 'Countries'
-                ? t('site.visits')
-                : t('site.' + a.kind) + ' · ' + country(a.country)}{' '}
-              ·{' '}
-              {a.dates
-                .filter((d) => year === 'All years' || d.startsWith(year))
-                .map(dateLabel)
-                .join(', ') || t('site.undated')}
-            </small>
-          </button>
-        ))}
       </div>
-      <h2>{t('site.regions')}</h2>
-      <div className="countryList">
-        {[...countries]
-          .sort((a, b) =>
-            country(a.country).localeCompare(country(b.country), lang),
-          )
-          .map((l) => (
-            <Link key={l.slug} to={'/destinations/' + l.slug}>
-              {country(l.country)}
-            </Link>
-          ))}
-      </div>
-      <button
-        className="globeToggle"
-        onClick={() => setGlobe(!globe)}
-        aria-expanded={globe}
-      >
-        {t(globe ? 'site.close' : 'site.open')}
-      </button>
-      {globe && <WorldMap />}
-    </section>
+    </main>
   );
 }

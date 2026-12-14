@@ -1,7 +1,6 @@
 {
   "nav": {
     "home": "Inicio",
-    "work": "Currículum",
     "leadership": "Liderazgo",
     "adventures": "Aventuras",
     "worldMap": "Mapa mundial",
@@ -39,21 +38,12 @@
   "tagline": "Poco aire, mucha vida.",
   "home": {
     "heroEyebrow": "Hola, soy",
-    "heroTitle": "Arquitecta por profesión. Aventurera por instinto.",
-    "heroSubtitle": "Paso mi vida profesional resolviendo problemas complejos y mi vida personal buscando otros más difíciles.",
-    "professionalEyebrow": "Profesional",
-    "professionalTitle": "Arquitectura empresarial, construida a gran escala",
-    "professionalSubtitle": "Directora de Arquitectura Técnica Empresarial, enfocada en arquitectura empresarial de extremo a extremo para organizaciones globales.",
-    "personalEyebrow": "Personal",
-    "personalSubtitle": "PADI Divemaster, montañista, esquiadora y viajera, 58 de 195 países y sigue contando.",
-    "quote": "Cada paso antes de este me trajo hasta aquí. Nunca podría haber imaginado la suerte que tendría de vivir todo esto y conocer a tantas personas interesantes en el camino. Cada paso, cada respiro, cada experiencia me ha formado y me ha permitido pensar más grande que nunca, buscando siempre lo que este hermoso mundo tiene para dar.",
     "chipGlobal": "Ciudadana global",
     "chipDiver": "PADI Divemaster",
     "chipMountaineer": "Montañista",
     "chipSkier": "Esquiadora",
     "chipRunner": "Corredora de maratón",
     "chipCountries": "58 de 195 países",
-    "spotlightEyebrow": "Última expedición",
     "calloutDiverLabel": "Buceadora",
     "calloutDiverLine": "Calma bajo presión, en profundidad.",
     "calloutMountaineerLabel": "Montañista",
@@ -61,29 +51,10 @@
     "calloutSkierLabel": "Esquiadora",
     "calloutSkierLine": "4 de 7 continentes esquiados.",
     "calloutRunnerLabel": "Corredora",
-    "calloutRunnerLine": "Constancia por encima de intensidad.",
-    "closingQuote": "Seguir siendo lo bastante curiosa para preguntarme qué es posible, lo bastante resiliente para continuar cuando no es fácil, y lo bastante valiente para descubrirlo. Hay demasiada vida por experimentar, demasiado mundo por explorar y demasiado dentro de mí que todavía queda por descubrir."
+    "calloutRunnerLine": "Constancia por encima de intensidad."
   },
   "about": {
-    "greeting": "Hola, soy",
-    "accentLine": "Arquitecta por profesión. Aventurera por instinto.",
-    "locationLine": "Ciudadana global, siempre en movimiento entre zonas horarias.",
-    "p1": "Durante más de una década, he ayudado a organizaciones globales a resolver desafíos empresariales complejos a través de la tecnología. Mi carrera se ha construido en la intersección de la arquitectura empresarial, la consultoría estratégica y la ingeniería práctica, transformando objetivos empresariales ambiciosos en soluciones prácticas y escalables que generan valor medible.",
-    "p2": "Como <1>Directora de Arquitectura Técnica Empresarial</1>, colaboro con ejecutivos, líderes empresariales y equipos de entrega para diseñar programas de transformación digital a escala empresarial, con foco en arquitectura empresarial de extremo a extremo. Mi experiencia abarca la arquitectura de Salesforce, Quote-to-Cash, Revenue Lifecycle Management, estrategia de CRM, integración de sistemas, plataformas en la nube y diseño de soluciones empresariales en sectores como servicios financieros, telecomunicaciones, manufactura, SaaS, análisis y servicios profesionales.",
-    "p3": "Creo que la gran arquitectura nunca es solo sobre tecnología. Se trata de entender a las personas, alinear a los interesados, simplificar la complejidad y crear sistemas que sigan siendo adaptables durante años.",
-    "journey": "Ciudadana global, siempre en movimiento entre zonas horarias.",
-    "leadIntro": "La forma en que lidero se ha formado tanto fuera de la oficina como dentro de ella.",
-    "divemaster": "Como <1>PADI Divemaster</1>, he aprendido que la preparación, la toma de decisiones con calma y la confianza son esenciales al liderar personas en entornos desafiantes. Superar el miedo empieza en la cabeza, y simplemente nunca te rindes.",
-    "mountaineer": "Como <1>montañista</1>, he experimentado que los logros significativos se construyen un paso deliberado a la vez. El éxito proviene de la resiliencia, la planificación y la adaptación cuando las condiciones inevitablemente cambian, porque todo está en la cabeza: enfrentas tus miedos y nunca te rindes.",
-    "marathon": "Como <1>corredora de maratón</1>, he aprendido que la constancia supera a la intensidad. Los resultados a largo plazo provienen de la disciplina, la persistencia y la mejora continua, no de victorias rápidas. Es prueba de que todo está en la cabeza: supera el miedo y nunca te rindes.",
-    "continents": "Habiendo <1>vivido y trabajado en tres continentes</1>, he desarrollado una perspectiva global que me permite colaborar eficazmente con equipos diversos, entender diferentes culturas empresariales y construir relaciones sólidas entre organizaciones.",
-    "closing": "Porque las mejores soluciones no simplemente resuelven los problemas de hoy. Crean oportunidades para el futuro.",
-    "hook": "Siempre me ha atraído el borde de lo conocido.",
-    "professional": "En lo profesional, eso significa resolver problemas complejos, diseñar arquitecturas empresariales y guiar a las personas a través de la incertidumbre. Después de quince años, he aprendido a convertir la complejidad en claridad, las ideas en soluciones y los desafíos en posibilidades.",
-    "personal": "Más allá de la tecnología, busco otro tipo de terreno: montañas, océanos, nieve, lugares desconocidos. Como PADI Divemaster, montañista, esquiadora, escaladora y exploradora, he aprendido que la resiliencia se construye un paso difícil a la vez, que el coraje rara vez significa no tener miedo, y que las mejores vistas suelen ganarse.",
-    "sameInstinct": "Mundos distintos. El mismo instinto.",
-    "explore": "Explorar. Comprender. Ir más allá de lo que creía posible.",
-    "horizon": "Y seguir avanzando hacia lo que hay más allá del horizonte."
+    "hook": "Siempre me ha atraído el borde de lo conocido."
   },
   "adventures": {
     "eyebrow": "Aventuras",
@@ -132,27 +103,6 @@
     "moment": "El momento",
     "lesson": "Lección"
   },
-  "leadership": {
-    "eyebrow": "Liderazgo",
-    "title": "Decisiones con calma, tomadas bajo presión real",
-    "subtitle": "Cómo los mismos instintos que funcionan en una pared de roca o en una inmersión se manifiestan en cómo lidero equipos.",
-    "p1": "La gran arquitectura nunca es solo sobre tecnología. Se trata de entender a las personas, alinear a los interesados, simplificar la complejidad y crear sistemas que sigan siendo adaptables durante años.",
-    "p2": "En mi rol actual, lidero componentes críticos de programas de extremo a extremo: negociaciones con clientes, desarrollo de SOW, comités de dirección ejecutiva y gobernanza de proyectos, orquestando programas globales y multirregionales con metodologías waterfall y ágiles.",
-    "quote": "La preparación, la toma de decisiones con calma y la confianza son esenciales al liderar personas en entornos desafiantes.",
-    "teamHeading": "Liderazgo de equipo",
-    "teamText": "Dirijo un equipo de 10 reportes directos y mentorizo a Solution y Technical Architects, así como a equipos de entrega de hasta 80 personas, fortaleciendo la capacidad de consultoría y la profundidad técnica en toda la organización.",
-    "programsHeading": "Programas e iniciativas",
-    "programsText": "He liderado múltiples iniciativas pro bono de AI for Good, implementando soluciones de Agentforce y Data Cloud para ampliar el acceso educativo de estudiantes de comunidades con pocos recursos."
-  },
-  "work": {
-    "eyebrow": "Trabajo",
-    "title": "Directora de arquitectura técnica",
-    "subtitle": "Una selección de los problemas que se me ha confiado resolver. Los detalles del cliente y la implementación están anonimizados o generalizados para respetar la confidencialidad.",
-    "clientsHeading": "Clientes con los que he trabajado",
-    "executiveSummaryHeading": "Resultados destacados",
-    "experienceHeading": "Experiencia",
-    "certificationsHeading": "Certificaciones"
-  },
   "fieldNotes": {
     "eyebrow": "Notas de campo",
     "title": "Notas desde el terreno y desde la oficina",
@@ -191,99 +141,6 @@
   "languages": {
     "heading": "Idiomas",
     "subtitle": "Este sitio está disponible en los siguientes idiomas."
-  },
-  "experience": {
-    "items": {
-      "salesforce-technical-architect-director": {
-        "role": "Directora de Arquitectura Técnica",
-        "scope": "Asesora de confianza y consultora estratégica para clientes empresariales en Australia, liderando la arquitectura técnica y empresarial en programas de transformación de Salesforce multicloud y con múltiples frentes de trabajo.",
-        "responsibilities": [
-          "Definir los panoramas de arquitectura de sistemas, identificar las brechas entre el estado actual y el estado deseado, y traducir los objetivos de negocio en soluciones del ecosistema de Salesforce",
-          "Liderar las negociaciones con clientes, el desarrollo de SOW, los comités directivos ejecutivos y la gobernanza de programas",
-          "Mentorizar a Arquitectos de Soluciones y Técnicos, así como a los equipos de entrega, en los distintos proyectos"
-        ],
-        "achievements": [
-          "Extendió su liderazgo en arquitectura técnica a proyectos australianos, incluyendo Telstra Health y Safe Transport Victoria"
-        ]
-      },
-      "salesforce-director-solution-consulting": {
-        "role": "Directora de Consultoría de Soluciones",
-        "scope": "Asesora de confianza y consultora estratégica para clientes empresariales, orquestando programas de transformación de Salesforce globales y multirregionales, y liderando la arquitectura técnica y empresarial en proyectos multicloud con múltiples frentes de trabajo.",
-        "responsibilities": [
-          "Liderar las negociaciones con clientes, el desarrollo de SOW, los comités directivos ejecutivos y la gobernanza de programas",
-          "Definir los panoramas de arquitectura de sistemas, identificar las brechas entre el estado actual y el estado deseado, y traducir los objetivos de negocio en soluciones del ecosistema de Salesforce",
-          "Gestionar un equipo de 10 colaboradores directos; mentorizar a Arquitectos de Soluciones y Técnicos, y a equipos de entrega de hasta 80 personas"
-        ],
-        "achievements": [
-          "Encabezó una iniciativa de $30M para la migración de plataforma de Loyalty Management, automatizando procesos con el objetivo de una reducción de costos planificada del 30%",
-          "Dirigió tres frentes de trabajo de $1.5M, reduciendo el tiempo de procesamiento de acuerdos en un 40% mediante KPIs de toma de decisiones optimizados",
-          "Colaboró con ejecutivos de alto nivel (C-suite) en iniciativas de Apps & Home Page Strategy, Account 360 y Account Planning",
-          "Orquestó la priorización de la hoja de ruta de productos en una cartera de contratos que supera los $82M",
-          "Nombrada Capability Stream Lead, un puesto de nivel Director que supervisa a los equipos de capacidades durante todo el ciclo de vida de entrega, desde la planificación estratégica hasta la aprobación final",
-          "Reconocida con el premio Agent of Change por impulsar una transformación significativa liderada por IA",
-          "Lideró la iniciativa 'Voice of the Field' del Professional Services Employee Advisory Council (PEAC), organizando mesas redondas en todo el equipo de entrega de ANZ y convirtiendo comentarios basados en evidencia en áreas de enfoque concretas para la organización",
-          "Lideró iniciativas pro bono de AI for Good, implementando Agentforce y Data Cloud para ampliar el acceso educativo a comunidades con pocos recursos"
-        ]
-      },
-      "salesforce-sr-manager-solution-consulting": {
-        "role": "Gerente Sr. de Consultoría de Soluciones",
-        "scope": "Lideró la estrategia de programas empresariales y la consultoría de soluciones para cuentas globales, impulsando la transformación empresarial alineada con las mejores prácticas de Salesforce.",
-        "responsibilities": [
-          "Orquestó programas globales y multirregionales, alineando los objetivos estratégicos de los clientes con las capacidades tecnológicas",
-          "Implementó estrategias de gestión del cambio y nuevos modelos operativos para la transformación empresarial",
-          "Estableció un marco de estandarización de procesos a nivel empresarial en las operaciones de los programas"
-        ],
-        "achievements": [
-          "Logró una transformación empresarial que resultó en tiempos de respuesta acelerados y una reducción del 20% en los costos operativos"
-        ]
-      },
-      "salesforce-sr-solution-architect": {
-        "role": "Arquitecta de Soluciones Sr.",
-        "scope": "Brindó orientación experta en arquitectura de integración, estrategia de migración de datos e implementación de control de versiones en proyectos de Salesforce.",
-        "responsibilities": [
-          "Lideró sesiones de descubrimiento, definió requisitos de negocio y elaboró diseños detallados de sistemas y funcionales",
-          "Documentó procesos de negocio y diseños de sistemas mediante diagramas de flujo de procesos, UML y diagramas de secuencia"
-        ],
-        "achievements": []
-      },
-      "apttus-sr-solution-architect": {
-        "role": "Arquitecta de Soluciones Sr. (con progresión desde Analista de Negocio / Ingeniera de Configuración)",
-        "scope": "Dirigió implementaciones de Apttus de ciclo completo en Configure Price Quote (CPQ), Billing Management y Contract Lifecycle Management (CLM), con base en Londres, Reino Unido, y San Mateo, California.",
-        "responsibilities": [
-          "Se desempeñó como Arquitecta de Soluciones Empresariales para una implementación global que reemplazó sistemas heredados con una plataforma unificada para 20,000 usuarios en más de 80 países",
-          "Orquestó la optimización del ciclo de vida de cotizaciones, dando soporte a 11 integraciones, 50,000 productos y 80 instancias del configurador",
-          "Gestionó las negociaciones con clientes, el desarrollo de SOW, la asignación de recursos y la elaboración de informes de proyecto"
-        ],
-        "achievements": []
-      },
-      "apttus-financial-analyst": {
-        "role": "Analista Financiera / Líder de Implementación de T&E",
-        "scope": "Lideró la implementación de una solución empresarial de viajes y gastos (T&E) en San Mateo, California, incluyendo el despliegue de políticas globales y la administración del sistema.",
-        "responsibilities": [
-          "Dirigió iniciativas de reconocimiento de ingresos y procesos de cierre trimestral",
-          "Desarrolló un conjunto de herramientas analíticas para el seguimiento de ingresos, el análisis de comisiones y la elaboración de informes de variación presupuestaria"
-        ],
-        "achievements": []
-      },
-      "accenture-analyst-programmer": {
-        "role": "Analista Programadora",
-        "scope": "Diseñó e implementó procedimientos de prueba para una herramienta de cotización de seguros en Bratislava, Eslovaquia.",
-        "responsibilities": [
-          "Colaboró con los equipos de desarrollo para garantizar la accesibilidad y claridad de los resultados de las pruebas",
-          "Dio seguimiento a los defectos hasta su resolución y mantuvo actualizado un repositorio de defectos"
-        ],
-        "achievements": []
-      },
-      "ibm-contract-review-analyst": {
-        "role": "Analista de Revisión de Contratos / Analista Contable / Soporte Operativo",
-        "scope": "Realizó revisiones de contratos para garantizar el reconocimiento preciso de ingresos en transacciones complejas, en Bratislava, Eslovaquia.",
-        "responsibilities": [
-          "Ejecutó ajustes contables para términos no estándar conforme a la normativa financiera",
-          "Estableció marcos de reconocimiento de ingresos y costos, entregando análisis de rentabilidad con perspectivas de nivel ejecutivo"
-        ],
-        "achievements": []
-      }
-    }
   },
   "locations": {
     "items": {
@@ -637,8 +494,6 @@
   "site": {
     "exp": "Expediciones",
     "about": "Sobre mí",
-    "cv": "Currículum",
-    "print": "Imprimir o guardar PDF",
     "present": "actualidad",
     "adventurer": "Aventurera",
     "goal": "Mi meta es escalar, esquiar, bucear y correr un maratón en cada continente.",
@@ -665,7 +520,6 @@
     "archive": "Archivo y mapa de ascensos",
     "allAdv": "Todas las aventuras",
     "top": "Volver arriba",
-    "profile": "Perfil e idiomas",
     "menu": "Menú",
     "preview": "La vista previa no envía mensajes.",
     "journal": "Diario de viaje",
@@ -698,16 +552,10 @@
     "life": "Entre ascensos",
     "beyond": "Más allá de las cumbres",
     "sea": "Sobre esquís y bajo el agua",
-    "tech": "Tecnología",
     "peace": "Nunca me he sentido tan viva, tan presente y tan en paz como en las montañas. En una pendiente pronunciada, mi mundo cabe en una respiración y el siguiente paso.",
     "hope": "Esa calma me sostuvo en tiempos difíciles. Llegué más lejos de lo que imaginaba. Me encantaría que una historia te animara a salir, aunque fuera a un sendero cerca de casa.",
     "race": "En 2026 corrí 44,6 km por la Great Ocean Road y los maratones de Sídney y Melbourne. En Melbourne logré mi mejor marca de 5:19:56. También hice varias medias maratones y mi primer triatlón sprint.",
-    "water": "¿Qué puedo escalar? ¿Dónde puedo esquiar? ¿Qué hay bajo el agua? Como PADI Divemaster, al viajar me importa tanto la última pregunta como las otras dos.",
-    "summary": "Dirijo la arquitectura empresarial de Salesforce en Australia. Llevo más de 16 años en tecnología, 13 en Salesforce y su ecosistema. He trabajado en Europa, Norteamérica y Asia-Pacífico en estrategia de datos, IA y sistemas de ventas.",
-    "loyalty": "Renovación de una plataforma de fidelización con el objetivo de reducir costes un 30 %",
-    "deal": "Agilización de operaciones en tres proyectos de 1,5 millones USD cada uno",
-    "users": "Usuarios de sistemas de presupuestos y contratos en más de 80 países",
-    "portfolio": "Cartera de contratos para la que definí prioridades de producto"
+    "water": "¿Qué puedo escalar? ¿Dónde puedo esquiar? ¿Qué hay bajo el agua? Como PADI Divemaster, al viajar me importa tanto la última pregunta como las otras dos."
   },
   "story": {
     "title": "Mi historia",
@@ -718,5 +566,18 @@
     "third": "Volví sola. Ya conocía las laderas inferiores. Tras dieciséis horas de ascenso, de noche y de día, por fin llegué a la cima.",
     "quote": "También anoto los días en que di la vuelta. Son la mitad de la historia.",
     "question": "¿De qué ascenso te gustaría saber más?"
+  },
+  "outdoors": {
+    "running": "Carreras",
+    "skiing": "Sobre esquís",
+    "diving": "Bajo el agua",
+    "image": "Foto ilustrativa",
+    "snow": "He esquiado en cuatro continentes, desde los Alpes y Japón hasta las Rocosas, Australia y Nueva Zelanda.",
+    "water": "Soy PADI Divemaster. Mi diario va desde las aguas frías de Monterey y Silfra hasta los arrecifes de la Polinesia Francesa y Fiyi.",
+    "start": "Cómo empezó todo",
+    "trail": "En diciembre de 2015 subí más de mil escalones de piedra en el Camino Inca, en Perú. A 4.200 metros me volví y vi el sendero perderse en el bosque nuboso. Antes había llegado tan alto en coche o teleférico. Esta vez podía seguir con la mirada el camino que había recorrido a pie.",
+    "ice": "Tres años después volví a subir escalones de piedra por la selva colombiana hasta Ciudad Perdida. Luego llegó Alaska. En el hielo azul del glaciar Root aprendí a confiar en las puntas de los crampones. Quería saber hasta dónde me llevarían.",
+    "high": "En abril de 2023 llegué al campamento base del Everest. Al día siguiente vi desde el Kala Patthar la primera luz sobre el Everest. Nueve meses después, el 2 de enero, estaba en la cima del Aconcagua a 6.962 metros. Salimos doce y llegamos tres.",
+    "alps": "En junio de 2025 subí mi primer cuatromil alpino, el Breithorn. Dos días después trepaba a cuatro patas en el Mont Blanc. En esas dieciséis horas comprendí cuánto había aprendido en los glaciares del estado de Washington."
   }
 }

@@ -1,7 +1,6 @@
 {
   "nav": {
     "home": "Kezdőlap",
-    "work": "Önéletrajz",
     "leadership": "Vezetés",
     "adventures": "Kalandok",
     "worldMap": "Világtérkép",
@@ -39,21 +38,12 @@
   "tagline": "Kevés levegő, sok élet.",
   "home": {
     "heroEyebrow": "Szia, én vagyok",
-    "heroTitle": "Építész hivatásból. Kalandor ösztönből.",
-    "heroSubtitle": "A szakmai életemet komplex problémák megoldásával töltöm, a magánéletemet még nehezebbek keresésével.",
-    "professionalEyebrow": "Szakmai",
-    "professionalTitle": "Vállalati architektúra, nagy léptékben megépítve",
-    "professionalSubtitle": "Vállalati technikai architektúra igazgatója, a végponttól végpontig tartó vállalati architektúrára fókuszálva globális szervezetek számára.",
-    "personalEyebrow": "Személyes",
-    "personalSubtitle": "PADI Divemaster, hegymászó, síelő és utazó, 58 a 195 országból, és folytatódik.",
-    "quote": "Minden korábbi lépésem idáig vezetett. Soha nem gondoltam volna, hogy ilyen szerencsés leszek, hogy mindezt megtapasztalhatom, és útközben ennyi érdekes emberrel találkozhatom. Minden lépés, minden lélegzet, minden tapasztalat formált engem, és lehetővé tette, hogy nagyobb léptékben gondolkodjam, mint korábban bármikor, mindig keresve azt, amit ez a gyönyörű világ nyújtani tud.",
     "chipGlobal": "Globális állampolgár",
     "chipDiver": "PADI Divemaster",
     "chipMountaineer": "Hegymászó",
     "chipSkier": "Síelő",
     "chipRunner": "Maratonfutó",
     "chipCountries": "58 a 195 országból",
-    "spotlightEyebrow": "Legutóbbi expedíció",
     "calloutDiverLabel": "Búvár",
     "calloutDiverLine": "Nyugalom nyomás alatt, a mélyben.",
     "calloutMountaineerLabel": "Hegymászó",
@@ -61,29 +51,10 @@
     "calloutSkierLabel": "Síelő",
     "calloutSkierLine": "4 a 7 megsízott kontinensből.",
     "calloutRunnerLabel": "Futó",
-    "calloutRunnerLine": "Következetesség az intenzitás helyett.",
-    "closingQuote": "Elég kíváncsi maradni ahhoz, hogy elgondolkozzam, mi lehetséges, elég ellenállónak, hogy folytassam, amikor nem könnyű, és elég bátornak, hogy kiderítsem. Túl sok az élet, amit megélhetek, túl sok a világ, amit felfedezhetek, és túl sok van még bennem, amit fel kell fedeznem."
+    "calloutRunnerLine": "Következetesség az intenzitás helyett."
   },
   "about": {
-    "greeting": "Szia, én vagyok",
-    "accentLine": "Építész hivatásból. Kalandor ösztönből.",
-    "locationLine": "Globális állampolgár, folyton úton az időzónák között.",
-    "p1": "Több mint egy évtizede segítek globális szervezeteknek összetett üzleti kihívások megoldásában a technológia segítségével. Karrierem a vállalati architektúra, a stratégiai tanácsadás és a gyakorlati mérnöki munka metszéspontjában épült fel, ambiciózus üzleti célokat skálázható, praktikus megoldásokká alakítva, amelyek mérhető értéket teremtenek.",
-    "p2": "<1>Vállalati technikai architektúra igazgatójaként</1> vezetőkkel, üzleti döntéshozókkal és delivery csapatokkal együttműködve tervezek vállalati méretű digitális transzformációs programokat, a végponttól végpontig tartó vállalati architektúrára fókuszálva. Szakértelmem kiterjed a Salesforce architektúrára, a Quote-to-Cash és Revenue Lifecycle Management folyamatokra, a CRM stratégiára, a rendszerintegrációra, a felhőplatformokra és a vállalati megoldástervezésre olyan iparágakban, mint a pénzügyi szolgáltatások, a távközlés, a gyártás, a SaaS, az analitika és a professzionális szolgáltatások.",
-    "p3": "Hiszem, hogy a kiváló architektúra sosem csak a technológiáról szól. Az emberek megértéséről, az érdekelt felek összehangolásáról, a bonyolultság egyszerűsítéséről és olyan rendszerek létrehozásáról, amelyek évekig alkalmazkodóképesek maradnak.",
-    "journey": "Globális állampolgár, folyton úton az időzónák között.",
-    "leadIntro": "A vezetési stílusomat ugyanannyira formálta az, ami az irodán kívül történt, mint az, ami belül.",
-    "divemaster": "<1>PADI Divemasterként</1> megtanultam, hogy a felkészülés, a nyugodt döntéshozás és a bizalom elengedhetetlen, amikor embereket vezetünk kihívást jelentő környezetekben. A félelem leküzdése a fejedben kezdődik, és egyszerűen sosem adod fel.",
-    "mountaineer": "<1>Hegymászóként</1> megtapasztaltam, hogy a jelentős eredmények egy tudatos lépésről a másikra épülnek fel. A siker az ellenálló képességből, a tervezésből és az elkerülhetetlenül változó körülményekhez való alkalmazkodásból ered, mert minden a fejedben dől el: szembenézel a félelmeiddel, és sosem adod fel.",
-    "marathon": "<1>Maratonfutóként</1> megtanultam, hogy a következetesség felülmúlja az intenzitást. A hosszú távú eredmények a fegyelemből, a kitartásból és a folyamatos fejlődésből származnak, nem a gyors győzelmekből. Ez bizonyítja, hogy minden a fejedben van: küzdd le a félelmet, és sosem add fel.",
-    "continents": "Mivel <1>három kontinensen éltem és dolgoztam</1>, olyan globális perspektívát alakítottam ki, amely lehetővé teszi, hogy hatékonyan együttműködjek különböző csapatokkal, megértsem a különböző üzleti kultúrákat, és erős kapcsolatokat építsek szervezetek között.",
-    "closing": "Mert a legjobb megoldások nem egyszerűen a mai problémákat oldják meg. Lehetőségeket teremtenek a jövő számára.",
-    "hook": "Mindig is az ismert világ szélét kerestem.",
-    "professional": "Szakmailag ez összetett problémák megoldását, vállalati architektúrák megtervezését és emberek vezetését jelenti a bizonytalanságban. Tizenöt év után megtanultam, hogyan alakítsam a komplexitást érthetőséggé, az ötleteket megoldássá, a kihívásokat lehetőséggé.",
-    "personal": "A technológián túl más terepet keresek: hegyeket, óceánokat, havat, ismeretlen helyeket. PADI Divemasterként, hegymászóként, síelőként, mászóként és felfedezőként megtanultam, hogy az ellenálló képesség egy nehéz lépésről a másikra épül, hogy a bátorság ritkán jelenti a félelem hiányát, és hogy a legszebb kilátásokat általában ki kell küzdeni.",
-    "sameInstinct": "Különböző világok. Ugyanaz az ösztön.",
-    "explore": "Felfedezni. Megérteni. Túllépni azon, amit lehetségesnek gondoltam.",
-    "horizon": "És tovább haladni afelé, ami a horizonton túl van."
+    "hook": "Mindig is az ismert világ szélét kerestem."
   },
   "adventures": {
     "eyebrow": "Kalandok",
@@ -132,27 +103,6 @@
     "moment": "A pillanat",
     "lesson": "Tanulság"
   },
-  "leadership": {
-    "eyebrow": "Vezetés",
-    "title": "Nyugodt döntések valódi nyomás alatt",
-    "subtitle": "Hogyan jelennek meg a csapatvezetésemben ugyanazok az ösztönök, amelyek egy sziklafalon vagy merülés közben is működnek.",
-    "p1": "A kiváló architektúra sosem csak a technológiáról szól. Az emberek megértéséről, az érdekelt felek összehangolásáról, a bonyolultság egyszerűsítéséről és olyan rendszerek létrehozásáról szól, amelyek évekig alkalmazkodóképesek maradnak.",
-    "p2": "Jelenlegi szerepemben végponttól végpontig vezetem a programok kritikus elemeit: ügyfél-tárgyalásokat, SOW-fejlesztést, vezetői irányító bizottságokat és projektirányítást, miközben globális, több régiót átfogó programokat koordinálok waterfall és agilis megközelítéssel is.",
-    "quote": "A felkészülés, a nyugodt döntéshozás és a bizalom elengedhetetlen, amikor embereket vezetünk kihívást jelentő környezetekben.",
-    "teamHeading": "Csapatvezetés",
-    "teamText": "10 közvetlen beosztott csapatát vezetem, és mentorálom a Solution és Technical Architecteket, valamint akár 80 fős delivery csapatokat, erősítve a szervezet tanácsadói képességeit és technikai mélységét.",
-    "programsHeading": "Programok és kezdeményezések",
-    "programsText": "Több pro bono AI for Good kezdeményezést vezettem, Agentforce és Data Cloud megoldásokat bevezetve, hogy bővítsem az oktatási hozzáférést az alulfinanszírozott közösségekből érkező diákok számára."
-  },
-  "work": {
-    "eyebrow": "Munka",
-    "title": "Műszaki architektúráért felelős igazgató",
-    "subtitle": "Válogatás azokból a problémákból, amelyek megoldásával megbíztak. Az ügyfél- és megvalósítási részleteket anonimizáltuk vagy általánosítottuk a titoktartás érdekében.",
-    "clientsHeading": "Ügyfelek, akikkel dolgoztam",
-    "executiveSummaryHeading": "Kiemelt eredmények",
-    "experienceHeading": "Tapasztalat",
-    "certificationsHeading": "Minősítések"
-  },
   "fieldNotes": {
     "eyebrow": "Jegyzetek",
     "title": "Jegyzetek a terepről és az irodából",
@@ -191,99 +141,6 @@
   "languages": {
     "heading": "Nyelvek",
     "subtitle": "Ez a weboldal a következő nyelveken érhető el."
-  },
-  "experience": {
-    "items": {
-      "salesforce-technical-architect-director": {
-        "role": "Technical Architect Director",
-        "scope": "Megbízható tanácsadó és stratégiai konzultáns ausztráliai nagyvállalati ügyfelek számára, aki technikai és vállalati architektúrát vezet multi-cloud, több munkafolyamból álló Salesforce transzformációs programokban.",
-        "responsibilities": [
-          "Meghatározza a rendszerarchitektúra környezetét, feltárja a jelenlegi és a kívánt végállapot közötti eltéréseket, és az üzleti célokat Salesforce ökoszisztéma megoldásokra fordítja le",
-          "Vezeti az ügyféltárgyalásokat, az SOW kidolgozását, a vezetői irányító bizottságokat és a program governance-t",
-          "Mentorálja a Solution és Technical Architecteket, valamint a projekteken dolgozó delivery csapatokat"
-        ],
-        "achievements": [
-          "Kiterjesztette technikai architektúra vezetői szerepét ausztráliai projektekre, köztük a Telstra Health és a Safe Transport Victoria megbízásokra"
-        ]
-      },
-      "salesforce-director-solution-consulting": {
-        "role": "Director, Solution Consulting",
-        "scope": "Megbízható tanácsadó és stratégiai konzultáns nagyvállalati ügyfelek számára, aki globális, több régiót érintő Salesforce transzformációs programokat koordinál, és technikai, illetve vállalati architektúrát vezet multi-cloud, több munkafolyamból álló projektekben.",
-        "responsibilities": [
-          "Vezeti az ügyféltárgyalásokat, az SOW kidolgozását, a vezetői irányító bizottságokat és a program governance-t",
-          "Meghatározza a rendszerarchitektúra környezetét, feltárja a jelenlegi és a kívánt végállapot közötti eltéréseket, és az üzleti célokat Salesforce ökoszisztéma megoldásokra fordítja le",
-          "10 közvetlen beosztottból álló csapatot vezet, mentorálja a Solution és Technical Architecteket, valamint akár 80 fős delivery csapatokat"
-        ],
-        "achievements": [
-          "Vezető szerepet vállalt egy $30M értékű Loyalty Management átplatformosítási kezdeményezésben, amely folyamatok automatizálásával 30%-os tervezett költségcsökkentést eredményezett",
-          "Három, egyenként $1.5M értékű munkafolyamot irányított, amelyek optimalizált döntéshozási KPI-k révén 40%-kal csökkentették a szerződéskezelési átfutási időt",
-          "C-szintű érintettekkel dolgozott együtt az Apps & Home Page Strategy, az Account 360 és az Account Planning kezdeményezéseken",
-          "Koordinálta a termékfejlesztési útiterv priorizálását egy $82M-ot meghaladó szerződésportfólión",
-          "Capability Stream Lead pozícióba nevezték ki, ami director szintű szerep, és a capability csapatok teljes delivery életciklusát felügyeli a stratégiai tervezéstől az átadásig",
-          "Agent of Change díjjal ismerték el, az érdemi, AI-vezérelt transzformáció előmozdításáért",
-          "Vezette a Professional Services Employee Advisory Council (PEAC) 'Voice of the Field' programját, kerekasztal-beszélgetéseket tartott az ANZ delivery csapaton belül, és a bizonyítékokon alapuló visszajelzéseket konkrét fókuszterületekké alakította a szervezet számára",
-          "Pro bono AI for Good kezdeményezéseket vezetett, Agentforce és Data Cloud alkalmazásával bővítve az alulfinanszírozott közösségek oktatási hozzáférését"
-        ]
-      },
-      "salesforce-sr-manager-solution-consulting": {
-        "role": "Sr. Manager, Solution Consulting",
-        "scope": "Vállalati programstratégiát és solution consulting tevékenységet vezetett globális ügyfelek számára, a Salesforce legjobb gyakorlataihoz illeszkedő üzleti transzformációt ösztönözve.",
-        "responsibilities": [
-          "Globális, több régiót érintő programokat koordinált, összhangba hozva a stratégiai ügyféligényeket a technológiai lehetőségekkel",
-          "Change management stratégiákat és új működési modelleket vezetett be az üzleti transzformáció támogatására",
-          "Vállalati szintű folyamat-szabványosítási keretrendszert alakított ki a programműködésben"
-        ],
-        "achievements": [
-          "Olyan üzleti transzformációt vitt véghez, amely felgyorsított átfutási időket és 20%-os működési költségcsökkenést eredményezett"
-        ]
-      },
-      "salesforce-sr-solution-architect": {
-        "role": "Sr. Solution Architect",
-        "scope": "Szakértői iránymutatást nyújtott integrációs architektúra, adatmigrációs stratégia és forráskód-kezelési (source control) implementáció terén Salesforce projektekben.",
-        "responsibilities": [
-          "Feltáró (discovery) workshopokat vezetett, üzleti követelményeket határozott meg, és részletes rendszer- és funkcionális terveket készített",
-          "Üzleti folyamatokat és rendszerterveket dokumentált folyamatábrák, UML és szekvenciadiagramok segítségével"
-        ],
-        "achievements": []
-      },
-      "apttus-sr-solution-architect": {
-        "role": "Sr. Solution Architect (Business Analyst / Configuration Engineer pozícióból előrelépve)",
-        "scope": "Teljes életciklusú Apttus implementációkat vezetett Configure Price Quote (CPQ), Billing Management és Contract Lifecycle Management (CLM) területeken, londoni (Egyesült Királyság) és San Mateo-i (Kalifornia) székhellyel.",
-        "responsibilities": [
-          "Enterprise Solution Architectként dolgozott egy globális bevezetésen, amely legacy rendszereket váltott fel egy egységes platformmal 20,000 felhasználó és 80+ ország számára",
-          "Koordinálta az árajánlatkészítési folyamat optimalizálását, amely 11 integrációt, 50,000 terméket és 80 konfigurátor-példányt támogatott",
-          "Kezelte az ügyféltárgyalásokat, az SOW kidolgozását, az erőforrás-allokációt és a projektjelentéseket"
-        ],
-        "achievements": []
-      },
-      "apttus-financial-analyst": {
-        "role": "Financial Analyst / T&E Deployment Lead",
-        "scope": "Vállalati utazási és költségkezelési megoldás bevezetését vezette San Mateo-ban (Kalifornia), beleértve a globális irányelvek bevezetését és a rendszeradminisztrációt.",
-        "responsibilities": [
-          "Vezette a bevételelismerési kezdeményezéseket és a negyedéves zárási folyamatokat",
-          "Analitikai eszközkészletet fejlesztett bevételkövetéshez, jutalékelemzéshez és költségvetés-eltérési jelentésekhez"
-        ],
-        "achievements": []
-      },
-      "accenture-analyst-programmer": {
-        "role": "Analyst Programmer",
-        "scope": "Tesztelési eljárásokat dolgozott ki és vezetett be egy biztosítási ajánlatadó eszközhöz Pozsonyban, Szlovákiában.",
-        "responsibilities": [
-          "Együttműködött a fejlesztői csapatokkal a tesztelési eredmények hozzáférhetőségének és érthetőségének biztosítása érdekében",
-          "Nyomon követte a hibák megoldásáig tartó folyamatot, és naprakészen tartotta a hibanyilvántartást"
-        ],
-        "achievements": []
-      },
-      "ibm-contract-review-analyst": {
-        "role": "Contract Review Analyst / Accounting Analyst / Operational Support",
-        "scope": "Szerződés-felülvizsgálatokat végzett, biztosítva a pontos bevételelszámolást összetett ügyletek esetén, Pozsonyban, Szlovákiában.",
-        "responsibilities": [
-          "Számviteli korrekciókat végzett nem szabványos feltételek esetén, a pénzügyi előírásoknak megfelelően",
-          "Bevétel- és költségelszámolási kereteket alakított ki, vezetői szintű betekintést nyújtó jövedelmezőségi elemzéseket készítve"
-        ],
-        "achievements": []
-      }
-    }
   },
   "locations": {
     "items": {
@@ -637,8 +494,6 @@
   "site": {
     "exp": "Expedíciók",
     "about": "Rólam",
-    "cv": "Önéletrajz",
-    "print": "Nyomtatás vagy PDF mentése",
     "present": "jelenleg",
     "adventurer": "Kalandor",
     "goal": "Minden kontinensen szeretnék hegyet mászni, síelni, búvárkodni és maratont futni.",
@@ -665,7 +520,6 @@
     "archive": "Mászások és térkép",
     "allAdv": "Minden kaland",
     "top": "Az oldal tetejére",
-    "profile": "Profil és nyelvek",
     "menu": "Menü",
     "preview": "Az előnézetből nem küldhető üzenet.",
     "journal": "Útinapló",
@@ -698,16 +552,10 @@
     "life": "Két mászás között",
     "beyond": "A csúcsokon túl",
     "sea": "Síléccel és a víz alatt",
-    "tech": "A technológia világában",
     "peace": "Sehol sem érzem magam annyira élőnek, jelenlévőnek és békésnek, mint a hegyekben. A meredek lejtőn a világom egy lélegzetvétel és a következő lépés.",
     "hope": "Ez a csend átsegített a legnehezebb időszakokon. Messzebbre jutottam, mint hittem. Örülnék, ha egy történetem téged is kicsalogatna akár csak egy közeli ösvényre.",
     "race": "2026-ban 44,6 km-t futottam a Great Ocean Roadon, majd Sydney-ben és Melbourne-ben maratont. Melbourne-ben 5:19:56-os egyéni csúcsot értem el. Több félmaratont és az első sprinttriatlonomat is teljesítettem.",
-    "water": "Utazás előtt mindig azt kérdezem, mit mászhatok meg, hol síelhetek és mit rejt a víz. PADI Divemasterként az utolsó kérdés ugyanúgy érdekel.",
-    "summary": "Ausztráliában a Salesforce vállalati architektúráját vezetem. Több mint 16 éve dolgozom a technológiában, ebből 13 éve a Salesforce világában. Európában, Észak-Amerikában és az ázsiai és csendes-óceáni térségben adatokkal, MI-vel és értékesítési rendszerekkel foglalkozom.",
-    "loyalty": "Hűségplatform megújítása 30%-os működésiköltség-csökkentési céllal",
-    "deal": "Gyorsabb ügyletfeldolgozás három 1,5 millió dolláros projektben",
-    "users": "Felhasználó több mint 80 ország ajánlat- és szerződéskezelő rendszereiben",
-    "portfolio": "Szerződésállomány, amelyhez termékprioritásokat határoztam meg"
+    "water": "Utazás előtt mindig azt kérdezem, mit mászhatok meg, hol síelhetek és mit rejt a víz. PADI Divemasterként az utolsó kérdés ugyanúgy érdekel."
   },
   "story": {
     "title": "A történetem",
@@ -718,5 +566,18 @@
     "third": "Egyedül indultam. Az alsó lejtőket már ismertem. Tizenhat órát másztam éjjel és nappal, mire végre a csúcsra értem.",
     "quote": "A visszafordulások is bekerülnek a naplómba. Ezek adják a történet felét.",
     "question": "Melyik mászásról meséljek még?"
+  },
+  "outdoors": {
+    "running": "Futás",
+    "skiing": "Sílécen",
+    "diving": "A víz alatt",
+    "image": "Illusztráció",
+    "snow": "Négy kontinensen síeltem, az Alpoktól Japánon és a Sziklás-hegységen át Ausztráliáig és Új-Zélandig.",
+    "water": "PADI Divemaster vagyok. A merülési naplóm Monterey és Silfra hideg vizétől Francia Polinézia és Fidzsi zátonyaiig vezet.",
+    "start": "Így kezdődött",
+    "trail": "2015 decemberében több mint ezer kőlépcsőn kapaszkodtam fel a perui Inka ösvényen. 4200 méteren visszanéztem a köderdőben eltűnő útra. Addig autóval vagy felvonóval jutottam ilyen magasra. Most láttam, milyen messzire jutottam gyalog.",
+    "ice": "Három évvel később Kolumbia dzsungelében ismét kőlépcsőkön mentem Ciudad Perdidába. Aztán Alaszkában a Root-gleccser kék jegén megtanultam bízni a hágóvasamban. Kíváncsi voltam, hova juthatok így.",
+    "high": "2023 áprilisában elértem az Everest alaptáborát. Másnap hajnalban a Kala Pattharról néztem az első fényt az Everesten. Kilenc hónappal később, január 2-án az Aconcagua csúcsán álltam 6962 méteren. Tizenketten indultunk, hárman értünk fel.",
+    "alps": "2025 júniusában a Breithorn lett az első négyezresem az Alpokban. Két nappal később négykézláb másztam a Mont Blanc-on. Azon a tizenhat órás napon értettem meg, mennyit adott a gyakorlás Washington állam gleccserein."
   }
 }

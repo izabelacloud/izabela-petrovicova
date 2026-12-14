@@ -6,12 +6,12 @@ import './pages/Interior.css';
 import Footer from './components/Footer';
 import ExpeditionHome from './pages/ExpeditionHome';
 import Home from './pages/Home';
-import Work from './pages/Work';
+import SportJourney from './pages/SportJourney';
 import Adventures from './pages/Adventures';
 import AdventureCategory from './pages/AdventureCategory';
 import ExpeditionDetail from './pages/ExpeditionDetail';
 import WorldMapPage from './pages/WorldMap';
-import DestinationDetail from './pages/DestinationDetail';
+
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
@@ -30,12 +30,12 @@ function PageTransition({ children }) {
 
 const routes = [
   { path: '/profile', element: Home },
-  { path: '/work', element: Work },
+
   { path: '/adventures', element: Adventures },
   { path: '/adventures/:category', element: AdventureCategory },
   { path: '/adventures/:category/:slug', element: ExpeditionDetail },
   { path: '/destinations', element: WorldMapPage },
-  { path: '/destinations/:slug', element: DestinationDetail },
+  { path: '/destinations/:slug', element: WorldMapPage },
   { path: '/contact', element: Contact },
 ];
 
@@ -49,6 +49,11 @@ export default function App() {
       new URLSearchParams(location.search).has('climb')
     )
       return;
+    if (
+      location.pathname.startsWith('/adventures/') &&
+      location.search.includes('entry=')
+    )
+      return;
     const target = document.getElementById(location.hash.slice(1));
     if (target && location.pathname === '/')
       target.scrollIntoView({
@@ -58,6 +63,23 @@ export default function App() {
   }, [location.pathname, location.hash, location.search]);
 
   if (location.pathname === '/') return <ExpeditionHome />;
+  const sport = location.pathname.match(
+    /^\/adventures\/(diving|skiing|running)\/?$/,
+  )?.[1];
+  if (sport)
+    return (
+      <>
+        <SportJourney key={location.pathname + location.search} sport={sport} />
+        <Footer />
+      </>
+    );
+  if (location.pathname.startsWith('/destinations'))
+    return (
+      <>
+        <WorldMapPage key={location.pathname + location.search} />
+        <Footer />
+      </>
+    );
 
   return (
     <div className="interior">

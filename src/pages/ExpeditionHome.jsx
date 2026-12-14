@@ -1,3 +1,5 @@
+import Footer from '../components/Footer';
+import SportsLinks from '../components/SportsLinks';
 import Navigation from '../components/Navigation';
 import { useTranslation } from 'react-i18next';
 import ClimbJourney from '../components/ClimbJourney';
@@ -33,140 +35,110 @@ export default function ExpeditionHome() {
   const [scene, setScene] = useState(0);
   const { t, i18n } = useTranslation();
   return (
-    <div className="expeditionHome" lang={i18n.resolvedLanguage}>
-      <main>
-        <section id="home">
-          <div className="landscape" aria-hidden="true">
-            {scenes.map(({ image }, i) => (
-              <img
-                key={image}
-                className={scene === i ? 'active' : ''}
-                src={image}
-                alt=""
-                fetchPriority={i === 0 ? 'high' : 'low'}
-              />
-            ))}
-          </div>
-          <Navigation home />
-          <div className="intro">
-            <div className="label">
-              <span>
-                {t('home.calloutMountaineerLabel')} <i />{' '}
-                {t('home.calloutSkierLabel')} <i />{' '}
-                {t('home.calloutRunnerLabel')}
-              </span>
-              <i />
-              <span>
-                PADI Divemaster <i /> {t('site.adventurer')}
-              </span>
-            </div>
-            <h1>
-              Izabela
-              <br />
-              Petrovicova<span>.</span>
-            </h1>
-            <p>{t('site.goal')}</p>
-            <a className="cta" href="#/#expeditions">
-              {t('site.explore')}
-            </a>
-          </div>
-          <div className="base">
-            <a href="#/#expeditions" className="scroll">
-              <svg
-                viewBox="0 0 20 32"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-              >
-                <rect x="1" y="1" width="18" height="30" rx="9" />
-                <path d="M10 7v6" />
-              </svg>
-              {t('site.scroll')}
-            </a>
-            <div
-              className="scenes"
-              role="group"
-              aria-label={t('site.landscape')}
-            >
-              {scenes.map(({ image, label }, i) => (
-                <button
+    <>
+      <div className="expeditionHome" lang={i18n.resolvedLanguage}>
+        <main>
+          <section id="home">
+            <div className="landscape" aria-hidden="true">
+              {scenes.map(({ image }, i) => (
+                <img
                   key={image}
-                  aria-label={t('site.' + label)}
-                  aria-pressed={scene === i}
-                  onClick={() => setScene(i)}
-                >
-                  <img alt="" src={image} />
-                </button>
+                  className={scene === i ? 'active' : ''}
+                  src={image}
+                  alt=""
+                  fetchPriority={i === 0 ? 'high' : 'low'}
+                />
               ))}
             </div>
-          </div>
-        </section>
-        <section id="expeditions">
-          <ClimbJourney stories={stories} />
-          <div className="archive" id="journey-end">
-            <Link to="/adventures/mountains">{t('site.archive')}</Link>
-            <Link to="/adventures">{t('site.allAdv')}</Link>
-            <Link to="/destinations">{t('nav.worldMap')}</Link>
-          </div>
-        </section>
-        <section id="about" className="pad">
-          <img loading="lazy" src={portrait} alt="Izabela Petrovicova" />
-          <div>
-            <div className="label">{t('site.about')}</div>
-            <h2>{t('home.heroEyebrow')} Izabela.</h2>
-            <p>{t('site.peace')}</p>
-            <p>{t('site.hope')}</p>
-            <p>{t('story.roots')}</p>
-            <Link className="cta" to="/profile">{t('story.title')} →</Link>
-          </div>
-        </section>
-        <section id="beyond" className="pad">
-          <div className="label">{t('site.life')}</div>
-          <h2>{t('site.beyond')}</h2>
-          <div className="columns">
-            <article>
-              <h3>{t('site.Running')}</h3>
-              <p>{t('site.race')}</p>
-              <a href="https://www.strava.com/athletes/54313501">Strava</a>
-            </article>
-            <article>
-              <h3>{t('site.sea')}</h3>
-              <p>{t('site.water')}</p>
-              <a href="https://www.instagram.com/izabela_lowonair/">
-                Instagram
+            <Navigation home />
+            <div className="intro">
+              <div className="label">
+                <span>
+                  {t('home.calloutMountaineerLabel')} <i />{' '}
+                  {t('home.calloutSkierLabel')} <i />{' '}
+                  {t('home.calloutRunnerLabel')}
+                </span>
+                <i />
+                <span>
+                  PADI Divemaster <i /> {t('site.adventurer')}
+                </span>
+              </div>
+              <h1>
+                Izabela
+                <br />
+                Petrovicova<span>.</span>
+              </h1>
+              <p>{t('site.goal')}</p>
+              <a className="cta" href="#/#expeditions">
+                {t('site.explore')}
               </a>
-            </article>
-            <article>
-              <h3>{t('site.tech')}</h3>
-              <p>
-                {i18n.resolvedLanguage === 'en'
-                  ? 'I’m a Technical Architecture Director at Salesforce. After more than 16 years working across Europe, North America and Asia Pacific, I now help organisations plan how to use their data and bring AI into everyday work.'
-                  : t('site.summary')}
-              </p>
-              <a href="https://www.linkedin.com/in/izabela-petrovicova-320b1620/">
-                LinkedIn
+            </div>
+            <div className="base">
+              <a href="#/#expeditions" className="scroll">
+                <svg
+                  viewBox="0 0 20 32"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                >
+                  <rect x="1" y="1" width="18" height="30" rx="9" />
+                  <path d="M10 7v6" />
+                </svg>
+                {t('site.scroll')}
               </a>
-              <Link to="/work">{t('common.seeExperience')}</Link>
-            </article>
-          </div>
-        </section>
-      </main>
-      <footer className="pad" id="contact">
-        <div className="label">{t('nav.contact')}</div>
-        <h2>{t('contact.sendButton')}</h2>
-        <p>{t('contact.subtitle')}</p>
-        <Contact embedded />
-        <div className="archive">
-          <Link to="/work">{t('nav.work')}</Link>
-          <Link to="/destinations">{t('nav.worldMap')}</Link>
-          <Link to="/profile">{t('site.profile')}</Link>
-        </div>
-        <div className="foot">
-          <span>© Izabela Petrovicova</span>
-          <a href="https://www.youtube.com/@izabelapetrovicova436">YouTube</a>
-          <a href="#/#home">{t('site.top')}</a>
-        </div>
-      </footer>
-    </div>
+              <div
+                className="scenes"
+                role="group"
+                aria-label={t('site.landscape')}
+              >
+                {scenes.map(({ image, label }, i) => (
+                  <button
+                    key={image}
+                    aria-label={t('site.' + label)}
+                    aria-pressed={scene === i}
+                    onClick={() => setScene(i)}
+                  >
+                    <img alt="" src={image} />
+                  </button>
+                ))}
+              </div>
+            </div>
+          </section>
+          <section id="expeditions">
+            <ClimbJourney stories={stories} />
+            <div className="archive" id="journey-end">
+              <Link to="/adventures/mountains">{t('site.archive')}</Link>
+              <Link to="/adventures">{t('site.allAdv')}</Link>
+              <Link to="/destinations">{t('nav.worldMap')}</Link>
+            </div>
+          </section>
+          <section id="about" className="pad">
+            <img loading="lazy" src={portrait} alt="Izabela Petrovicova" />
+            <div>
+              <div className="label">{t('site.about')}</div>
+              <h2>{t('home.heroEyebrow')} Izabela.</h2>
+              <p>{t('site.peace')}</p>
+              <p>{t('site.hope')}</p>
+              <p>{t('story.roots')}</p>
+              <Link className="cta" to="/profile">
+                {t('story.title')} →
+              </Link>
+            </div>
+          </section>
+          <section id="beyond" className="pad">
+            <div className="label">{t('site.life')}</div>
+            <h2>{t('site.beyond')}</h2>
+            <SportsLinks />
+          </section>
+        </main>
+        <footer className="pad" id="contact">
+          <div className="label">{t('nav.contact')}</div>
+          <h2>{t('contact.sendButton')}</h2>
+          <p>{t('contact.subtitle')}</p>
+          <Contact embedded />
+        </footer>
+      </div>
+      <Footer />
+    </>
   );
 }

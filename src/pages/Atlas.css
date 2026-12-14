@@ -1,262 +1,278 @@
-.atlas {
-  font:
-    1rem/1.55 Arial,
-    sans-serif;
-  --accent: #ffae70;
+.expeditionHome.atlas {
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 35% 25%, #17364d, #08192a 76%);
+  color: #fff;
+  padding-bottom: 60px;
 }
-.atlas h1,
-.resume h1 {
-  font:
-    700 clamp(3rem, 6vw, 5.5rem) / 1 Barlow,
-    sans-serif;
-  text-transform: uppercase;
-  margin: 0 0 16px;
+.atlasWrap {
+  width: 90%;
+  max-width: 1600px;
+  margin: auto;
 }
-.atlas h2,
-.resume h2 {
-  font:
-    700 2.15rem/1.05 Barlow,
-    sans-serif;
-  text-transform: uppercase;
-  margin: 36px 0 18px;
-}
-.atlas button,
-.yearLine select,
-.mapTools input,
-.globeToggle {
-  padding: 9px 13px;
-  border: 1px solid #8b939b;
-  border-radius: 5px;
-  cursor: pointer;
-}
-.atlas button:is(:hover, [aria-pressed='true']),
-.atlas .globeToggle {
-  background: #13283b;
-  color: white;
-}
-.atlas button:disabled {
-  opacity: 0.45;
-}
-.mapTools,
-.yearLine {
+.atlasHead,
+.layers,
+.chartTools,
+.deck,
+.stack,
+.countryIndex button,
+.countryIndex h2 {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
-  margin: 20px 0;
 }
-.mapTools input {
-  flex: 1;
-  min-width: 180px;
-  cursor: text;
+.atlasHead,
+.countryIndex button,
+.countryIndex h2 {
+  justify-content: space-between;
 }
-.mapTools i {
+.atlasHead {
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 24px 0 32px;
+}
+.atlas .atlasHead h1 {
+  font-size: clamp(3rem, 5.4vw, 6.2rem);
+  margin: 0;
+}
+.atlas .layers {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.atlas .layers button,
+.atlas .chartTools button,
+.atlas .stack button,
+.atlas .viewSwitch button {
+  border: 1px solid #a7ccdb55;
+  border-radius: 4px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+}
+.atlas i {
   display: inline-block;
-  width: 10px;
-  height: 10px;
   border-radius: 50%;
-  margin-right: 7px;
-  box-shadow: 0 0 0 1px #8a9399;
+  width: 8px;
+  height: 8px;
 }
-.yearLine input {
-  flex: 1;
-  min-width: 80px;
-  accent-color: #b55323;
+.layers i {
+  margin-right: 8px;
 }
-.yearLine option {
-  color: #102335;
-  background: white;
+.atlas .layers button[aria-pressed='true'],
+.atlas button:hover,
+.atlas .viewSwitch button[aria-pressed='true'] {
+  background: #ffffff1a;
+  border-color: #e0f1ff;
 }
-.mapLayout {
+.atlasGrid {
   display: grid;
-  grid-template-columns: 2.15fr 1fr;
-  color: white;
-  background: #0c192a;
-  scroll-margin-top: 90px;
+  grid-template-columns: minmax(0, 1fr) clamp(250px, 23vw, 345px);
+  gap: 3vw;
+  align-items: start;
 }
 .mapPanel {
-  align-self: center;
-  padding: 10px;
+  background: #06182742;
+  border-block: 1px solid #ffffff26;
   min-width: 0;
 }
-.mapPanel svg {
+.mapPanel > svg {
   width: 100%;
+  display: block;
   overflow: hidden;
 }
-.mapPanel g {
+.atlas svg [role='button'] {
   cursor: pointer;
 }
-.mapPanel g:focus circle {
+.atlas svg [role='button']:focus-visible {
+  outline: none;
   stroke: white;
 }
-.mapPanel .mapTools {
-  margin: 6px;
+.atlas .chartTools {
+  gap: 8px;
+  padding: 10px 14px 14px;
+}
+.chartTools span {
+  margin-right: auto;
+  font-weight: bold;
+  color: #ffd2ac;
+}
+.chartTools button:disabled {
+  opacity: 0.4;
+}
+.countryIndex {
+  border-top: 1px solid #ffffff38;
+}
+.atlas .countryIndex h2 {
+  font-size: clamp(1.45rem, 2.1vw, 2.1rem);
+  padding: 20px 10px;
+  gap: 16px;
+  line-height: 1.08;
+}
+.countryIndex h2 span {
+  color: #ffb47c;
+}
+.countryIndex > div {
+  overflow-y: auto;
+  max-height: clamp(380px, 36vw, 66svh);
+  scrollbar-width: thin;
+  scrollbar-color: #749aaf #13273a;
+}
+.atlas .countryIndex button {
+  text-align: left;
+  width: 100%;
+  padding: 13px 12px;
+  gap: 8px;
+  border-top: 1px solid #ffffff1e;
+}
+.countryIndex button span:last-child {
+  display: flex;
+  gap: 5px;
+}
+.atlas .countryIndex button[aria-pressed='true'] {
+  color: #ffcc9e;
+  background: #ffffff18;
+}
+.deck {
+  gap: 22px;
+  padding: 18px;
+  background: #18354b;
+  position: relative;
+}
+.deck > img,
+.deck > .viewPair {
+  width: 28%;
+  min-width: 0;
+  flex-shrink: 0;
+}
+.deck > img {
+  aspect-ratio: 1.85;
+  object-fit: cover;
+  border-radius: 3px;
+}
+.deckCopy {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.atlas .deck h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.8rem);
+  margin: 10px 0;
+  line-height: 1.05;
+}
+.atlas .deck p {
+  font-size: 0.95rem;
+  color: #d7e5ee;
+  margin: 0;
+}
+.deck h2 a:hover {
+  color: #ffc085;
+}
+.stack {
+  gap: 10px;
+  white-space: nowrap;
   font-size: 0.85rem;
 }
-.atlasPreview {
-  background: #1c3449;
-  overflow: auto;
-  max-height: 540px;
+.deck .viewSwitch button {
+  padding: 6px 9px;
 }
-.atlasPreview > div {
-  padding: 22px;
+.deck .photoCredit,
+.deck .relief figcaption {
+  font-size: 0.7rem;
 }
-.atlasPreview h2 {
-  margin: 10px 0 12px;
-  font-size: 1.85rem;
-}
-.atlasPreview span {
-  color: var(--accent);
-}
-.atlasPreview p,
-.mapNote {
-  margin: 12px 0;
-  font-size: 0.93rem;
-}
-.atlasPreview a,
-.mapNote a,
-.countryList a:hover {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-.atlasArt {
-  width: 100%;
-  background: #13283b;
-}
-.logList,
-.countryList {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
-  gap: 8px;
-}
-.logList {
-  max-height: 360px;
-  overflow: auto;
-}
-.logList button {
-  text-align: left;
-}
-.logList small {
-  display: block;
-  opacity: 0.84;
-}
-.countryList a {
-  border-bottom: 1px solid #8997a455;
-  padding: 6px 0;
-}
-.globeToggle {
-  margin: 28px 0;
-}
-@media (max-width: 780px) {
-  .mapLayout {
+@media (max-width: 960px) {
+  .atlasGrid {
     grid-template-columns: 1fr;
   }
-  .atlasPreview {
-    max-height: none;
+  .countryIndex > div {
     display: grid;
-    grid-template-columns: 35% 1fr;
-    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 16px;
+    max-height: 34svh;
   }
-  .atlasPreview > div {
+  .mapPanel {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #0e2437;
+  }
+  .mapPanel > svg {
+    max-height: 40svh;
+  }
+  .atlas .layers button {
+    font-size: 0.82rem;
+    padding: 9px;
+  }
+  .atlas .atlasHead {
+    padding: 8px 0 18px;
+  }
+  .deck {
+    flex-wrap: wrap;
     padding: 12px;
+    gap: 10px;
   }
-  .atlasPreview h2 {
-    font-size: 1.45rem;
-  }
-  .atlasPreview .relief figcaption {
-    font-size: 0.75rem;
-    padding: 6px;
-  }
-  .mapTools button {
-    font-size: 0.875rem;
-  }
-  .atlas .yearLine > * {
-    padding: 5px;
-  }
-  .mapPanel .mapTools {
-    font-size: 0.78rem;
-  }
-}
-.mapEyebrow {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  font-size: 0.8rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-weight: 700;
-  margin-bottom: 12px;
-}
-.mapEyebrow:before {
-  content: '';
-  width: 40px;
-  height: 2px;
-  background: #dc894c;
-}
-.mapFilters {
-  margin-top: 32px;
-  gap: 6px;
-}
-.atlas .mapFilters button {
-  border: 1px solid #94a3b84d;
-  border-radius: 22px;
-  padding: 9px 16px;
-}
-.atlas .mapFilters input {
-  border: none;
-  border-bottom: 1px solid #8899aa;
-  border-radius: 0;
-  margin-left: auto;
-  max-width: 300px;
-}
-.atlas .mapLayout {
-  border-radius: 14px;
-  overflow: hidden;
-  background: radial-gradient(ellipse at 35% 40%, #172c44, #071321 70%);
-  box-shadow: 0 18px 40px #06162616;
-}
-.atlas .mapNote {
-  margin-top: 24px;
-}
-.atlasPreview {
-  background: #102337;
-}
-.atlasPreview h2 {
-  font-size: 2.25rem;
-  text-wrap: balance;
-}
-.atlas .viewPair {
-  padding: 12px 12px 0;
-}
-.atlas .viewSwitch {
-  margin: 0 0 10px;
-}
-.atlasPreview .peakPhoto figcaption {
-  font-size: 0.75rem;
-  line-height: 1.25;
-}
-.atlas .mapPanel g {
-  cursor: pointer;
-}
-.logList button {
-  border-color: #98a7b955;
-}
-@media (max-width: 780px) {
-  .atlas .mapFilters input {
+  .stack {
     width: 100%;
-    max-width: none;
-    flex-basis: 100%;
+    justify-content: flex-end;
   }
-  .atlas .mapFilters button {
-    padding: 8px 12px;
+  .atlas .deck p,
+  .atlas .countryIndex button {
+    font-size: 0.85rem;
   }
-  .atlasPreview:has(.viewPair) {
-    display: block;
+  .atlas .chartTools button,
+  .atlas .stack button {
+    padding: 7px 10px;
   }
-  .atlasPreview h2 {
-    font-size: 1.6rem;
+}
+@media (max-width: 580px) {
+  .atlasWrap {
+    width: 94%;
   }
-  .atlasPreview .viewPair img {
-    aspect-ratio: 2.25/1;
+  .countryIndex > div {
+    column-gap: 4px;
+  }
+  .atlas .countryIndex button {
+    padding: 12px 6px;
+    overflow-wrap: anywhere;
+  }
+  .countryIndex button span:last-child {
+    gap: 3px;
+  }
+  .deck > img,
+  .deck > .viewPair {
+    width: 36%;
+  }
+  .deck .viewSwitch {
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+  .deck .viewSwitch button {
+    font-size: 0.7rem;
+    padding: 4px;
+  }
+  .deck .peakPhoto figcaption,
+  .deck .relief figcaption {
+    padding: 4px;
+  }
+  .deck .photoCredit {
+    font-size: 0.62rem;
+  }
+  .atlas .deck h2 {
+    font-size: 1.3rem;
+  }
+  .atlas .deck small {
+    font-size: 0.68rem;
+  }
+  .atlas .chartTools {
+    padding: 6px;
+    font-size: 0.85rem;
+  }
+}
+.expeditionHome.atlas .deck .viewSwitch button[aria-pressed='true'] {
+  background: #ffba81;
+  color: #101d2c;
+}
+.atlas .countryIndex h2 {
+  margin: 20px 0;
+}
+@media (min-width: 961px) {
+  .atlas .deck {
+    min-height: 215px;
   }
 }

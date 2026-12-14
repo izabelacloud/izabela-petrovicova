@@ -16,23 +16,13 @@ export default function Navigation({ home = false }) {
       }}
     >
       <a href="#/#home" aria-label={'Izabela Petrovicova · ' + t('nav.home')}>
-        <svg
-          className="mark"
-          viewBox="0 0 90 50"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="3.3"
-          strokeLinejoin="round"
-        >
-          <circle cx="62" cy="12" r="7" fill="var(--sun)" stroke="none" />
-          <path d="M2 43 23 17 30 25 45 4 73 43H2Zm15 0 13-18m5 18 10-18 5 8 4-5M66 33l6-8 15 18H73" />
-        </svg>
+        <img src="/ip.svg" width="76" height="44" className="mark" alt="IP" />
       </a>
       <nav id="nav">
         <a href="#/#expeditions">{t('site.exp')}</a>
         <a href="#/profile">{t('site.about')}</a>
         <Link to="/destinations">{t('nav.worldMap')}</Link>
-        <Link to="/work">{t('nav.work')}</Link>
+        <Link to="/adventures">{t('nav.adventures')}</Link>
       </nav>
       <LanguageSwitcher />
       <Link className="contact" to={home ? '/#contact' : '/contact'}>

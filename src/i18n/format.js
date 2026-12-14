@@ -52,7 +52,7 @@ export function field(item, key) {
 export function title(item) {
   return item.terrain
     ? field(item, 'title')
-    : item.kind === 'Countries'
+    : item.kind === 'Countries' || item.title === item.country
       ? country(item.country)
       : item.title.replace(/,$/, '');
 }

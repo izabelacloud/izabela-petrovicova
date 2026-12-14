@@ -17,7 +17,7 @@ export default function Banner() {
   const place = locations.find((l) => l.slug === category);
   const titles = {
     profile: 'story.title',
-    work: 'work.title',
+
     contact: 'contact.sendButton',
     destinations: 'site.world',
     adventures: 'nav.adventures',
@@ -54,7 +54,7 @@ export default function Banner() {
     }
   }
   const image =
-    page === 'work' || page === 'contact' || category === 'diving'
+    page === 'contact' || category === 'diving'
       ? night
       : page === 'profile' || category === 'running'
         ? dawn

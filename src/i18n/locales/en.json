@@ -1,7 +1,6 @@
 {
   "nav": {
     "home": "Home",
-    "work": "Résumé",
     "leadership": "Leadership",
     "adventures": "Adventures",
     "worldMap": "World Map",
@@ -39,21 +38,12 @@
   "tagline": "Low on air, high on life.",
   "home": {
     "heroEyebrow": "Hi, I'm",
-    "heroTitle": "Architect by profession. Adventurer by instinct.",
-    "heroSubtitle": "I spend my professional life solving complex problems and my personal life looking for harder ones.",
-    "professionalEyebrow": "Professional",
-    "professionalTitle": "Enterprise architecture, built at scale",
-    "professionalSubtitle": "Enterprise Technical Architecture Director, focused on end-to-end enterprise architecture for global organizations.",
-    "personalEyebrow": "Personal",
-    "personalSubtitle": "PADI Divemaster, mountaineer, skier and traveler, 58 of 195 countries and counting.",
-    "quote": "Every step before this one led me here. I could never have imagined how fortunate I would be to experience all of this and meet so many interesting people along the way. Every step, every breath, every experience has shaped me and let me think bigger than ever before, always seeking what this beautiful world has to give.",
     "chipGlobal": "Global citizen",
     "chipDiver": "PADI Divemaster",
     "chipMountaineer": "Mountaineer",
     "chipSkier": "Skier",
     "chipRunner": "Marathon runner",
     "chipCountries": "58 of 195 countries",
-    "spotlightEyebrow": "Latest expedition",
     "calloutDiverLabel": "Diver",
     "calloutDiverLine": "Calm under pressure, at depth.",
     "calloutMountaineerLabel": "Mountaineer",
@@ -61,29 +51,10 @@
     "calloutSkierLabel": "Skier",
     "calloutSkierLine": "4 of 7 continents skied.",
     "calloutRunnerLabel": "Runner",
-    "calloutRunnerLine": "Consistency over intensity.",
-    "closingQuote": "Stay curious enough to wonder what's possible, resilient enough to keep going when it isn't easy, and brave enough to find out. There is too much life to experience, too much world to explore, and too much within me yet to discover."
+    "calloutRunnerLine": "Consistency over intensity."
   },
   "about": {
-    "greeting": "Hi, I'm",
-    "accentLine": "Architect by profession. Adventurer by instinct.",
-    "locationLine": "A global citizen, always on the move across time zones.",
-    "p1": "For more than a decade, I have been helping global organisations solve complex business challenges through technology. My career has been built at the intersection of enterprise architecture, strategic consulting, and hands-on engineering, transforming ambitious business objectives into scalable, practical solutions that deliver measurable value.",
-    "p2": "As an <1>Enterprise Technical Architecture Director</1>, I partner with executives, business leaders, and delivery teams to design enterprise-scale digital transformation programs, with a focus on end-to-end enterprise architecture. My expertise spans Salesforce architecture, Quote-to-Cash, Revenue Lifecycle Management, CRM strategy, system integration, cloud platforms, and enterprise solution design across industries including Financial Services, Telecommunications, Manufacturing, SaaS, Analytics, and Professional Services.",
-    "p3": "I believe great architecture is never just about technology. It's about understanding people, aligning stakeholders, simplifying complexity, and creating systems that remain adaptable for years to come.",
-    "journey": "A global citizen, always on the move across time zones.",
-    "leadIntro": "The way I lead has been shaped just as much outside the office as inside it.",
-    "divemaster": "As a <1>PADI Divemaster</1>, I've learned that preparation, calm decision-making, and trust are essential when leading people in challenging environments. Overcoming fear starts in your head, and you simply never give up.",
-    "mountaineer": "As a <1>mountaineer</1>, I've experienced that meaningful achievements are built one deliberate step at a time. Success comes from resilience, planning, and adapting when conditions inevitably change, because everything is in your head: you face your fears and never give up.",
-    "marathon": "As a <1>marathon runner</1>, I've learned that consistency outperforms intensity. Long-term results come from discipline, persistence, and continuous improvement rather than quick wins. It's proof that everything is in your head: overcome the fear, and never give up.",
-    "continents": "Having <1>lived and worked across three continents</1>, I've developed a global perspective that allows me to collaborate effectively with diverse teams, understand different business cultures, and build strong relationships across organisations.",
-    "closing": "Because the best solutions don't simply solve today's problems. They create opportunities for tomorrow.",
-    "hook": "I have always been drawn to the edge of the familiar.",
-    "professional": "Professionally, that means solving complex problems, designing enterprise architectures, and leading people through ambiguity. Fifteen years in, I have learned to turn complexity into clarity, ideas into solutions, and challenges into possibilities.",
-    "personal": "Beyond technology, I seek a different kind of terrain: mountains, oceans, snow, unfamiliar places. As a PADI Divemaster, mountaineer, skier, climber and explorer, I have learned that resilience is built one difficult step at a time, that courage rarely means having no fear, and that the best views are usually earned.",
-    "sameInstinct": "Different worlds. The same instinct.",
-    "explore": "To explore. To understand. To push beyond what I thought was possible.",
-    "horizon": "And to keep moving toward whatever lies beyond the horizon."
+    "hook": "I have always been drawn to the edge of the familiar."
   },
   "adventures": {
     "eyebrow": "Adventures",
@@ -132,27 +103,6 @@
     "moment": "The moment",
     "lesson": "Lesson"
   },
-  "leadership": {
-    "eyebrow": "Leadership",
-    "title": "Calm decisions, made under real pressure",
-    "subtitle": "How the same instincts that hold up on a rock face or a dive show up in how I lead teams.",
-    "p1": "Great architecture is never just about technology. It's about understanding people, aligning stakeholders, simplifying complexity, and creating systems that remain adaptable for years to come.",
-    "p2": "In my current role, I lead critical program components end to end: client negotiations, SOW development, executive steering committees, and project governance, while orchestrating global, multi-regional programs across both waterfall and agile delivery.",
-    "quote": "Preparation, calm decision-making, and trust are essential when leading people in challenging environments.",
-    "teamHeading": "Team leadership",
-    "teamText": "I manage a team of 10 direct reports, and mentor Solution and Technical Architects as well as delivery teams of up to 80 people, building consulting capability and technical depth across the organization.",
-    "programsHeading": "Programs and initiatives",
-    "programsText": "I've led multiple pro bono AI for Good initiatives, deploying Agentforce and Data Cloud solutions to expand educational access for students from underinvested communities."
-  },
-  "work": {
-    "eyebrow": "Work",
-    "title": "Technical Architecture Director",
-    "subtitle": "A selection of the problems I've been trusted to solve. Client and implementation details are anonymized or generalized to respect confidentiality.",
-    "clientsHeading": "Clients I've worked with",
-    "executiveSummaryHeading": "Selected results",
-    "experienceHeading": "Experience",
-    "certificationsHeading": "Certifications"
-  },
   "fieldNotes": {
     "eyebrow": "Field Notes",
     "title": "Notes from the field and the office",
@@ -191,99 +141,6 @@
   "languages": {
     "heading": "Languages",
     "subtitle": "This site is available in the following languages."
-  },
-  "experience": {
-    "items": {
-      "salesforce-technical-architect-director": {
-        "role": "Technical Architect Director",
-        "scope": "Trusted advisor and strategic consultant for enterprise clients in Australia, leading technical and enterprise architecture across multi-cloud, multi-workstream Salesforce transformation programs.",
-        "responsibilities": [
-          "Define system architecture landscapes, identify gaps between current and desired end-states, and translate business goals into Salesforce ecosystem solutions",
-          "Lead client negotiations, SOW development, executive steering committees, and program governance",
-          "Mentor Solution and Technical Architects and delivery teams across engagements"
-        ],
-        "achievements": [
-          "Extended technical architecture leadership to Australian engagements including Telstra Health and Safe Transport Victoria"
-        ]
-      },
-      "salesforce-director-solution-consulting": {
-        "role": "Director, Solution Consulting",
-        "scope": "Trusted advisor and strategic consultant for enterprise clients, orchestrating global, multi-regional Salesforce transformation programs and leading technical and enterprise architecture across multi-cloud, multi-workstream engagements.",
-        "responsibilities": [
-          "Lead client negotiations, SOW development, executive steering committees, and program governance",
-          "Define system architecture landscapes, identify gaps between current and desired end-states, and translate business goals into Salesforce ecosystem solutions",
-          "Manage a team of 10 direct reports; mentor Solution and Technical Architects and delivery teams of up to 80 people"
-        ],
-        "achievements": [
-          "Spearheaded a $30M Loyalty Management re-platforming initiative, automating processes toward a planned 30% cost reduction",
-          "Directed three $1.5M workstreams, reducing deal processing time by 40% through optimized decision-making KPIs",
-          "Engaged C-suite stakeholders on Apps & Home Page Strategy, Account 360, and Account Planning initiatives",
-          "Orchestrated product roadmap prioritization across a contract portfolio exceeding $82M",
-          "Appointed Capability Stream Lead, a Director-level position overseeing capability teams through the full delivery lifecycle from strategic planning to sign-off",
-          "Recognized with an Agent of Change award for driving meaningful, AI-led transformation",
-          "Led the Professional Services Employee Advisory Council (PEAC) 'Voice of the Field' effort, running roundtables across the ANZ delivery team and turning evidence-based feedback into concrete focus areas for the organization",
-          "Led pro bono AI for Good initiatives, deploying Agentforce and Data Cloud to expand educational access for underinvested communities"
-        ]
-      },
-      "salesforce-sr-manager-solution-consulting": {
-        "role": "Sr. Manager, Solution Consulting",
-        "scope": "Led enterprise program strategy and solution consulting for global accounts, driving business transformation aligned with Salesforce best practices.",
-        "responsibilities": [
-          "Orchestrated global, multi-regional programs aligning strategic client objectives with technology capabilities",
-          "Implemented change management strategies and new operational models for business transformation",
-          "Established an enterprise-wide process standardization framework across program operations"
-        ],
-        "achievements": [
-          "Delivered business transformation resulting in accelerated turnaround times and a 20% operational cost reduction"
-        ]
-      },
-      "salesforce-sr-solution-architect": {
-        "role": "Sr. Solution Architect",
-        "scope": "Provided expert guidance on integration architecture, data migration strategy, and source control implementation across Salesforce engagements.",
-        "responsibilities": [
-          "Led discovery sessions, defined business requirements, and produced detailed system and functional designs",
-          "Documented business processes and system designs using process flow diagrams, UML, and sequence diagrams"
-        ],
-        "achievements": []
-      },
-      "apttus-sr-solution-architect": {
-        "role": "Sr. Solution Architect (progressing from Business Analyst / Configuration Engineer)",
-        "scope": "Directed full-lifecycle Apttus implementations across Configure Price Quote (CPQ), Billing Management, and Contract Lifecycle Management (CLM), based in London, UK and San Mateo, CA.",
-        "responsibilities": [
-          "Served as Enterprise Solution Architect for a global rollout replacing legacy systems with a unified platform for 20,000 users across 80+ countries",
-          "Orchestrated quoting lifecycle optimization supporting 11 integrations, 50,000 products, and 80 configurator instances",
-          "Managed client negotiations, SOW development, resource allocation, and project reporting"
-        ],
-        "achievements": []
-      },
-      "apttus-financial-analyst": {
-        "role": "Financial Analyst / T&E Deployment Lead",
-        "scope": "Led enterprise travel and expense solution implementation in San Mateo, CA, including global policy deployment and system administration.",
-        "responsibilities": [
-          "Directed revenue recognition initiatives and quarterly close processes",
-          "Developed an analytics suite for revenue tracking, commission analysis, and budget variance reporting"
-        ],
-        "achievements": []
-      },
-      "accenture-analyst-programmer": {
-        "role": "Analyst Programmer",
-        "scope": "Strategized and implemented testing procedures for an insurance quoting tool in Bratislava, Slovakia.",
-        "responsibilities": [
-          "Collaborated with development teams to ensure accessibility and clarity of testing results",
-          "Tracked defects to resolution and maintained an up-to-date defect repository"
-        ],
-        "achievements": []
-      },
-      "ibm-contract-review-analyst": {
-        "role": "Contract Review Analyst / Accounting Analyst / Operational Support",
-        "scope": "Conducted contract reviews ensuring accurate revenue recognition for complex transactions, in Bratislava, Slovakia.",
-        "responsibilities": [
-          "Executed accounting adjustments for non-standard terms per financial regulations",
-          "Established revenue and cost recognition frameworks, delivering profitability analyses with executive-level insights"
-        ],
-        "achievements": []
-      }
-    }
   },
   "locations": {
     "items": {
@@ -520,8 +377,6 @@
   "site": {
     "exp": "Expeditions",
     "about": "About me",
-    "cv": "Résumé",
-    "print": "Print or save PDF",
     "present": "Present",
     "adventurer": "Adventurer",
     "goal": "My goal is to climb, ski, dive and run a marathon on every continent.",
@@ -548,7 +403,6 @@
     "archive": "Climbing archive & map",
     "allAdv": "All adventures",
     "top": "Back to top",
-    "profile": "Full profile & languages",
     "menu": "Menu",
     "preview": "Preview only. Your message was not sent.",
     "journal": "Travel journal",
@@ -581,16 +435,10 @@
     "life": "Life between climbs",
     "beyond": "Beyond the peaks",
     "sea": "On skis & underwater",
-    "tech": "In technology",
     "peace": "I’ve never felt more alive, more present or more at peace than I do in the mountains. On a steep slope, my whole world gets small enough to fit into one breath and the next step.",
     "hope": "That quiet has carried me through some of the hardest chapters of my life. I’ve gone further than I once imagined possible. If one of my stories gets you out the door, even for a walk on a trail close to home, I’d love that.",
     "race": "In 2026 I ran 44.6 km along the Great Ocean Road, then Sydney and Melbourne. I finished Melbourne in 5:19:56, a personal best. I also ran several half marathons and completed my first sprint triathlon.",
-    "water": "When I’m planning a trip, I look for three things. What can I climb? Where can I ski? And what’s under the water? As a PADI Divemaster, I give the last question just as much thought as the first two.",
-    "summary": "I lead enterprise architecture at Salesforce in Australia. In over 16 years in technology, including 13 in the Salesforce ecosystem, I’ve worked across Europe, North America and Asia Pacific. I help teams use data and AI in their everyday work and design systems for sales and revenue.",
-    "loyalty": "Loyalty platform rebuild with a 30% operating cost reduction target",
-    "deal": "Faster deal processing across three $1.5M workstreams",
-    "users": "Users of quoting and contract systems in over 80 countries",
-    "portfolio": "Value of contracts for which I set product priorities"
+    "water": "When I’m planning a trip, I look for three things. What can I climb? Where can I ski? And what’s under the water? As a PADI Divemaster, I give the last question just as much thought as the first two."
   },
   "story": {
     "title": "My story",
@@ -601,5 +449,18 @@
     "third": "I went back alone. I knew the lower slopes by then. Sixteen hours of climbing, through the night and into daylight, finally took me to the top.",
     "quote": "There’s a reason I keep the turnaround days in my climbing log. They’re half the story.",
     "question": "Which part of a climb would you like to hear more about?"
+  },
+  "outdoors": {
+    "running": "Running",
+    "skiing": "On skis",
+    "diving": "Underwater",
+    "image": "Illustrative photo",
+    "snow": "I’ve skied on four continents. Winter has taken me from the Alps to the snow in Japan, across the Rockies and all the way to the Australian Alps and New Zealand.",
+    "water": "I’m a PADI Divemaster. My logbook takes me from the cold water of Monterey and Silfra to the reefs of French Polynesia and Fiji.",
+    "start": "Where it started",
+    "trail": "In December 2015, I climbed more than a thousand stone steps on the Inca Trail in Peru. At 4,200 metres, I turned around and saw the path disappear into the cloud forest below. Until then, I’d reached high places by car or cable car. On that pass, I could look down and trace the distance I’d covered on foot.",
+    "ice": "Three years later I was climbing stone steps again, this time through the Colombian jungle to Ciudad Perdida. Then came Alaska. On Root Glacier I traded those steps for blue ice and learned what it felt like to trust the points of my crampons. I wanted to find out where those skills could take me.",
+    "high": "In April 2023 I walked into Everest Base Camp. The following morning I got up before sunrise to climb Kala Patthar and watched the first light catch Everest. Nine months later, on 2 January, I stood on Aconcagua at 6,962 metres. Twelve of us had set out together. Three of us reached the summit.",
+    "alps": "In June 2025, I climbed my first 4,000-metre peak in the Alps, the Breithorn. Two days later, on Mont Blanc, I was on all fours on a wall of ice. On that sixteen-hour day I finally understood just how much I’d brought home from all those practice days on the glaciers in Washington."
   }
 }

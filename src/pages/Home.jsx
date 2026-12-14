@@ -7,11 +7,11 @@ import { useTranslation } from 'react-i18next';
 import portrait from '../assets/ip2.jpg';
 import stats from '../data/stats';
 import StatDisplay from '../components/StatDisplay';
-import languages from '../i18n/languages';
+import SportsLinks from '../components/SportsLinks';
 const shasta = expeditions.filter((e) => e.terrain === 'shasta');
 
 export default function Home() {
-  const { t, i18n } = useTranslation();
+  const { t } = useTranslation();
   return (
     <article className="profile">
       <div className="bio">
@@ -27,6 +27,25 @@ export default function Home() {
           </div>
         </div>
       </div>
+      <section className="chapters">
+        <div>
+          <h2>{t('outdoors.start')}</h2>
+          <p>{t('outdoors.trail')}</p>
+          <p>{t('outdoors.ice')}</p>
+          <Link to="/adventures/mountains/dead-woman-s-pass-inca-trail">
+            Inca Trail · 2015 →
+          </Link>
+        </div>
+        <Landscape item={expeditions.find((e) => e.terrain === 'inca')} />
+      </section>
+      <section className="chapters reverseChapter">
+        <div>
+          <h2>Kala Patthar &amp; Aconcagua</h2>
+          <p>{t('outdoors.high')}</p>
+          <Link to="/adventures/mountains/aconcagua">Aconcagua · 2024 →</Link>
+        </div>
+        <Landscape item={expeditions.find((e) => e.terrain === 'kala')} />
+      </section>
       <section className="returns">
         <div>
           <h2>{t('story.tries')}</h2>
@@ -46,44 +65,23 @@ export default function Home() {
           <blockquote>{t('story.quote')}</blockquote>
         </div>
       </section>
+      <section className="chapters reverseChapter">
+        <div>
+          <h2>Breithorn &amp; Mont Blanc</h2>
+          <p>{t('outdoors.alps')}</p>
+          <Link to="/adventures/mountains/mont-blanc-via-trois-monts">
+            Mont Blanc · 2025 →
+          </Link>
+        </div>
+        <Landscape item={expeditions.find((e) => e.terrain === 'blanc')} />
+      </section>
       <div className="actions">
         <Link to="/adventures/mountains">{t('site.archive')} →</Link>
         <Link to="/adventures">{t('site.allAdv')} →</Link>
       </div>
       <h2>{t('site.beyond')}</h2>
-      <div className="offTrail">
-        <section>
-          <h3>{t('site.sea')}</h3>
-          <p>{t('site.water')}</p>
-          <Link to="/adventures/diving">{t('site.dives')} →</Link>
-          <Link to="/adventures/skiing">{t('adventures.skiingLabel')} →</Link>
-        </section>
-        <section>
-          <h3>{t('site.Running')}</h3>
-          <p>{t('site.race')}</p>
-          <Link to="/adventures/running">{t('site.runs')} →</Link>
-        </section>
-        <section>
-          <h3>{t('site.tech')}</h3>
-          <p>{t('site.summary')}</p>
-          <Link to="/work">{t('nav.work')} →</Link>
-        </section>
-      </div>
+      <SportsLinks />
       <StatDisplay stats={stats} />
-      <h2>{t('languages.heading')}</h2>
-      <p>{t('languages.subtitle')}</p>
-      <div className="actions">
-        {languages.map((l) => (
-          <button
-            key={l.code}
-            lang={l.code}
-            aria-pressed={l.code === i18n.resolvedLanguage}
-            onClick={() => i18n.changeLanguage(l.code)}
-          >
-            {l.nativeName}
-          </button>
-        ))}
-      </div>
       <section className="storyContact">
         <div>
           <h2>{t('story.question')}</h2>

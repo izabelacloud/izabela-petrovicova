@@ -1,49 +1,55 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import social from '../data/social';
-import LanguageSwitcher from './LanguageSwitcher';
+
+const links = {
+  profile: 'site.about',
+  '#expeditions': 'site.exp',
+  'adventures/running': 'site.Running',
+  'adventures/skiing': 'adventures.skiingLabel',
+  'adventures/diving': 'site.Diving',
+  destinations: 'nav.worldMap',
+  contact: 'nav.contact',
+};
+const networks = {
+  instagram: 'Instagram',
+  strava: 'Strava',
+  youtube: 'YouTube',
+  spotify: 'Spotify',
+  twitter: 'X',
+  linkedin: 'LinkedIn',
+  github: 'GitHub',
+  trailblazer: 'Trailblazer',
+};
+
 export default function Footer() {
   const { t } = useTranslation();
   return (
     <footer className="end">
       <div>
-        <Link to="/">
-          Izabela Petrovicova<span>.</span>
+        <Link to="/" className="signature">
+          <img src="/ip.svg" width="62" alt="" />
+          <span>
+            Izabela Petrovicova<em>.</em>
+          </span>
         </Link>
-        <LanguageSwitcher />
+        <button
+          onClick={() => window.scrollTo({ top: 0, behavior: 'instant' })}
+        >
+          {t('site.top')} ↑
+        </button>
       </div>
       <nav>
-        {['profile', 'adventures', 'destinations', 'work', 'contact'].map(
-          (p, i) => (
-            <Link key={p} to={'/' + p}>
-              {t(
-                [
-                  'site.about',
-                  'nav.adventures',
-                  'nav.worldMap',
-                  'nav.work',
-                  'nav.contact',
-                ][i],
-              )}
-            </Link>
-          ),
-        )}
+        {Object.entries(links).map(([path, key]) => (
+          <Link key={path} to={'/' + path}>
+            {t(key)}
+          </Link>
+        ))}
       </nav>
       <div className="networks">
-        {Object.entries(social).map(([k, url], i) => (
-          <a key={k} href={url}>
-            {
-              [
-                'LinkedIn',
-                'GitHub',
-                'Instagram',
-                'X',
-                'Strava',
-                'Spotify',
-                'YouTube',
-                'Trailblazer',
-              ][i]
-            }
+        {Object.entries(networks).map(([key, name]) => (
+          <a key={key} href={social[key]}>
+            {name}
           </a>
         ))}
       </div>
