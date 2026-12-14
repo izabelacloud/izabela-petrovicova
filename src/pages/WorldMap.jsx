@@ -1,3 +1,5 @@
+import { country, title, field, note, date } from '../i18n/format';
+import { useTranslation } from 'react-i18next';
 import { useMemo, useState, useRef } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { geoEqualEarth, geoPath, geoGraticule10 } from 'd3-geo';
@@ -28,8 +30,8 @@ const grid = path(geoGraticule10());
 const years = [
   ...new Set(atlas.flatMap((a) => a.dates.map((d) => d.slice(0, 4)))),
 ].sort();
-const allYears = ['All years', ...years, 'Undated'];
-const countries = locations.sort((a, b) => a.country.localeCompare(b.country));
+
+const countries = [...locations];
 const places = atlas.map((e) => ({ ...e, xy: projection(e.coordinates) }));
 
 const countryName = (name) =>
@@ -101,6 +103,7 @@ function Silhouette({ item }) {
 }
 
 function Preview({ item, year }) {
+  const { t } = useTranslation();
   const loc = locations.find((l) => l.country === item.country);
   return (
     <aside className="atlasPreview" aria-live="polite">
@@ -112,17 +115,17 @@ function Preview({ item, year }) {
       <div>
         <span>
           {item.kind === 'Countries'
-            ? 'Visited'
-            : item.kind + ' · ' + item.country}
+            ? t('site.visits')
+            : t('site.' + item.kind) + ' · ' + country(item.country)}
         </span>
-        <h2>{item.title}</h2>
+        <h2>{title(item)}</h2>
         <p>
-          {item.date ||
+          {(item.date && date(item.date)) ||
             item.dates
               .filter((d) => year === 'All years' || d.startsWith(year))
               .map(dateLabel)
               .join(' · ') ||
-            'Year not recorded'}
+            t('site.undated')}
         </p>
         {item.terrain && (
           <>
@@ -130,21 +133,25 @@ function Preview({ item, year }) {
               {item.elevation} ·{' '}
               {item.summitted
                 ? item.summitDate
-                  ? 'Reached ' + item.summitDate
-                  : 'Completed'
-                : 'Turnaround'}
+                  ? t('adventureCategory.reached') + ' ' + date(item.summitDate)
+                  : t('adventureCategory.reached')
+                : t('site.turn')}
             </p>
-            <p>{item.moment}</p>
+            <p>{field(item, 'moment')}</p>
           </>
         )}
-        {item.depth && <p>Maximum logged depth · {item.depth} m</p>}
-        {item.note && <p>{item.note}</p>}
+        {item.depth && (
+          <p>
+            {t('site.depth')} · {item.depth} m
+          </p>
+        )}
+        {item.note && <p>{note(item.note)}</p>}
         {item.terrain ? (
           <Link to={'/adventures/mountains/' + item.slug}>
-            Read the full story
+            {t('site.read')}
           </Link>
         ) : loc ? (
-          <Link to={'/destinations/' + loc.slug}>Explore {loc.country}</Link>
+          <Link to={'/destinations/' + loc.slug}>{country(loc.country)} →</Link>
         ) : null}
       </div>
     </aside>
@@ -152,10 +159,26 @@ function Preview({ item, year }) {
 }
 
 export default function WorldMapPage() {
+  const { t, i18n } = useTranslation();
+  const yearName = (y) =>
+    y === 'All years'
+      ? t('site.years')
+      : y === 'Undated'
+        ? t('site.undated')
+        : y;
+  const lang = i18n.resolvedLanguage;
+  const [newest, setNewest] = useState(true);
+  const allYears = [
+    'All years',
+    ...(newest ? [...years].reverse() : years),
+    'Undated',
+  ];
   const [params] = useSearchParams();
   const drag = useRef(null);
   const [filter, setFilter] = useState(
-      params.get('activity') === 'Diving' ? 'Diving' : 'All',
+      Object.hasOwn(colours, params.get('activity'))
+        ? params.get('activity')
+        : 'All',
     ),
     [year, setYear] = useState('All years'),
     [query, setQuery] = useState(''),
@@ -173,15 +196,26 @@ export default function WorldMapPage() {
               (year === 'Undated'
                 ? !a.dates.length
                 : a.dates.some((d) => d.startsWith(year)))) &&
-            [a.title, a.country, a.subtitle]
+            [
+              title(a),
+              a.title,
+              country(a.country),
+              a.country,
+              a.subtitle,
+              i18n.getFixedT(lang)('site.' + a.kind),
+            ]
               .join(' ')
               .toLowerCase()
               .includes(query.toLowerCase().trim()),
         )
         .sort((a, b) =>
-          (b.dates.at(-1) || '').localeCompare(a.dates.at(-1) || ''),
+          !a.dates.length || !b.dates.length
+            ? b.dates.length - a.dates.length
+            : newest
+              ? b.dates.at(-1).localeCompare(a.dates.at(-1))
+              : a.dates[0].localeCompare(b.dates[0]),
         ),
-    [filter, year, query],
+    [filter, year, query, lang, i18n, newest],
   );
   const selected = filtered.find((e) => e.id === choice) || filtered[0];
   const visited = new Map(
@@ -213,13 +247,15 @@ export default function WorldMapPage() {
     h = 534 / zoom;
   return (
     <section className="atlas">
-      <div className="mapEyebrow">Travel journal</div>
-      <h1>Across the world</h1>
-      <p>
-        {countries.length} countries and territories ·{' '}
-        {atlas.filter((a) => a.terrain).length} climbs and treks ·{' '}
-        {atlas.filter((a) => a.kind === 'Diving').length} dive entries ·{' '}
-        {atlas.filter((a) => a.kind === 'Running').length} running events
+      <p className="totals">
+        {['regions', 'climbs', 'dives', 'runs'].map((k, i) => (
+          <span key={k}>
+            <b>
+              {atlas.filter((a) => a.kind === Object.keys(colours)[i]).length}
+            </b>{' '}
+            {t('site.' + k)}
+          </span>
+        ))}
       </p>
       <div className="mapTools mapFilters">
         {['All', ...Object.keys(colours)].map((k) => (
@@ -232,13 +268,13 @@ export default function WorldMapPage() {
             }}
           >
             {colours[k] && <i style={{ background: colours[k] }} />}
-            {k}
+            {t('site.' + k)}
           </button>
         ))}
         <input
           type="search"
-          aria-label="Search the travel log"
-          placeholder="Find a country or activity"
+          aria-label={t('site.search')}
+          placeholder={t('site.search')}
           value={query}
           onChange={(e) => {
             setQuery(e.target.value);
@@ -247,8 +283,11 @@ export default function WorldMapPage() {
         />
       </div>
       <div className="yearLine">
+        <button onClick={() => setNewest(!newest)}>
+          ⇅ {t(newest ? 'site.newest' : 'site.oldest')}
+        </button>
         <select
-          aria-label="Travel year"
+          aria-label={t('site.year')}
           value={year}
           onChange={(e) => {
             setYear(e.target.value);
@@ -256,13 +295,15 @@ export default function WorldMapPage() {
           }}
         >
           {allYears.map((y) => (
-            <option key={y}>{y}</option>
+            <option value={y} key={y}>
+              {yearName(y)}
+            </option>
           ))}
         </select>
         <input
           type="range"
-          aria-label="Travel timeline"
-          aria-valuetext={year}
+          aria-label={t('site.year')}
+          aria-valuetext={yearName(year)}
           min="0"
           max={allYears.length - 1}
           value={allYears.indexOf(year)}
@@ -273,20 +314,21 @@ export default function WorldMapPage() {
         />
         <button
           onClick={() => {
+            setNewest(true);
             setFilter('All');
             setYear('All years');
             setQuery('');
             reset();
           }}
         >
-          Reset
+          {t('site.reset')}
         </button>
       </div>
       <div className="mapLayout">
         <div className="mapPanel">
           <svg
             viewBox={[center[0] - w / 2, center[1] - h / 2, w, h].join(' ')}
-            aria-label="Countries and activities"
+            aria-label={t('nav.worldMap')}
             style={{
               touchAction: zoom > 1 ? 'none' : 'pan-y',
               cursor: zoom > 1 ? 'grab' : 'default',
@@ -356,7 +398,11 @@ export default function WorldMapPage() {
                   transform={'translate(' + a.xy + ') scale(' + 1 / zoom + ')'}
                   role="button"
                   tabIndex={0}
-                  aria-label={a.title + ' ' + a.country}
+                  aria-label={
+                    a.kind === 'Countries'
+                      ? title(a)
+                      : title(a) + ' ' + country(a.country)
+                  }
                   onFocus={(e) => {
                     if (e.target.matches(':focus-visible')) choose(a);
                   }}
@@ -397,55 +443,51 @@ export default function WorldMapPage() {
             <button
               onClick={() => resize(Math.max(1, zoom / 2))}
               disabled={zoom === 1}
-              aria-label="Zoom out"
+              aria-label={t('map.zoomOut')}
             >
               −
             </button>
             <button
               onClick={() => resize(Math.min(32, zoom * 2))}
               disabled={zoom === 32}
-              aria-label="Zoom in"
+              aria-label={t('map.zoomIn')}
             >
               +
             </button>{' '}
             <span>
-              {zoom}× ·{' '}
-              {zoom > 1 ? 'Drag to move the map' : 'Select a place to explore'}
+              {zoom}× · {zoom > 1 ? t('site.move') : t('site.select')}
             </span>
           </div>
         </div>
         {selected ? (
           <Preview item={selected} year={year} />
         ) : (
-          <p role="status">
-            No matching entries. Try another year or reset the map.
-          </p>
+          <p role="status">{t('site.none')}</p>
         )}
       </div>
       {nearby.length > 1 && (
         <div className="mapTools">
-          <span>At this location</span>
+          <span>{t('site.here')}</span>
           {nearby.map((a) => (
             <button
               key={a.id}
               aria-pressed={a === selected}
               onClick={() => choose(a)}
             >
-              {a.title} ·{' '}
+              {title(a)} ·{' '}
               {a.dates.length
                 ? dateLabel(
                     a.dates.find((d) => d.startsWith(year)) || a.dates[0],
                   )
-                : 'Undated'}
+                : t('site.undated')}
             </button>
           ))}
         </div>
       )}
-      <p className="mapNote">
-        Visits are grouped by country. Activity pins show the mountain, race or
-        general dive area.
-      </p>
-      <h2>Travel log · {filtered.length}</h2>
+      <p className="mapNote">{t('site.note')}</p>
+      <h2>
+        {t('site.journal')} · {filtered.length}
+      </h2>
       <div className="logList">
         {filtered.map((a) => (
           <button
@@ -458,32 +500,38 @@ export default function WorldMapPage() {
                 .scrollIntoView({ block: 'center' });
             }}
           >
-            <span>{a.title}</span>
+            <span>{title(a)}</span>
             <small>
-              {a.kind === 'Countries' ? 'Visited' : a.kind + ' · ' + a.country}{' '}
+              {a.kind === 'Countries'
+                ? t('site.visits')
+                : t('site.' + a.kind) + ' · ' + country(a.country)}{' '}
               ·{' '}
               {a.dates
                 .filter((d) => year === 'All years' || d.startsWith(year))
                 .map(dateLabel)
-                .join(', ') || 'Undated'}
+                .join(', ') || t('site.undated')}
             </small>
           </button>
         ))}
       </div>
-      <h2>Countries and territories</h2>
+      <h2>{t('site.regions')}</h2>
       <div className="countryList">
-        {countries.map((l) => (
-          <Link key={l.slug} to={'/destinations/' + l.slug}>
-            {l.country}
-          </Link>
-        ))}
+        {[...countries]
+          .sort((a, b) =>
+            country(a.country).localeCompare(country(b.country), lang),
+          )
+          .map((l) => (
+            <Link key={l.slug} to={'/destinations/' + l.slug}>
+              {country(l.country)}
+            </Link>
+          ))}
       </div>
       <button
         className="globeToggle"
         onClick={() => setGlobe(!globe)}
         aria-expanded={globe}
       >
-        {globe ? 'Close' : 'Open'} rotating globe
+        {t(globe ? 'site.close' : 'site.open')}
       </button>
       {globe && <WorldMap />}
     </section>

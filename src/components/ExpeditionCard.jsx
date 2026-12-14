@@ -1,3 +1,4 @@
+import { date, field } from '../i18n/format';
 import Landscape from './Landscape';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
@@ -20,7 +21,7 @@ export default function ExpeditionCard({ expedition, index = 0 }) {
           {expedition.gallery?.[0] && (
             <img
               src={expedition.gallery[0]}
-              alt={expedition.title}
+              alt={field(expedition, 'title')}
               loading="lazy"
               className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
@@ -29,12 +30,12 @@ export default function ExpeditionCard({ expedition, index = 0 }) {
       )}
       <div className="p-5">
         <p className="text-xs font-semibold uppercase tracking-wide text-accent">
-          {expedition.location}
+          {field(expedition, 'location')}
         </p>
         <h3 className="mt-1 font-display text-lg font-medium">
-          {expedition.title}
+          {field(expedition, 'title')}
         </h3>
-        <p className="mt-1 text-sm text-muted">{expedition.date}</p>
+        <p className="mt-1 text-sm text-muted">{date(expedition.date)}</p>
         <Link
           to={`/adventures/${expedition.category}/${expedition.slug}`}
           className="mt-3 inline-block text-sm font-semibold text-accent hover:underline"

@@ -1,7 +1,8 @@
 import { useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
-import Navigation from './components/Navigation';
+import { motion } from 'framer-motion';
+import Banner from './components/Banner';
+import './pages/Interior.css';
 import Footer from './components/Footer';
 import ExpeditionHome from './pages/ExpeditionHome';
 import Home from './pages/Home';
@@ -59,10 +60,10 @@ export default function App() {
   if (location.pathname === '/') return <ExpeditionHome />;
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <Navigation />
-      <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-10">
-        <AnimatePresence mode="wait">
+    <div className="interior">
+      <Banner />
+      <main className="paper">
+        <>
           <Routes location={location} key={location.pathname}>
             {routes.map(({ path, element: Element }) => (
               <Route
@@ -84,7 +85,7 @@ export default function App() {
               }
             />
           </Routes>
-        </AnimatePresence>
+        </>
       </main>
       <Footer />
     </div>

@@ -1,6 +1,6 @@
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import SectionHeading from '../components/SectionHeading';
+import { note } from '../i18n/format';
 import AdventureTimeline from '../components/AdventureTimeline';
 import MountainsMap from '../components/MountainsMap';
 import expeditions from '../data/expeditions';
@@ -9,11 +9,13 @@ import divingCerts from '../data/divingCerts';
 import { parseFirstDate } from '../utils/helpers';
 import {
   MountainIcon,
+  RunningIcon,
   DivingIcon,
   SkiingIcon,
 } from '../components/AdventureIcons';
 
 const meta = {
+  running: { Icon: RunningIcon },
   mountains: {
     labelKey: 'mountainsLabel',
     subtitleKey: 'mountainsSubtitle',
@@ -75,11 +77,13 @@ export default function AdventureCategory() {
           {t('adventures.eyebrow')}
         </span>
       </Link>
-      <SectionHeading
-        title={t(`adventures.${info.labelKey}`)}
-        subtitle={t(`adventureCategory.${info.subtitleKey}`)}
-      />
-
+      <p className="lead">
+        {t(
+          category === 'running'
+            ? 'site.race'
+            : 'adventureCategory.' + info.subtitleKey,
+        )}
+      </p>
       {category === 'diving' && (
         <div>
           <h2 className="font-display text-xl font-medium">
@@ -98,20 +102,29 @@ export default function AdventureCategory() {
         </div>
       )}
 
-      {category === 'diving' ? (
+      {['diving', 'running'].includes(category) ? (
         <section>
-          <h2 className="font-display text-2xl">Dive log</h2>
-          <Link to="/destinations?activity=Diving" className="underline">
-            Explore dives on the map
+          <h2 className="font-display text-2xl">
+            {t(category === 'diving' ? 'site.dives' : 'site.runs')}
+          </h2>
+          <Link
+            to={
+              '/destinations?activity=' +
+              (category === 'diving' ? 'Diving' : 'Running')
+            }
+            className="underline"
+          >
+            {t('nav.worldMap')} →
           </Link>
           <ul className="divide-y divide-stone/40 my-6">
             {atlas
-              .filter((a) => a.kind === 'Diving')
+              .filter((a) => a.kind.toLowerCase() === category)
               .map((a) => (
                 <li key={a.id} className="py-3">
                   <strong>{a.title}</strong>
                   <p>
                     {a.dates.map(dateLabel).join(', ')}
+                    {a.note && ' · ' + note(a.note)}
                     {a.depth ? ' · ' + a.depth + ' m' : ''}
                   </p>
                 </li>
@@ -124,7 +137,11 @@ export default function AdventureCategory() {
           <AdventureTimeline items={items} />
         </>
       ) : (
-        <p className="text-muted">{t('adventureCategory.empty')}</p>
+        <div className="ski">
+          <h2>{t('site.sea')}</h2>
+          <p>{t('site.water')}</p>
+          <Link to="/destinations">{t('nav.worldMap')} →</Link>
+        </div>
       )}
 
       <Link

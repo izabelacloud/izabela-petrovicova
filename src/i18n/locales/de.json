@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Startseite",
-    "work": "Erfahrung",
+    "work": "Lebenslauf",
     "leadership": "Führung",
     "adventures": "Abenteuer",
     "worldMap": "Weltkarte",
@@ -100,7 +100,6 @@
     "mountainsSubtitle": "6 von 7 Kontinenten bestiegen.",
     "divingSubtitle": "PADI Divemaster. 6 von 7 Kontinenten getaucht.",
     "skiingSubtitle": "4 von 7 Kontinenten Ski gefahren.",
-    "empty": "[VERIFY: add expeditions for this category]",
     "divingCertsHeading": "Zertifizierungen",
     "summitted": "Bestiegen",
     "reached": "Erreicht",
@@ -147,10 +146,10 @@
   },
   "work": {
     "eyebrow": "Arbeit",
-    "title": "Unternehmensarchitektur und Führung",
+    "title": "Direktorin für technische Architektur",
     "subtitle": "Eine Auswahl der Probleme, mit deren Lösung man mir vertraut hat. Kunden- und Umsetzungsdetails sind anonymisiert oder verallgemeinert, um die Vertraulichkeit zu respektieren.",
     "clientsHeading": "Kunden, mit denen ich zusammengearbeitet habe",
-    "executiveSummaryHeading": "Zusammenfassung",
+    "executiveSummaryHeading": "Ausgewählte Ergebnisse",
     "experienceHeading": "Erfahrung",
     "certificationsHeading": "Zertifizierungen"
   },
@@ -351,7 +350,12 @@
         "why": "Der klassische Höhepunkt des Inka-Pfads und mein erster Kontakt mit Trekking in großer Höhe zu Fuß, statt mit Auto oder Seilbahn.",
         "challenge": "Der steile, schwüle Aufstieg forderte meine Beine und Lunge mehr als die Höhe selbst, über 1.000 Steinstufen ohne technische Kletterpassagen, die die Anstrengung unterbrochen hätten.",
         "moment": "Die Ankunft am Pass und der Blick zurück ins Tal, wo sich der Pfad durch den Nebelwald darunter schlängelte.",
-        "lesson": "Höhenbeschwerden lassen sich mit einem gleichmäßigen Tempo bewältigen, auch ohne technische Bergsteigerfähigkeiten."
+        "lesson": "Höhenbeschwerden lassen sich mit einem gleichmäßigen Tempo bewältigen, auch ohne technische Bergsteigerfähigkeiten.",
+        "conditions": [
+          "Steil, heiß und schwül",
+          "Technisch einfache Tour",
+          "Höhe gut vertragen"
+        ]
       },
       "the-lost-city": {
         "title": "The Lost City",
@@ -359,7 +363,12 @@
         "why": "Eine mehrtägige Dschungeltrekkingtour zu einer präkolumbischen Ruinenstätte, gewählt wegen der Mischung aus Kultur und körperlicher Herausforderung.",
         "challenge": "Die anhaltende Hitze und Feuchtigkeit auf welligem, steilem Gelände zehrten mehr an den Kräften, als die moderate Höhenlage vermuten ließ.",
         "moment": "Das Erklimmen der letzten Steinstufen zu den Ruinen nach tagelangem Dschungeltrekking.",
-        "lesson": "Hitze und Feuchtigkeit können ein größerer limitierender Faktor sein als Höhenlage oder technischer Schwierigkeitsgrad."
+        "lesson": "Hitze und Feuchtigkeit können ein größerer limitierender Faktor sein als Höhenlage oder technischer Schwierigkeitsgrad.",
+        "conditions": [
+          "Sehr heiß und schwül",
+          "Steile Hügel",
+          "Technisch einfache Tour"
+        ]
       },
       "root-glacier-wrangell-st-elias-national-park-and-preserve": {
         "title": "Root Glacier, Wrangell, St. Elias National Park and Preserve",
@@ -367,7 +376,12 @@
         "why": "Meine erste echte Einführung in Gletscherbegehung und Eisklettern, in einem der größten Eisfelder Nordamerikas.",
         "challenge": "Zu lernen, Steigeisen und Eispickel auf Gletschereis zu vertrauen, wobei Gletscherspalten jedem Schritt echte Konsequenzen verliehen.",
         "moment": "Auf blauem Gletschereis tief im Wrangell-St.-Elias-Gebiet zu stehen, eine Landschaft anders als alles, was ich zuvor durchwandert hatte.",
-        "lesson": "Eisklettern und ein Bewusstsein für Gletscherspalten sind grundlegende Fähigkeiten, die man früh aufbauen sollte, bevor man sich an größere vergletscherte Gipfel wagt."
+        "lesson": "Eisklettern und ein Bewusstsein für Gletscherspalten sind grundlegende Fähigkeiten, die man früh aufbauen sollte, bevor man sich an größere vergletscherte Gipfel wagt.",
+        "conditions": [
+          "Steigeisen und Pickel",
+          "Eisklettern",
+          "Spaltenklettern"
+        ]
       },
       "mt-shasta-helen-lake-2022": {
         "title": "Mt. Shasta",
@@ -376,7 +390,10 @@
         "why": "Eine Trainingsbesteigung, um Fähigkeiten in Gletscherbegehung und im Umgang mit Steigeisen vor größeren Zielen aufzubauen.",
         "challenge": "Die Bedingungen an diesem Tag zwangen uns unterhalb des Helen Lake zur Umkehr, eine Erinnerung daran, dass Gipfel optional sind, Sicherheit aber nicht.",
         "moment": "Selbstrettungstechniken und Steigeisentechnik im Schneefeld unterhalb des Gipfels zu üben.",
-        "lesson": "Vor dem Gipfel umzukehren ist immer noch eine erfolgreiche Besteigung, wenn es das Team sicher hält."
+        "lesson": "Vor dem Gipfel umzukehren ist immer noch eine erfolgreiche Besteigung, wenn es das Team sicher hält.",
+        "conditions": [
+          "Steigeisen und Pickel"
+        ]
       },
       "mt-whitney-2022": {
         "title": "Mt. Whitney",
@@ -384,7 +401,11 @@
         "why": "Der höchste Gipfel der zusammenhängenden USA und ein natürlicher nächster Schritt nach Shasta, um die Ausdauer in der Höhe zu testen.",
         "challenge": "Ein langer, nicht-technischer Anstieg, bei dem Fitness und Tempo mehr zählten als jede einzelne technische Bewegung.",
         "moment": "Die Höhe auch dann noch gut zu bewältigen, als sich der Tag lange hinzog.",
-        "lesson": "Ausdauer und Tempo tragen eine Besteigung genauso wie technisches Können."
+        "lesson": "Ausdauer und Tempo tragen eine Besteigung genauso wie technisches Können.",
+        "conditions": [
+          "Technisch einfache Tour",
+          "Höhe gut vertragen"
+        ]
       },
       "half-dome-2022": {
         "title": "Half Dome",
@@ -392,7 +413,11 @@
         "why": "Eine ikonische Tageswanderung im Yosemite, die mit der exponierten Kabelroute zum Gipfel ihren Höhepunkt fand.",
         "challenge": "Der letzte, mit Kabeln gesicherte Abschnitt über die Granitkuppel erforderte ruhige Nerven statt technischer Ausrüstung.",
         "moment": "Der Gipfelmoment auf Half Dome mit dem Yosemite Valley, das sich darunter ausbreitete.",
-        "lesson": "Exposition, nicht Höhenlage oder technischer Schwierigkeitsgrad, ist manchmal die eigentliche Prüfung einer Besteigung."
+        "lesson": "Exposition, nicht Höhenlage oder technischer Schwierigkeitsgrad, ist manchmal die eigentliche Prüfung einer Besteigung.",
+        "conditions": [
+          "Technisch einfache Tour",
+          "Höhe gut vertragen"
+        ]
       },
       "mt-kilimanjaro": {
         "title": "Mt. Kilimanjaro",
@@ -400,7 +425,12 @@
         "why": "Der höchste Gipfel Afrikas und meine erste mehrtägige Expeditionsbesteigung oberhalb von 5.000 Metern.",
         "challenge": "Sechs Tage stetiger Höhengewinn, mit dem letzten steilen Anstieg zum Uhuru Peak, der die Ausdauer in der dünnen Luft auf die Probe stellte.",
         "moment": "Den Sonnenaufgang vom Gipfel aus zu beobachten, nach einem nächtlichen Anstieg durch das steile Geröll zum Kraterrand.",
-        "lesson": "Langsame, stetige Akklimatisierung über mehrere Tage zahlt sich mehr aus als bloße Fitness allein."
+        "lesson": "Langsame, stetige Akklimatisierung über mehrere Tage zahlt sich mehr aus als bloße Fitness allein.",
+        "conditions": [
+          "Technisch einfache Tour",
+          "Steile Abschnitte",
+          "Höhe gut vertragen"
+        ]
       },
       "mt-everest-base-camp": {
         "title": "Mt. Everest Base Camp",
@@ -408,7 +438,13 @@
         "why": "Ein Trek zum Fuß des höchsten Bergs der Welt, durch das Khumbu-Tal und seine Sherpa-Dörfer.",
         "challenge": "Zehn Tage kumulativer Höhengewinn und Nächte bei minus 15 Grad, mit steilen Wegabschnitten, die täglich die Ausdauer forderten.",
         "moment": "Am Base Camp zu stehen, mit dem aufragenden Khumbu-Eisfall darüber und dem Everest selbst endlich in Sicht.",
-        "lesson": "Mehrtägige Höhentrekkings honorieren Geduld, der Körper braucht Zeit, keine Kraft, um sich anzupassen."
+        "lesson": "Mehrtägige Höhentrekkings honorieren Geduld, der Körper braucht Zeit, keine Kraft, um sich anzupassen.",
+        "conditions": [
+          "Technisch einfache Tour",
+          "Steile Abschnitte",
+          "Höhe gut vertragen",
+          "−15°C"
+        ]
       },
       "kala-patthar": {
         "title": "Kala Patthar",
@@ -416,7 +452,12 @@
         "why": "Der höchste Punkt des Everest-Base-Camp-Treks, bestiegen am Tag nach der Ankunft im Base Camp für die beste Aussicht auf den Everest selbst.",
         "challenge": "Die bis dahin größte Höhe, die ich je erreicht hatte, bei einem steilen Aufstieg vor Sonnenaufgang in der Kälte.",
         "moment": "Zu beobachten, wie das Sonnenaufgangslicht den Gipfel des Everest vom Aussichtspunkt Kala Patthar aus trifft.",
-        "lesson": "Der zusätzliche Aufstieg über das Base Camp hinaus lohnt sich für die Perspektive, die er auf das gesamte Gebirge gibt."
+        "lesson": "Der zusätzliche Aufstieg über das Base Camp hinaus lohnt sich für die Perspektive, die er auf das gesamte Gebirge gibt.",
+        "conditions": [
+          "Technisch einfache Tour",
+          "Steile Abschnitte",
+          "Höhe gut vertragen"
+        ]
       },
       "mt-shasta-helen-lake-2023": {
         "title": "Mt. Shasta",
@@ -425,7 +466,14 @@
         "why": "Eine Rückkehr zum Shasta, um Seilbegehung und Gletscherspaltenrettung zu trainieren, Fähigkeiten, die der frühere Versuch nicht erforderte.",
         "challenge": "Das Wetter hielt uns wieder vom Gipfel ab, doch das technische Training war das eigentliche Ziel der Besteigung.",
         "moment": "Lawinen- und Gletscherspaltenrettungsübungen als Seilteam direkt am Berg zu praktizieren, nicht im Klassenzimmer.",
-        "lesson": "Rettungsfähigkeiten werden erst real, wenn sie unter echten Bergbedingungen geübt werden."
+        "lesson": "Rettungsfähigkeiten werden erst real, wenn sie unter echten Bergbedingungen geübt werden.",
+        "conditions": [
+          "In der Seilschaft",
+          "Steile Abschnitte",
+          "Steigeisen und Pickel",
+          "Lawinen- und Spaltenrettung",
+          "Übung zur Selbstbremsung"
+        ]
       },
       "mt-whitney-2023": {
         "title": "Mt. Whitney",
@@ -433,7 +481,12 @@
         "why": "Ein zweiter Versuch am Whitney, dieses Mal über eine steilere, technischere Route, um auf den vorherigen Trainingsbesteigungen aufzubauen.",
         "challenge": "Steiler Schnee und anhaltende Lawinengefahr zwangen das Team kurz vor dem Gipfel zur Umkehr.",
         "moment": "Lawinenrettungsübungen an den Hängen des Whitney als Teil der Besteigung selbst durchzuführen.",
-        "lesson": "Nicht jede technische Besteigung muss am Gipfel enden, um es wert zu sein."
+        "lesson": "Nicht jede technische Besteigung muss am Gipfel enden, um es wert zu sein.",
+        "conditions": [
+          "Steigeisen und Pickel",
+          "Steile Abschnitte",
+          "Lawinenrettungstraining"
+        ]
       },
       "mt-rainier-muir-camp-no-summit-conditions": {
         "title": "Mt. Rainier",
@@ -442,7 +495,17 @@
         "why": "Ein vergletscherter Vulkan, bestiegen mit einem Freund, um Seiltechnik und Knotenkunde vor größeren Zielen wie Aconcagua aufzubauen.",
         "challenge": "Wir hielten am Camp Muir an, anstatt den Gipfel anzustreben, bei minus 10 Grad und steiler Gletscherbegehung, die das Seilteam forderten.",
         "moment": "Kletterknoten zu binden und Selbstrettung auf dem Gletscher des Rainier zu üben, mit einem engen Freund an meiner Seite.",
-        "lesson": "Technisches Können mit dem richtigen Partner aufzubauen zählt mehr, als jedem Gipfel nachzujagen."
+        "lesson": "Technisches Können mit dem richtigen Partner aufzubauen zählt mehr, als jedem Gipfel nachzujagen.",
+        "conditions": [
+          "Gruppentour",
+          "In der Seilschaft",
+          "Steile Abschnitte",
+          "Steigeisen und Pickel",
+          "Übung zur Selbstbremsung",
+          "Kletterknoten",
+          "−10°C",
+          "Mit einem Freund"
+        ]
       },
       "aconcagua": {
         "title": "Aconcagua",
@@ -450,7 +513,15 @@
         "why": "Der höchste Gipfel außerhalb Asiens und die bis dahin größte Prüfung all dessen, was ich durch die Trainingsbesteigungen am Shasta, Whitney und Rainier aufgebaut hatte.",
         "challenge": "Zweieinhalb Wochen in der Höhe, minus 30 Grad am Gipfeltag, und ein Team, das bis zum Gipfel auf nur 3 von 12 zusammenschmolz.",
         "moment": "Auf dem Gipfel des höchsten Bergs Amerikas zu stehen, als eine von nur drei Personen aus der Gruppe, die es geschafft hatten.",
-        "lesson": "An großen Bergen entscheiden der Berg und das Wetter, wer den Gipfel erreicht, nicht allein Fitness oder Entschlossenheit."
+        "lesson": "An großen Bergen entscheiden der Berg und das Wetter, wer den Gipfel erreicht, nicht allein Fitness oder Entschlossenheit.",
+        "conditions": [
+          "Gruppentour",
+          "Steile Abschnitte",
+          "−30°C",
+          "Steigeisen",
+          "Höhe gut vertragen",
+          "3 von 12 erreichten den Gipfel"
+        ]
       },
       "mt-baker": {
         "title": "Mt. Baker",
@@ -458,7 +529,18 @@
         "why": "Ein stark vergletscherter Vulkan in den Cascades und eine Gelegenheit, die auf Aconcagua verfeinerten Seil- und Rettungsfähigkeiten voll einzusetzen.",
         "challenge": "Die Navigation durch Gletscherspaltenfelder als Seilteam bei minus 15 Grad, mit dem vollen Werkzeugkasten aus Knoten und Rettungstechnik im Einsatz.",
         "moment": "Den Gipfel als Teil eines gut organisierten Seilteams nach zwei Tagen technischer Gletscherbegehung zu erreichen.",
-        "lesson": "Die stetige Ansammlung technischer Fähigkeiten über kleinere Besteigungen hinweg macht größere vergletscherte Gipfel erreichbar."
+        "lesson": "Die stetige Ansammlung technischer Fähigkeiten über kleinere Besteigungen hinweg macht größere vergletscherte Gipfel erreichbar.",
+        "conditions": [
+          "Gruppentour",
+          "In der Seilschaft",
+          "Steile Abschnitte",
+          "Steigeisen und Pickel",
+          "Lawinen- und Spaltenrettung",
+          "Übung zur Selbstbremsung",
+          "Kletterknoten",
+          "Achter, Schmetterling, Prusik",
+          "−15°C"
+        ]
       },
       "half-dome-2024": {
         "title": "Half Dome",
@@ -466,7 +548,12 @@
         "why": "Eine Rückkehr zu einem vertrauten Pfad, dieses Mal solo, um die Selbstständigkeit auf einer Besteigung zu testen, die ich zuvor schon mit anderen unternommen hatte.",
         "challenge": "Tempo, Navigation und Entscheidungsfindung ganz allein zu bewältigen, ohne jemanden, mit dem ich die Last teilen konnte.",
         "moment": "Allein auf dem Gipfel zu stehen, nachdem ich jede Entscheidung am Berg selbst getroffen hatte.",
-        "lesson": "Eine bekannte Route solo zu gehen baut eine andere Art von Selbstvertrauen auf, als sie mit einer Gruppe zu gehen."
+        "lesson": "Eine bekannte Route solo zu gehen baut eine andere Art von Selbstvertrauen auf, als sie mit einer Gruppe zu gehen.",
+        "conditions": [
+          "Solotour",
+          "Technisch einfache Tour",
+          "Höhe gut vertragen"
+        ]
       },
       "mt-whitney-2024": {
         "title": "Mt. Whitney",
@@ -474,7 +561,13 @@
         "why": "Eine späte Solo-Rückkehr, um den Whitney endlich zu besteigen, nachdem zwei frühere Versuche an den Bedingungen gescheitert waren.",
         "challenge": "Allein durch eine Nacht bei minus 25 Grad zu campieren, vor einem steilen, auf Steigeisen angewiesenen Anstieg zum Gipfel.",
         "moment": "Endlich den Gipfel des Whitney solo zu erreichen, nachdem zwei vorherige Versuche kurz vor dem Ziel geendet hatten.",
-        "lesson": "Beharrlichkeit über mehrere Versuche hinweg und die Bereitschaft, allein zurückzukehren, ist es, was einen Gipfel letztlich gelingen lässt."
+        "lesson": "Beharrlichkeit über mehrere Versuche hinweg und die Bereitschaft, allein zurückzukehren, ist es, was einen Gipfel letztlich gelingen lässt.",
+        "conditions": [
+          "Solotour",
+          "Steile Abschnitte",
+          "Steigeisen und Pickel",
+          "Zelten bei −25 °C"
+        ]
       },
       "mt-shasta": {
         "title": "Mt. Shasta",
@@ -482,7 +575,13 @@
         "why": "Ein dritter Versuch am Shasta, dieses Mal solo, um endlich einen Gipfel zu bezwingen, der mich zuvor zweimal zur Umkehr gezwungen hatte.",
         "challenge": "Ein anstrengender 16-stündiger Anstieg durch die Nacht bis in den Tag hinein, allein, auf sehr steilem Gelände.",
         "moment": "Nach 16 Stunden am Berg den Gipfel des Shasta zu erreichen, der dritte Versuch war der entscheidende.",
-        "lesson": "Manche Gipfel erfordern mehrere Versuche, und der Solo-Versuch ist oft derjenige, der schließlich gelingt."
+        "lesson": "Manche Gipfel erfordern mehrere Versuche, und der Solo-Versuch ist oft derjenige, der schließlich gelingt.",
+        "conditions": [
+          "Solotour",
+          "Sehr steile Passagen",
+          "Steigeisen und Pickel",
+          "16 Stunden durch Nacht und Tag"
+        ]
       },
       "breithorn": {
         "title": "Breithorn",
@@ -490,7 +589,12 @@
         "why": "Ein Schweizer Viertausender, bestiegen als Aufwärm- und Akklimatisierungsschritt zwei Tage vor dem Mont Blanc.",
         "challenge": "Seilbegehung auf dem Gletscher in einem 2x3-Team, mit steilen Abschnitten, die sorgfältige Steigeisenarbeit erforderten.",
         "moment": "Meinen ersten alpinen Viertausender zu besteigen, mit dem Mont-Blanc-Massiv sichtbar in der Ferne.",
-        "lesson": "Eine kürzere Akklimatisierungsbesteigung direkt vor einem größeren Ziel macht den anschließenden schwereren Tag besser bewältigbar."
+        "lesson": "Eine kürzere Akklimatisierungsbesteigung direkt vor einem größeren Ziel macht den anschließenden schwereren Tag besser bewältigbar.",
+        "conditions": [
+          "Steile Abschnitte",
+          "Steigeisen und Pickel",
+          "Zwei Dreierseilschaften"
+        ]
       },
       "mont-blanc-via-trois-monts": {
         "title": "Mont Blanc via Trois Monts",
@@ -498,7 +602,14 @@
         "why": "Der höchste Gipfel der Alpen und der Höhepunkt jahrelangen Aufbaus von Gletscher- und Seiltechnik am Rainier, Baker und Aconcagua.",
         "challenge": "Ein 16-stündiger Gipfeltag mit Sprüngen über Gletscherspalten, dem Erklettern einer nahezu senkrechten Wand auf allen vieren und durchgehender Seilbegehung über exponiertes Gelände.",
         "moment": "Auf dem Dach Westeuropas zu stehen, nach dem technisch anspruchsvollsten Klettertag, den ich bis dahin erlebt hatte.",
-        "lesson": "Die schwersten Besteigungen sind jene, bei denen jede zuvor erlernte Fähigkeit, Seiltechnik, Gletscherspaltenüberquerung, Ausdauer, gleichzeitig zum Einsatz kommt."
+        "lesson": "Die schwersten Besteigungen sind jene, bei denen jede zuvor erlernte Fähigkeit, Seiltechnik, Gletscherspaltenüberquerung, Ausdauer, gleichzeitig zum Einsatz kommt.",
+        "conditions": [
+          "Sehr steile Passagen",
+          "Spaltensprünge, senkrechte Wand und Klettern auf allen vieren",
+          "Steigeisen und Pickel",
+          "16h",
+          "Zwei Dreierseilschaften"
+        ]
       },
       "mount-kosciuszko": {
         "title": "Mount Kosciuszko",
@@ -506,7 +617,12 @@
         "why": "Der höchste Gipfel auf dem australischen Festland und eine Gelegenheit, einen siebten Kontinental-Höhepunkt zur Liste hinzuzufügen.",
         "challenge": "Kalter, böiger Wind auf einem sonst nicht-technischen Pfad machte die Besteigung eher kräftezehrend als schwierig.",
         "moment": "Den Gipfel des Kosciuszko in starken Windböen zu erreichen, ein deutlicher Kontrast zu den vergletscherten Giganten, die zuvor bestiegen wurden.",
-        "lesson": "Nicht jeder Gipfel muss technisch sein, um es wert zu sein, manchmal sind Wind und Kälte die ganze Geschichte."
+        "lesson": "Nicht jeder Gipfel muss technisch sein, um es wert zu sein, manchmal sind Wind und Kälte die ganze Geschichte.",
+        "conditions": [
+          "Technisch einfache Tour",
+          "Steile Abschnitte",
+          "Kalte Windböen"
+        ]
       }
     },
     "continents": {
@@ -517,5 +633,81 @@
       "Europe": "Europa",
       "Australia": "Australien"
     }
+  },
+  "site": {
+    "exp": "Expeditionen",
+    "about": "Über mich",
+    "cv": "Lebenslauf",
+    "print": "Drucken oder als PDF speichern",
+    "present": "heute",
+    "adventurer": "Abenteurerin",
+    "goal": "Auf jedem Kontinent möchte ich bergsteigen, Ski fahren, tauchen und einen Marathon laufen.",
+    "explore": "Expeditionen entdecken",
+    "scroll": "Weiter scrollen",
+    "landscape": "Landschaft wählen",
+    "sun": "Sonnenaufgang",
+    "snow": "Verschneite Grate",
+    "stars": "Sternenhimmel",
+    "newest": "Neueste zuerst",
+    "oldest": "Älteste zuerst",
+    "jump": "Tour auswählen",
+    "skip": "Überspringen",
+    "timeline": "Touren im Zeitverlauf",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "read": "Ganze Geschichte",
+    "back": "Zur Tour auf der Zeitleiste",
+    "turn": "Umkehr",
+    "photo": "Foto",
+    "terrain": "Gelände",
+    "scale": "Gelände · Höhen überzeichnet",
+    "crop": "Ausschnitt",
+    "archive": "Tourenarchiv und Karte",
+    "allAdv": "Alle Abenteuer",
+    "top": "Nach oben",
+    "profile": "Profil und Sprachen",
+    "menu": "Menü",
+    "preview": "In der Vorschau werden keine Nachrichten gesendet.",
+    "journal": "Reisetagebuch",
+    "world": "Rund um die Welt",
+    "All": "Alle",
+    "Countries": "Länder",
+    "Climbing": "Bergsteigen",
+    "Diving": "Tauchen",
+    "Running": "Laufen",
+    "regions": "Länder und Gebiete",
+    "climbs": "Besteigungen und Trekkingtouren",
+    "dives": "Tauchlogbuch",
+    "runs": "Laufwettbewerbe",
+    "search": "Land oder Aktivität suchen",
+    "year": "Reisejahr",
+    "years": "Alle Jahre",
+    "undated": "Ohne Datum",
+    "reset": "Zurücksetzen",
+    "move": "Karte ziehen",
+    "select": "Ort auswählen",
+    "none": "Keine Einträge. Anderes Jahr wählen.",
+    "here": "An diesem Ort",
+    "visits": "Besuche",
+    "depth": "Maximale Tiefe",
+    "open": "Globus anzeigen",
+    "close": "Globus ausblenden",
+    "note": "Reisen sind nach Ländern gruppiert. Markierungen zeigen Gipfel, Läufe und Tauchgebiete.",
+    "pb": "Persönliche Bestzeit",
+    "four": "Vier Tauchgänge",
+    "life": "Zwischen den Touren",
+    "beyond": "Jenseits der Gipfel",
+    "sea": "Auf Skiern und unter Wasser",
+    "tech": "Technologie",
+    "peace": "Nirgends fühle ich mich so lebendig, so gegenwärtig und so im Frieden wie in den Bergen. Am steilen Hang besteht meine Welt aus einem Atemzug und dem nächsten Schritt.",
+    "hope": "Diese Stille hat mich durch schwere Zeiten getragen. Ich bin weiter gekommen, als ich je dachte. Wenn dich eine Geschichte nach draußen lockt, auch nur auf einen Weg vor der Haustür, freut mich das.",
+    "shasta": "Ich komme aus der Slowakei. Am Kilimandscharo sah ich den Sonnenaufgang, am Aconcagua feierte ich Neujahr. Am Shasta kehrte ich zuerst unterhalb des Helen Lake um, beim zweiten Mal übte ich Lawinenrettung. Im Mai 2025 stand ich nach 16 Stunden allein oben. Auch die Umkehr gehört ins Tourenbuch.",
+    "race": "2026 lief ich 44,6 km auf der Great Ocean Road und dann die Marathons in Sydney und Melbourne. In Melbourne lief ich Bestzeit in 5:19:56. Dazu kamen mehrere Halbmarathons und mein erster Sprinttriathlon.",
+    "water": "Wohin kann ich steigen, wo Ski fahren und was liegt unter Wasser? Als PADI Divemaster ist mir die letzte Frage bei der Reiseplanung genauso wichtig.",
+    "summary": "Ich leite die Unternehmensarchitektur bei Salesforce in Australien. Seit über 16 Jahren arbeite ich in der IT, davon 13 im Salesforce-Umfeld. In Europa, Nordamerika und im asiatisch-pazifischen Raum unterstütze ich Teams bei Datenstrategie, KI und Vertriebssystemen.",
+    "loyalty": "Neubau einer Treueplattform mit dem Ziel, Betriebskosten um 30 % zu senken",
+    "deal": "Schnellere Auftragsbearbeitung in drei Projekten zu je 1,5 Mio. USD",
+    "users": "Nutzer der Angebots- und Vertragssysteme in über 80 Ländern",
+    "portfolio": "Vertragsvolumen, für das ich Produktprioritäten festlegte"
   }
 }

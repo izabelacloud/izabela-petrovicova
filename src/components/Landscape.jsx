@@ -1,6 +1,9 @@
+import { useTranslation } from 'react-i18next';
+import { field } from '../i18n/format';
 import photos from '../data/landscapes.json';
 
 export function Credit({ item }) {
+  const { t } = useTranslation();
   const photo = photos[item.terrain];
   return (
     <span className="photoCredit">
@@ -19,7 +22,7 @@ export function Credit({ item }) {
       <a href={photo.href} target="_blank" rel="noreferrer">
         {photo.license}
       </a>{' '}
-      · Cropped
+      · {t('site.crop')}
     </span>
   );
 }
@@ -29,7 +32,7 @@ export default function Landscape({ item, backdrop = false }) {
     <img
       key={item.terrain}
       loading="lazy"
-      alt={photos[item.terrain].label}
+      alt={field(item, 'title')}
       src={'/landscapes/' + item.terrain + '.webp'}
     />
   );

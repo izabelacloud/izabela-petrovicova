@@ -1,9 +1,12 @@
+import { useTranslation } from 'react-i18next';
+import { field } from '../i18n/format';
 import { useEffect, useRef } from 'react';
 import relief from '../data/relief.json';
 
 // Each 88 × 66 grid is local elevation scaled to 0–255, north first.
 // Paint the far ridges first so nearer slopes occlude them.
 export default function Terrain({ item }) {
+  const { t } = useTranslation();
   const canvas = useRef(null);
   useEffect(() => {
     const ctx = canvas.current.getContext('2d');
@@ -65,10 +68,10 @@ export default function Terrain({ item }) {
         width="1000"
         height="480"
         role="img"
-        aria-label={'Terrain near ' + item.title + ', ' + item.location}
+        aria-label={t('site.terrain') + ' · ' + field(item, 'title')}
       />
       <figcaption>
-        Area terrain · vertical scale exaggerated ·{' '}
+        {t('site.scale')} ·{' '}
         <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">
           Mapzen &amp; contributors
         </a>

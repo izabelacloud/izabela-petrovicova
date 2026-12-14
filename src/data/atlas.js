@@ -21,16 +21,13 @@ const climbs = expeditions
       dates: [...new Set(dates)],
     };
   });
-const trips=locations.map(l=>({...l,kind:'Countries',title:l.country}));
+const trips = locations.map((l) => ({
+  ...l,
+  kind: 'Countries',
+  title: l.country,
+}));
 export const atlas = [...trips, ...activities, ...climbs].map((item, id) => ({
   ...item,
   id,
 }));
-export const dateLabel = (d) =>
-  d.length === 4
-    ? d
-    : new Date(d + '-01T00:00:00Z').toLocaleDateString('en-GB', {
-        year: 'numeric',
-        month: 'short',
-        timeZone: 'UTC',
-      });
+export { date as dateLabel } from '../i18n/format';

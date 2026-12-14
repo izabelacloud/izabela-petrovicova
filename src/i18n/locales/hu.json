@@ -1,7 +1,7 @@
 {
   "nav": {
     "home": "Kezdőlap",
-    "work": "Tapasztalat",
+    "work": "Önéletrajz",
     "leadership": "Vezetés",
     "adventures": "Kalandok",
     "worldMap": "Világtérkép",
@@ -100,7 +100,6 @@
     "mountainsSubtitle": "6 a 7 kontinensből megmászva.",
     "divingSubtitle": "PADI Divemaster. 6 a 7 kontinensből merülve.",
     "skiingSubtitle": "4 a 7 kontinensből síelve.",
-    "empty": "[VERIFY: add expeditions for this category]",
     "divingCertsHeading": "Minősítések",
     "summitted": "Megmászva",
     "reached": "Elérve",
@@ -147,10 +146,10 @@
   },
   "work": {
     "eyebrow": "Munka",
-    "title": "Vállalati architektúra és vezetés",
+    "title": "Műszaki architektúráért felelős igazgató",
     "subtitle": "Válogatás azokból a problémákból, amelyek megoldásával megbíztak. Az ügyfél- és megvalósítási részleteket anonimizáltuk vagy általánosítottuk a titoktartás érdekében.",
     "clientsHeading": "Ügyfelek, akikkel dolgoztam",
-    "executiveSummaryHeading": "Vezetői összefoglaló",
+    "executiveSummaryHeading": "Kiemelt eredmények",
     "experienceHeading": "Tapasztalat",
     "certificationsHeading": "Minősítések"
   },
@@ -351,7 +350,12 @@
         "why": "Az Inka-ösvény klasszikus magaslati pontja, és az első ízelítőm a magassági trekkelésből gyalogosan, autó vagy drótkötélpálya helyett.",
         "challenge": "A meredek, párás emelkedő jobban megterhelte a lábamat és a légzésemet, mint a magasság önmagában, több mint 1000 kőlépcsőn át, technikai mászás nélkül, amely megtörte volna a monoton gyaloglást.",
         "moment": "A hágó elérése, és visszatekintés a völgybe, ahol az ösvény a felhőerdőn át kanyarog alattam.",
-        "lesson": "A magassági kellemetlenség kezelhető egyenletes tempóval, még technikai hegymászó tudás nélkül is."
+        "lesson": "A magassági kellemetlenség kezelhető egyenletes tempóval, még technikai hegymászó tudás nélkül is.",
+        "conditions": [
+          "Meredek, forró és párás",
+          "Technikai nehézségek nélkül",
+          "Jól bírtam a magasságot"
+        ]
       },
       "the-lost-city": {
         "title": "The Lost City",
@@ -359,7 +363,12 @@
         "why": "Több napos dzsungeltrekk egy pre-kolumbiai romvárosig, a kultúra és a fizikai kihívás keveréke miatt választva.",
         "challenge": "A könyörtelen hőség és páratartalom a hullámzó, meredek terepen fárasztóbbá tette ezt, mint amit a mérsékelt magasság alapján gondolna az ember.",
         "moment": "Az utolsó kőlépcsők megmászása a romokba, több napos dzsungeltrekk után.",
-        "lesson": "A hőség és a páratartalom nagyobb korlátozó tényező lehet, mint a magasság vagy a technikai nehézség."
+        "lesson": "A hőség és a páratartalom nagyobb korlátozó tényező lehet, mint a magasság vagy a technikai nehézség.",
+        "conditions": [
+          "Nagy hőség és páratartalom",
+          "Meredek dombok",
+          "Technikai nehézségek nélkül"
+        ]
       },
       "root-glacier-wrangell-st-elias-national-park-and-preserve": {
         "title": "Root Glacier, Wrangell, St. Elias National Park and Preserve",
@@ -367,7 +376,12 @@
         "why": "Az első valódi bevezetésem a gleccseren való közlekedésbe és a jégmászásba, Észak-Amerika egyik legnagyobb jégmezőjén.",
         "challenge": "Megtanulni bízni a mászóvasakban és a jégcsákányban gleccserjégen, ahol a repedések valódi következményekkel jártak minden lépésnél.",
         "moment": "Kék gleccserjégen állni Wrangell-St. Elias belsejében, egy olyan táj közepén, amilyenben még soha nem trekkeltem.",
-        "lesson": "A jégmászás és a repedésekkel kapcsolatos tudatosság alapvető készségek, amelyeket korán érdemes kiépíteni, mielőtt nagyobb gleccseres csúcsokra vállalkoznánk."
+        "lesson": "A jégmászás és a repedésekkel kapcsolatos tudatosság alapvető készségek, amelyeket korán érdemes kiépíteni, mielőtt nagyobb gleccseres csúcsokra vállalkoznánk.",
+        "conditions": [
+          "Hágóvas és jégcsákány",
+          "Jégmászás",
+          "Mászás gleccserhasadékban"
+        ]
       },
       "mt-shasta-helen-lake-2022": {
         "title": "Mt. Shasta",
@@ -376,7 +390,10 @@
         "why": "Edzőmászás a gleccseres közlekedési és mászóvas-technikai készségek fejlesztésére, nagyobb célok előtt.",
         "challenge": "Az aznapi körülmények miatt vissza kellett fordulnunk a Helen Lake alatt, emlékeztetve arra, hogy a csúcs elérése opcionális, a biztonság nem.",
         "moment": "Önbiztosítási technika és mászóvas-gyakorlás a hómezőn, a csúcs alatt.",
-        "lesson": "A visszafordulás a csúcs előtt még mindig sikeres mászásnak számít, ha ezzel biztonságban tartjuk a csapatot."
+        "lesson": "A visszafordulás a csúcs előtt még mindig sikeres mászásnak számít, ha ezzel biztonságban tartjuk a csapatot.",
+        "conditions": [
+          "Hágóvas és jégcsákány"
+        ]
       },
       "mt-whitney-2022": {
         "title": "Mt. Whitney",
@@ -384,7 +401,11 @@
         "why": "Az Egyesült Államok szárazföldi részének legmagasabb csúcsa, és természetes következő lépés a Shasta után, hogy teszteljem az állóképességemet magasban.",
         "challenge": "Egy hosszú, nem technikai mászás, ahol a fizikai állapot és a tempó jobban számított, mint bármelyik technikai mozdulat.",
         "moment": "A magasság kényelmes kezelése, még akkor is, amikor a nap egyre hosszabbra nyúlt.",
-        "lesson": "Az állóképesség és a tempó ugyanannyira meghatározza egy mászást, mint a technikai tudás."
+        "lesson": "Az állóképesség és a tempó ugyanannyira meghatározza egy mászást, mint a technikai tudás.",
+        "conditions": [
+          "Technikai nehézségek nélkül",
+          "Jól bírtam a magasságot"
+        ]
       },
       "half-dome-2022": {
         "title": "Half Dome",
@@ -392,7 +413,11 @@
         "why": "Egy ikonikus Yosemite-i egynapos túra, amelyet a csúcsra vezető, kitett drótkötél-útvonal koronáz meg.",
         "challenge": "Az utolsó, drótkötéllel segített szakasz a gránitkupolán inkább nyugodt idegeket követelt, mint technikai felszerelést.",
         "moment": "A Half Dome tetején állva, alattam a Yosemite-völggyel.",
-        "lesson": "Néha nem a magasság vagy a technikai fok, hanem a kitettség a mászás valódi próbája."
+        "lesson": "Néha nem a magasság vagy a technikai fok, hanem a kitettség a mászás valódi próbája.",
+        "conditions": [
+          "Technikai nehézségek nélkül",
+          "Jól bírtam a magasságot"
+        ]
       },
       "mt-kilimanjaro": {
         "title": "Mt. Kilimanjaro",
@@ -400,7 +425,12 @@
         "why": "Afrika legmagasabb csúcsa, és az első több napos, expedíciós stílusú mászásom 5000 méter felett.",
         "challenge": "Hat nap egyenletes magasságnyerés, majd az utolsó meredek szakasz az Uhuru Peakig, amely a ritka levegőben tesztelte az állóképességemet.",
         "moment": "A napfelkelte nézése a csúcsról, egy éjszakai indulás után a meredek kőomláson át a kráter szegélyéig.",
-        "lesson": "A lassú, egyenletes akklimatizáció több napon át többet ér, mint a puszta fizikai erőnlét."
+        "lesson": "A lassú, egyenletes akklimatizáció több napon át többet ér, mint a puszta fizikai erőnlét.",
+        "conditions": [
+          "Technikai nehézségek nélkül",
+          "Meredek szakaszok",
+          "Jól bírtam a magasságot"
+        ]
       },
       "mt-everest-base-camp": {
         "title": "Mt. Everest bázistábor",
@@ -408,7 +438,13 @@
         "why": "Túra a világ legmagasabb hegyének lábához, a Khumbu-völgyön és seherpa falvain át.",
         "challenge": "Tíz nap kumulatív magasságnyerés és -15 C-os éjszakák, meredek ösvényszakaszokkal, amelyek naponta próbára tették az állóképességet.",
         "moment": "A bázistáborban állva, felettem a Khumbu-jégeséssel, végre látótávolságban magával az Everesttel.",
-        "lesson": "A több napos magassági túrák a türelmet díjazzák, a testnek időre van szüksége az alkalmazkodáshoz, nem erőltetésre."
+        "lesson": "A több napos magassági túrák a türelmet díjazzák, a testnek időre van szüksége az alkalmazkodáshoz, nem erőltetésre.",
+        "conditions": [
+          "Technikai nehézségek nélkül",
+          "Meredek szakaszok",
+          "Jól bírtam a magasságot",
+          "−15°C"
+        ]
       },
       "kala-patthar": {
         "title": "Kala Patthar",
@@ -416,7 +452,12 @@
         "why": "Az Everest bázistábor-túra legmagasabb pontja, amelyet a bázistábor elérése utáni napon másztunk meg, a legjobb kilátásért magára az Everestre.",
         "challenge": "A legmagasabb pont, amit addig elértem, egy meredek, hajnal előtti mászás a hidegben.",
         "moment": "A napfelkelte fényének nézése, amint eléri az Everest csúcsát a Kala Patthar kilátópontjáról.",
-        "lesson": "A bázistábor utáni extra erőfeszítés megéri azért a perspektíváért, amit az egész hegylánc egészéről ad."
+        "lesson": "A bázistábor utáni extra erőfeszítés megéri azért a perspektíváért, amit az egész hegylánc egészéről ad.",
+        "conditions": [
+          "Technikai nehézségek nélkül",
+          "Meredek szakaszok",
+          "Jól bírtam a magasságot"
+        ]
       },
       "mt-shasta-helen-lake-2023": {
         "title": "Mt. Shasta",
@@ -425,7 +466,14 @@
         "why": "Visszatérés a Shastára, hogy gyakoroljam a kötélcsapat-technikát és a repedésmentést, olyan készségeket, amelyekre az előző kísérlet nem igényelt.",
         "challenge": "Az időjárás ismét megakadályozta, hogy elérjük a csúcsot, de a mászás valódi célja a technikai gyakorlás volt.",
         "moment": "Lavina- és repedésmentési gyakorlatok végzése kötélcsapatként, magán a hegyen, nem egy tanterem falai között.",
-        "lesson": "A mentési készségek csak akkor válnak igazivá, ha valódi hegyi körülmények között gyakoroljuk őket."
+        "lesson": "A mentési készségek csak akkor válnak igazivá, ha valódi hegyi körülmények között gyakoroljuk őket.",
+        "conditions": [
+          "Haladás kötélpartiban",
+          "Meredek szakaszok",
+          "Hágóvas és jégcsákány",
+          "Lavina- és hasadékmentés",
+          "Önfékezési gyakorlat"
+        ]
       },
       "mt-whitney-2023": {
         "title": "Mt. Whitney",
@@ -433,7 +481,12 @@
         "why": "Második kísérlet a Whitney-n, ezúttal egy meredekebb, technikásabb útvonalon, hogy építsünk a korábbi edzőmászásokra.",
         "challenge": "A meredek hó és a fennálló lavinaveszély visszafordította a csapatot a csúcs előtt.",
         "moment": "Lavinamentési gyakorlatok futtatása a Whitney lejtőin, magának a mászásnak részeként.",
-        "lesson": "Nem minden technikai mászásnak kell a csúcson végződnie ahhoz, hogy megérje."
+        "lesson": "Nem minden technikai mászásnak kell a csúcson végződnie ahhoz, hogy megérje.",
+        "conditions": [
+          "Hágóvas és jégcsákány",
+          "Meredek szakaszok",
+          "Lavinamentési gyakorlat"
+        ]
       },
       "mt-rainier-muir-camp-no-summit-conditions": {
         "title": "Mt. Rainier",
@@ -442,7 +495,17 @@
         "why": "Egy gleccseres vulkán, amelyet egy baráttal másztunk meg, hogy fejlesszük a kötéltechnikai és csomózási készségeket nagyobb célok, mint az Aconcagua előtt.",
         "challenge": "A Camp Muirnál álltunk meg, a csúcs helyett, mivel -10 C-os hőmérséklet és meredek gleccseres terep tette próbára a kötélcsapatot.",
         "moment": "Mászócsomók kötése és önbiztosítás gyakorlása a Rainier gleccserén, egy közeli barátom oldalán.",
-        "lesson": "A megfelelő partnerrel végzett technikai fejlődés fontosabb, mint minden csúcs üldözése."
+        "lesson": "A megfelelő partnerrel végzett technikai fejlődés fontosabb, mint minden csúcs üldözése.",
+        "conditions": [
+          "Csoportos mászás",
+          "Haladás kötélpartiban",
+          "Meredek szakaszok",
+          "Hágóvas és jégcsákány",
+          "Önfékezési gyakorlat",
+          "Hegymászócsomók",
+          "−10°C",
+          "Egy baráttal"
+        ]
       },
       "aconcagua": {
         "title": "Aconcagua",
@@ -450,7 +513,15 @@
         "why": "Ázsián kívüli legmagasabb csúcs, és a legnagyobb próbája mindannak, amit a Shastán, a Whitney-n és a Rainieren végzett edzőmászások során felépítettem.",
         "challenge": "Két és fél hét magasban, -30 C-os hőmérséklet a csúcstámadás napján, és egy csapat, amely 12-ből 3 főre apadt a tetőig.",
         "moment": "Az Amerika-kontinensek legmagasabb csúcsán állva, a csoport három tagja közül egyként, akik feljutottak.",
-        "lesson": "A nagy hegyeken a hegy és az időjárás dönti el, ki jut a csúcsra, nem csak a fizikai erőnlét vagy az akaraterő."
+        "lesson": "A nagy hegyeken a hegy és az időjárás dönti el, ki jut a csúcsra, nem csak a fizikai erőnlét vagy az akaraterő.",
+        "conditions": [
+          "Csoportos mászás",
+          "Meredek szakaszok",
+          "−30°C",
+          "Hágóvas",
+          "Jól bírtam a magasságot",
+          "12-ből hárman értük el a csúcsot"
+        ]
       },
       "mt-baker": {
         "title": "Mt. Baker",
@@ -458,7 +529,18 @@
         "why": "Egy erősen gleccseres Cascades-vulkán, és lehetőség arra, hogy teljes mértékben alkalmazzam az Aconcaguán csiszolt kötél- és mentési készségeket.",
         "challenge": "Repedésmezőkön navigálni kötélcsapatként -15 C-os hőmérsékletben, a csomózási és mentési technikák teljes eszköztárával.",
         "moment": "A csúcs elérése egy jól megszervezett kötélcsapat részeként, két nap technikai gleccseres közlekedés után.",
-        "lesson": "A technikai készségek fokozatos felhalmozódása kisebb mászásokon keresztül elérhetővé teszi a nagyobb gleccseres csúcsokat."
+        "lesson": "A technikai készségek fokozatos felhalmozódása kisebb mászásokon keresztül elérhetővé teszi a nagyobb gleccseres csúcsokat.",
+        "conditions": [
+          "Csoportos mászás",
+          "Haladás kötélpartiban",
+          "Meredek szakaszok",
+          "Hágóvas és jégcsákány",
+          "Lavina- és hasadékmentés",
+          "Önfékezési gyakorlat",
+          "Hegymászócsomók",
+          "Nyolcas, pillangó, pruszik",
+          "−15°C"
+        ]
       },
       "half-dome-2024": {
         "title": "Half Dome",
@@ -466,7 +548,12 @@
         "why": "Visszatérés egy ismerős útvonalra, ezúttal egyedül, hogy teszteljem az önállóságomat egy olyan mászáson, amelyet korábban másokkal már megtettem.",
         "challenge": "A tempó, a navigáció és a döntéshozás teljes egészében saját kezelése, senki mással megosztva a terhet.",
         "moment": "Egyedül állni a csúcson, miután minden döntést magam hoztam meg a hegyen.",
-        "lesson": "Egy ismert útvonal egyedüli megtétele más fajta önbizalmat épít, mint a csoportos mászás."
+        "lesson": "Egy ismert útvonal egyedüli megtétele más fajta önbizalmat épít, mint a csoportos mászás.",
+        "conditions": [
+          "Egyéni mászás",
+          "Technikai nehézségek nélkül",
+          "Jól bírtam a magasságot"
+        ]
       },
       "mt-whitney-2024": {
         "title": "Mt. Whitney",
@@ -474,7 +561,13 @@
         "why": "Egy szezon végi, egyedüli visszatérés, hogy végre megmásszam a Whitney-t, két korábbi, körülmények miatt visszafordult kísérlet után.",
         "challenge": "Egyedül táborozni egy -25 C-os éjszakán át, majd egy meredek, mászóvas-függő mászás a csúcsig.",
         "moment": "Végre elérni a Whitney csúcsát egyedül, két korábbi, sikertelen kísérlet után.",
-        "lesson": "A kitartás több kísérleten át, és a hajlandóság egyedül visszatérni, az, ami lezárja a csúcsot."
+        "lesson": "A kitartás több kísérleten át, és a hajlandóság egyedül visszatérni, az, ami lezárja a csúcsot.",
+        "conditions": [
+          "Egyéni mászás",
+          "Meredek szakaszok",
+          "Hágóvas és jégcsákány",
+          "Táborozás −25 °C-ban"
+        ]
       },
       "mt-shasta": {
         "title": "Mt. Shasta",
@@ -482,7 +575,13 @@
         "why": "Harmadik kísérlet a Shastán, ezúttal egyedül, hogy végre lezárjam egy csúcsot, amely korábban kétszer is visszafordított.",
         "challenge": "Egy kimerítő, 16 órás küzdelem az éjszakán és a napon át, egyedül, nagyon meredek terepen.",
         "moment": "A Shasta tetejére érve 16 óra után a hegyen, harmadszorra sikerült.",
-        "lesson": "Néhány csúcs több kísérletet igényel, és gyakran az egyedüli kísérlet az, amelyik végül működik."
+        "lesson": "Néhány csúcs több kísérletet igényel, és gyakran az egyedüli kísérlet az, amelyik végül működik.",
+        "conditions": [
+          "Egyéni mászás",
+          "Nagyon meredek szakaszok",
+          "Hágóvas és jégcsákány",
+          "16 óra éjjel és nappal"
+        ]
       },
       "breithorn": {
         "title": "Breithorn",
@@ -490,7 +589,12 @@
         "why": "Egy svájci 4000-es, amelyet bemelegítésként és akklimatizációs lépésként másztunk meg, két nappal a Mont Blanc előtt.",
         "challenge": "Kötélen való gleccseres közlekedés egy 2x3-as csapatban, meredek szakaszokkal, amelyek precíz mászóvas-technikát igényeltek.",
         "moment": "Az első alpesi 4000 méteres csúcsom meghódítása, a Mont Blanc-masszívummal a távolban.",
-        "lesson": "Egy rövidebb akklimatizációs mászás közvetlenül egy nagyobb cél előtt kezelhetőbbé teszi az azt követő nehezebb napot."
+        "lesson": "Egy rövidebb akklimatizációs mászás közvetlenül egy nagyobb cél előtt kezelhetőbbé teszi az azt követő nehezebb napot.",
+        "conditions": [
+          "Meredek szakaszok",
+          "Hágóvas és jégcsákány",
+          "Két háromfős kötélparti"
+        ]
       },
       "mont-blanc-via-trois-monts": {
         "title": "Mont Blanc via Trois Monts",
@@ -498,7 +602,14 @@
         "why": "Az Alpok legmagasabb csúcsa, és éveken át tartó gleccseres és kötéltechnikai készségfejlesztés csúcspontja a Rainieren, a Bakeren és az Aconcaguán.",
         "challenge": "Egy 16 órás csúcsnap, repedések átugrásával, egy majdnem függőleges fal négykézláb megmászásával, és kötélen történő közlekedéssel kitett terepen, az egész nap folyamán.",
         "moment": "Nyugat-Európa tetején állva, a legtechnikásabb mászási nap után, amit addig megtettem.",
-        "lesson": "A legnehezebb mászások azok, ahol minden korábban megtanult készség, kötéltechnika, repedésátkelés, állóképesség, egyszerre kerül felhasználásra."
+        "lesson": "A legnehezebb mászások azok, ahol minden korábban megtanult készség, kötéltechnika, repedésátkelés, állóképesség, egyszerre kerül felhasználásra.",
+        "conditions": [
+          "Nagyon meredek szakaszok",
+          "Hasadékok átugrása, függőleges fal és mászás négykézláb",
+          "Hágóvas és jégcsákány",
+          "16h",
+          "Két háromfős kötélparti"
+        ]
       },
       "mount-kosciuszko": {
         "title": "Mount Kosciuszko",
@@ -506,7 +617,12 @@
         "why": "Az ausztrál szárazföld legmagasabb csúcsa, és lehetőség, hogy hozzáadjam a hetedik kontinens csúcspontját a listához.",
         "challenge": "Hideg, viharos szél egy egyébként nem technikai ösvényen inkább hűvös, mint nehéz mászást eredményezett.",
         "moment": "A Kosciuszko megmászása erős széllökések közepette, éles ellentétben az előtte megmászott gleccseres óriásokkal.",
-        "lesson": "Nem minden csúcsnak kell technikainak lennie ahhoz, hogy megérje, néha a szél és a hideg az egész történet."
+        "lesson": "Nem minden csúcsnak kell technikainak lennie ahhoz, hogy megérje, néha a szél és a hideg az egész történet.",
+        "conditions": [
+          "Technikai nehézségek nélkül",
+          "Meredek szakaszok",
+          "Hideg széllökések"
+        ]
       }
     },
     "continents": {
@@ -517,5 +633,81 @@
       "Europe": "Európa",
       "Australia": "Ausztrália"
     }
+  },
+  "site": {
+    "exp": "Expedíciók",
+    "about": "Rólam",
+    "cv": "Önéletrajz",
+    "print": "Nyomtatás vagy PDF mentése",
+    "present": "jelenleg",
+    "adventurer": "Kalandor",
+    "goal": "Minden kontinensen szeretnék hegyet mászni, síelni, búvárkodni és maratont futni.",
+    "explore": "Expedícióim",
+    "scroll": "Görgess lejjebb",
+    "landscape": "Tájkép kiválasztása",
+    "sun": "Napkelte",
+    "snow": "Havas gerincek",
+    "stars": "Csillagos ég",
+    "newest": "Legújabb elöl",
+    "oldest": "Legrégebbi elöl",
+    "jump": "Mászás kiválasztása",
+    "skip": "Átugrás",
+    "timeline": "Mászások időrendben",
+    "previous": "Előző",
+    "next": "Következő",
+    "read": "Teljes történet",
+    "back": "Vissza a mászáshoz az idővonalon",
+    "turn": "Visszafordulás",
+    "photo": "Fotó",
+    "terrain": "Domborzat",
+    "scale": "Domborzat · kiemelt magasságkülönbség",
+    "crop": "Kivágás",
+    "archive": "Mászások és térkép",
+    "allAdv": "Minden kaland",
+    "top": "Az oldal tetejére",
+    "profile": "Profil és nyelvek",
+    "menu": "Menü",
+    "preview": "Az előnézetből nem küldhető üzenet.",
+    "journal": "Útinapló",
+    "world": "Világszerte",
+    "All": "Mind",
+    "Countries": "Országok",
+    "Climbing": "Hegymászás",
+    "Diving": "Búvárkodás",
+    "Running": "Futás",
+    "regions": "Országok és területek",
+    "climbs": "Mászások és túrák",
+    "dives": "Merülési napló",
+    "runs": "Futóversenyek",
+    "search": "Ország vagy tevékenység keresése",
+    "year": "Utazás éve",
+    "years": "Minden év",
+    "undated": "Dátum nélkül",
+    "reset": "Alaphelyzet",
+    "move": "Húzd a térképet",
+    "select": "Válassz helyet",
+    "none": "Nincs találat. Próbálj másik évet.",
+    "here": "Ezen a helyen",
+    "visits": "Látogatások",
+    "depth": "Legnagyobb mélység",
+    "open": "Földgömb megjelenítése",
+    "close": "Földgömb elrejtése",
+    "note": "Az utak országonként láthatók. A jelölők csúcsokat, versenyeket és merülőhelyeket mutatnak.",
+    "pb": "Egyéni csúcs",
+    "four": "Négy merülés",
+    "life": "Két mászás között",
+    "beyond": "A csúcsokon túl",
+    "sea": "Síléccel és a víz alatt",
+    "tech": "A technológia világában",
+    "peace": "Sehol sem érzem magam annyira élőnek, jelenlévőnek és békésnek, mint a hegyekben. A meredek lejtőn a világom egy lélegzetvétel és a következő lépés.",
+    "hope": "Ez a csend átsegített a legnehezebb időszakokon. Messzebbre jutottam, mint hittem. Örülnék, ha egy történetem téged is kicsalogatna akár csak egy közeli ösvényre.",
+    "shasta": "Szlovákiából származom. Láttam a napfelkeltét a Kilimandzsárón, és az Aconcaguán köszöntöttem az új évet. A Shastán először a Helen-tó alatt fordultam vissza, másodszor lavinamentést gyakoroltam. 2025 májusában 16 óra alatt egyedül értem fel. A visszafordulások is a történet részei.",
+    "race": "2026-ban 44,6 km-t futottam a Great Ocean Roadon, majd Sydney-ben és Melbourne-ben maratont. Melbourne-ben 5:19:56-os egyéni csúcsot értem el. Több félmaratont és az első sprinttriatlonomat is teljesítettem.",
+    "water": "Utazás előtt mindig azt kérdezem, mit mászhatok meg, hol síelhetek és mit rejt a víz. PADI Divemasterként az utolsó kérdés ugyanúgy érdekel.",
+    "summary": "Ausztráliában a Salesforce vállalati architektúráját vezetem. Több mint 16 éve dolgozom a technológiában, ebből 13 éve a Salesforce világában. Európában, Észak-Amerikában és az ázsiai és csendes-óceáni térségben adatokkal, MI-vel és értékesítési rendszerekkel foglalkozom.",
+    "loyalty": "Hűségplatform megújítása 30%-os működésiköltség-csökkentési céllal",
+    "deal": "Gyorsabb ügyletfeldolgozás három 1,5 millió dolláros projektben",
+    "users": "Felhasználó több mint 80 ország ajánlat- és szerződéskezelő rendszereiben",
+    "portfolio": "Szerződésállomány, amelyhez termékprioritásokat határoztam meg"
   }
 }

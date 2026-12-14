@@ -34,3 +34,21 @@ i18n
   });
 
 export default i18n;
+
+function updateDocument() {
+  if (typeof document === 'undefined') return;
+  document.documentElement.lang = i18n.resolvedLanguage || 'en';
+  document.title =
+    'Izabela Petrovicova | ' +
+    [
+      'home.calloutMountaineerLabel',
+      'home.calloutSkierLabel',
+      'home.calloutRunnerLabel',
+      'home.chipDiver',
+      'site.adventurer',
+    ]
+      .map((k) => i18n.t(k))
+      .join(' · ');
+}
+i18n.on('languageChanged', updateDocument);
+updateDocument();

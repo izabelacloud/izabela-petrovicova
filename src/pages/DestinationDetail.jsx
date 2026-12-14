@@ -1,6 +1,6 @@
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import SectionHeading from '../components/SectionHeading';
+import { note } from '../i18n/format';
 import ExpeditionCard from '../components/ExpeditionCard';
 import ImageGallery from '../components/ImageGallery';
 import { atlas, dateLabel } from '../data/atlas';
@@ -11,17 +11,9 @@ export default function DestinationDetail() {
   const { t } = useTranslation();
   const { slug } = useParams();
   const destination = locations.find((loc) => loc.slug === slug);
-  const destinationName = destination
-    ? t(`locations.items.${destination.slug}`, {
-        defaultValue: destination.country,
-      })
-    : null;
-  const relatedExpeditions = expeditions.filter((exp) =>
-    exp.location
-      ?.toLowerCase()
-      .includes(destination?.country.toLowerCase() ?? '\0'),
+  const relatedExpeditions = expeditions.filter(
+    (e) => e.terrain && e.location.split(', ').at(-1) === destination?.country,
   );
-
   if (!destination) {
     return (
       <div className="py-10">
@@ -38,19 +30,20 @@ export default function DestinationDetail() {
   );
   return (
     <div className="space-y-10 py-10">
-      <SectionHeading
-        eyebrow={t('destinationDetail.eyebrow')}
-        title={destinationName}
-      />
-
       <ul className="divide-y divide-stone/40">
         {records.map((a) => (
           <li className="py-4" key={a.id}>
-            <strong>{a.kind === 'Countries' ? 'Visits' : a.title}</strong>
-            {a.kind !== 'Countries' && ' · ' + a.kind}
-            <p>{a.dates.map(dateLabel).join(', ') || 'Year not recorded'}</p>
-            {a.note && <p>{a.note}</p>}
-            {a.depth && <p>Maximum logged depth · {a.depth} m</p>}
+            <strong>
+              {a.kind === 'Countries' ? t('site.visits') : a.title}
+            </strong>
+            {a.kind !== 'Countries' && ' · ' + t('site.' + a.kind)}
+            <p>{a.dates.map(dateLabel).join(', ') || t('site.undated')}</p>
+            {a.note && <p>{note(a.note)}</p>}
+            {a.depth && (
+              <p>
+                {t('site.depth')} · {a.depth} m
+              </p>
+            )}
           </li>
         ))}
       </ul>

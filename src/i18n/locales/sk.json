@@ -1,10 +1,10 @@
 {
   "nav": {
     "home": "Domov",
-    "work": "Skúsenosti",
+    "work": "Životopis",
     "leadership": "Líderstvo",
     "adventures": "Dobrodružstvá",
-    "worldMap": "Mapa svet",
+    "worldMap": "Mapa sveta",
     "about": "O mne",
     "fieldNotes": "Poznámky",
     "contact": "Kontakt"
@@ -97,10 +97,9 @@
     "travelDesc": "58 z 195 krajín. Stále pribúdajú."
   },
   "adventureCategory": {
-    "mountainsSubtitle": "6 zo 7 kontinentov zdolaných.",
-    "divingSubtitle": "PADI Divemaster. 6 zo 7 kontinentov potápaných.",
-    "skiingSubtitle": "4 zo 7 kontinentov lyžovaných.",
-    "empty": "[VERIFY: add expeditions for this category]",
+    "mountainsSubtitle": "Na horách som bola na šiestich zo siedmich kontinentov.",
+    "divingSubtitle": "Ako PADI Divemaster som sa potápala na šiestich zo siedmich kontinentov.",
+    "skiingSubtitle": "Lyžovala som na štyroch zo siedmich kontinentov.",
     "divingCertsHeading": "Certifikáty",
     "summitted": "Zdolaný vrchol",
     "reached": "Dosiahnuté",
@@ -147,10 +146,10 @@
   },
   "work": {
     "eyebrow": "Práca",
-    "title": "Podniková architektúra a líderstvo",
+    "title": "Riaditeľka technickej architektúry",
     "subtitle": "Výber problémov, ktoré mi bolo dôverované riešiť. Detaily o klientoch a implementácii sú anonymizované alebo generalizované s ohľadom na dôvernosť.",
     "clientsHeading": "Klienti, s ktorými som spolupracovala",
-    "executiveSummaryHeading": "Zhrnutie",
+    "executiveSummaryHeading": "Vybrané výsledky",
     "experienceHeading": "Skúsenosti",
     "certificationsHeading": "Certifikácie"
   },
@@ -351,7 +350,12 @@
         "why": "Klasický najvyšší bod Inkskej cesty a moja prvá skúsenosť s trekingom do výšky pešo, nie autom alebo lanovkou.",
         "challenge": "Strmý, vlhký výstup preveril moje nohy a plúca viac než samotná výška, viac než 1 000 kamenných schodov bez akéhokoľvek technického lezenia, ktoré by monotónnosť výstupu prerušilo.",
         "moment": "Dosiahnutie priesmyku a pohľad späť do údolia na cestu vinúcu sa cez oblačný les dolu.",
-        "lesson": "Nepohodlie spôsobené výškou sa dá zvládnuť rovnomerným tempom, aj bez akýchkoľvek technických horolezeckých zručností."
+        "lesson": "Nepohodlie spôsobené výškou sa dá zvládnuť rovnomerným tempom, aj bez akýchkoľvek technických horolezeckých zručností.",
+        "conditions": [
+          "Strmo, horúco a vlhko",
+          "Netechnický výstup",
+          "Výšku som znášala dobre"
+        ]
       },
       "the-lost-city": {
         "title": "Stratené mesto",
@@ -359,7 +363,12 @@
         "why": "Viacdňový treking džungľou k predkolumbovským ruinám, vybraný pre kombináciu kultúry a fyzickej náročnosti.",
         "challenge": "Neúnavná horúčava a vlhkosť na zvlnenom, strmom teréne robili tento treking náročnejším, než by naznačovala skromná výška.",
         "moment": "Výstup po posledných kamenných schodoch do ruín po dňoch trekingu džungľou.",
-        "lesson": "Horúčava a vlhkosť môžu byť väčším limitujúcim faktorom než výška alebo technická náročnosť."
+        "lesson": "Horúčava a vlhkosť môžu byť väčším limitujúcim faktorom než výška alebo technická náročnosť.",
+        "conditions": [
+          "Veľmi horúco a vlhko",
+          "Strmé stúpania a klesania",
+          "Netechnický výstup"
+        ]
       },
       "root-glacier-wrangell-st-elias-national-park-and-preserve": {
         "title": "Root Glacier, Wrangell, St. Elias National Park and Preserve",
@@ -367,7 +376,12 @@
         "why": "Moje prvé skutočné zoznámenie sa s pohybom po ľadovci a ľadovým lezením, na jednom z najväčších ľadových polí Severnej Ameriky.",
         "challenge": "Učenie sa dôverovať mačkám a cepínu na ľadovcovom ľade, kde trhliny dávali každému kroku skutočné následky.",
         "moment": "Stojac na modrom ľadovcovom ľade hlboko vo Wrangell-St. Elias, v krajine, akú som dosiaľ nikdy netrekovala.",
-        "lesson": "Ľadové lezenie a povedomie o trhlinách sú základné zručnosti, ktoré sa oplatí budovať skoro, ešte pred pokusmi o väčšie zaľadnené vrchy."
+        "lesson": "Ľadové lezenie a povedomie o trhlinách sú základné zručnosti, ktoré sa oplatí budovať skoro, ešte pred pokusmi o väčšie zaľadnené vrchy.",
+        "conditions": [
+          "Mačky a čakan",
+          "Ľadové lezenie",
+          "Lezenie v ľadovcových trhlinách"
+        ]
       },
       "mt-shasta-helen-lake-2022": {
         "title": "Mt. Shasta",
@@ -376,7 +390,10 @@
         "why": "Tréningový výstup na budovanie zručností v pohybe po ľadovci a v používaní mačiek pred väčšími cieľmi.",
         "challenge": "Podmienky v ten deň nás zastavili pod Helen Lake, pripomienka, že vrchol je nepovinný, ale bezpečnosť nie.",
         "moment": "Cvičenie samozáchrany a techniky s mačkami na snežnom poli pod vrcholom.",
-        "lesson": "Otočiť sa pred vrcholom je stále úspešný výstup, pokiaľ udrží tím v bezpečí."
+        "lesson": "Otočiť sa pred vrcholom je stále úspešný výstup, pokiaľ udrží tím v bezpečí.",
+        "conditions": [
+          "Mačky a čakan"
+        ]
       },
       "mt-whitney-2022": {
         "title": "Mt. Whitney",
@@ -384,7 +401,11 @@
         "why": "Najvyšší vrchol súvislého územia USA a prirodzený ďalší krok po Shaste na preverenie vytrvalosti vo výške.",
         "challenge": "Dlhý, netechnický výstup, kde na kondícii a tempe záležalo viac než na akomkoľvek jednotlivom technickom kroku.",
         "moment": "Zvládanie výšky s pohodou, aj keď sa deň naťahoval do dĺžky.",
-        "lesson": "Vytrvalosť a tempo nesú výstup rovnako ako technická zručnosť."
+        "lesson": "Vytrvalosť a tempo nesú výstup rovnako ako technická zručnosť.",
+        "conditions": [
+          "Netechnický výstup",
+          "Výšku som znášala dobre"
+        ]
       },
       "half-dome-2022": {
         "title": "Half Dome",
@@ -392,7 +413,11 @@
         "why": "Ikonický jednodňový výlet v Yosemite, zavŕšený exponovanou lanovou cestou na vrchol.",
         "challenge": "Posledný úsek po granitovej kupole s pomocou lán si vyžadoval pevné nervy viac než technické vybavenie.",
         "moment": "Vystúpenie na vrchol Half Dome s údolím Yosemite rozprestierajúcim sa dolu.",
-        "lesson": "Exponovanosť, nie výška alebo technický stupeň náročnosti, je niekedy skutočnou skúškou výstupu."
+        "lesson": "Exponovanosť, nie výška alebo technický stupeň náročnosti, je niekedy skutočnou skúškou výstupu.",
+        "conditions": [
+          "Netechnický výstup",
+          "Výšku som znášala dobre"
+        ]
       },
       "mt-kilimanjaro": {
         "title": "Mt. Kilimanjaro",
@@ -400,7 +425,12 @@
         "why": "Najvyšší vrchol Afriky a môj prvý viacdňový expedičný výstup nad 5 000 metrov.",
         "challenge": "Šesť dní stáleho stúpania do výšky, so záverečným strmým výstupom na Uhuru Peak, ktorý preveril vytrvalosť v riedkom vzduchu.",
         "moment": "Pozeranie na východ slnka z vrcholu po nočnom výstupe strmým sutinovým svahom k okraju krátera.",
-        "lesson": "Pomalá, postupná aklimatizácia počas viacerých dní sa oplatí viac než samotná fyzická kondícia."
+        "lesson": "Pomalá, postupná aklimatizácia počas viacerých dní sa oplatí viac než samotná fyzická kondícia.",
+        "conditions": [
+          "Netechnický výstup",
+          "Strmé úseky",
+          "Výšku som znášala dobre"
+        ]
       },
       "mt-everest-base-camp": {
         "title": "Mt. Everest Base Camp",
@@ -408,7 +438,13 @@
         "why": "Treking k päte najvyššej hory sveta, cez údolie Khumbu a jeho šerpské osady.",
         "challenge": "Desať dní kumulatívneho stúpania do výšky a nocí s teplotou -15 °C, so strmými úsekmi cesty, ktoré denne preverovali výdrž.",
         "moment": "Stojac v Base Camp s ľadopádom Khumbu tyčiacim sa nad nami, s Everestom samotným napokon na dohľad.",
-        "lesson": "Viacdňové treky do výšky odmeňujú trpezlivosť, telo potrebuje na adaptáciu čas, nie silu."
+        "lesson": "Viacdňové treky do výšky odmeňujú trpezlivosť, telo potrebuje na adaptáciu čas, nie silu.",
+        "conditions": [
+          "Netechnický výstup",
+          "Strmé úseky",
+          "Výšku som znášala dobre",
+          "−15°C"
+        ]
       },
       "kala-patthar": {
         "title": "Kala Patthar",
@@ -416,7 +452,12 @@
         "why": "Najvyšší bod treku k Everest Base Camp, na ktorý sme vystúpili deň po dosiahnutí Base Camp pre najlepší výhľad na samotný Everest.",
         "challenge": "Najvyššia výška, akú som do tej doby dosiahla, počas strmého výstupu v chlade ešte pred rozbreskom.",
         "moment": "Pozeranie, ako ranné svetlo dopadá na vrchol Everestu z vyhliadky Kala Patthar.",
-        "lesson": "Extra výstup nad Base Camp sa oplatí pre perspektívu, ktorú poskytuje na celé pohorie."
+        "lesson": "Extra výstup nad Base Camp sa oplatí pre perspektívu, ktorú poskytuje na celé pohorie.",
+        "conditions": [
+          "Netechnický výstup",
+          "Strmé úseky",
+          "Výšku som znášala dobre"
+        ]
       },
       "mt-shasta-helen-lake-2023": {
         "title": "Mt. Shasta",
@@ -425,7 +466,14 @@
         "why": "Návrat na Shastu, aby som si natrénovala pohyb v lanovom tíme a záchranu z trhlín, zručnosti, ktoré predchádzajúci pokus nevyžadoval.",
         "challenge": "Počasie nás znova nepustilo na vrchol, ale skutočným cieľom výstupu bol technický tréning.",
         "moment": "Cvičenie záchrany pri lavínach a z trhlín ako lanový tím priamo na hore, nie v triede.",
-        "lesson": "Záchranné zručnosti sú skutočné až vtedy, keď sa cvičia v reálnych horských podmienkach."
+        "lesson": "Záchranné zručnosti sú skutočné až vtedy, keď sa cvičia v reálnych horských podmienkach.",
+        "conditions": [
+          "Postup v lanovom družstve",
+          "Strmé úseky",
+          "Mačky a čakan",
+          "Lavínová záchrana a záchrana z trhlín",
+          "Nácvik brzdenia čakanom"
+        ]
       },
       "mt-whitney-2023": {
         "title": "Mt. Whitney",
@@ -433,7 +481,12 @@
         "why": "Druhý pokus o Whitney, tentoraz strmšou, technicky náročnejšou cestou, aby som nadviazala na predchádzajúce tréningové výstupy.",
         "challenge": "Strmý sneh a pretrvávajúce riziko lavín donútili tím otočiť sa krátko pred vrcholom.",
         "moment": "Cvičenie záchrany pri lavínach na svahoch Whitney ako súčasť samotného výstupu.",
-        "lesson": "Nie každý technický výstup musí skončiť na vrchole, aby sa oplatil."
+        "lesson": "Nie každý technický výstup musí skončiť na vrchole, aby sa oplatil.",
+        "conditions": [
+          "Mačky a čakan",
+          "Strmé úseky",
+          "Nácvik lavínovej záchrany"
+        ]
       },
       "mt-rainier-muir-camp-no-summit-conditions": {
         "title": "Mt. Rainier",
@@ -442,7 +495,17 @@
         "why": "Zaľadnená sopka, na ktorú som vystúpila s priateľom, aby sme si zdokonalili prácu s lanom a uzlami pred väčšími cieľmi, ako je Aconcagua.",
         "challenge": "Zastavili sme v Camp Muir namiesto tlačenia na vrchol, pri teplotách -10 °C a strmom pohybe po ľadovci, ktorý preveril lanový tím.",
         "moment": "Viazanie horolezeckých uzlov a cvičenie samozáchrany na ľadovci Rainier po boku blízkeho priateľa.",
-        "lesson": "Budovanie technickej zručnosti so správnym partnerom je dôležitejšie než honba za každým vrcholom."
+        "lesson": "Budovanie technickej zručnosti so správnym partnerom je dôležitejšie než honba za každým vrcholom.",
+        "conditions": [
+          "Skupinový výstup",
+          "Postup v lanovom družstve",
+          "Strmé úseky",
+          "Mačky a čakan",
+          "Nácvik brzdenia čakanom",
+          "Horolezecké uzly",
+          "−10°C",
+          "S kamarátom"
+        ]
       },
       "aconcagua": {
         "title": "Aconcagua",
@@ -450,7 +513,15 @@
         "why": "Najvyšší vrchol mimo Ázie a doposiaľ najväčšia skúška všetkého, čo som si vybudovala počas tréningových výstupov na Shastu, Whitney a Rainier.",
         "challenge": "Dva a pol týždňa vo výške, teploty -30 °C v deň výstupu na vrchol a tím, ktorý sa do vrcholu zmenšil z 12 na len 3 ľudí.",
         "moment": "Stojac na vrchole najvyššej hory Ameriky, jedna z len troch osôb zo skupiny, ktorým sa to podarilo.",
-        "lesson": "Na veľkých horách rozhoduje o tom, kto vystúpi na vrchol, hora a počasie, nielen kondícia či odhodlanie."
+        "lesson": "Na veľkých horách rozhoduje o tom, kto vystúpi na vrchol, hora a počasie, nielen kondícia či odhodlanie.",
+        "conditions": [
+          "Skupinový výstup",
+          "Strmé úseky",
+          "−30°C",
+          "Mačky",
+          "Výšku som znášala dobre",
+          "Na vrchol sme sa dostali 3 z 12"
+        ]
       },
       "mt-baker": {
         "title": "Mt. Baker",
@@ -458,7 +529,18 @@
         "why": "Silne zaľadnená sopka v pohorí Cascades a príležitosť plne využiť lanové a záchranné zručnosti zdokonalené na Aconcague.",
         "challenge": "Prechádzanie poľami trhlín ako lanový tím pri teplotách -15 °C, s plným arzenálom uzlov a záchranných techník v akcii.",
         "moment": "Dosiahnutie vrcholu ako súčasť dobre organizovaného lanového tímu po dvoch dňoch technického pohybu po ľadovci.",
-        "lesson": "Postupné hromadenie technických zručností na menších výstupoch robí väčšie zaľadnené vrchy dosiahnuteľnými."
+        "lesson": "Postupné hromadenie technických zručností na menších výstupoch robí väčšie zaľadnené vrchy dosiahnuteľnými.",
+        "conditions": [
+          "Skupinový výstup",
+          "Postup v lanovom družstve",
+          "Strmé úseky",
+          "Mačky a čakan",
+          "Lavínová záchrana a záchrana z trhlín",
+          "Nácvik brzdenia čakanom",
+          "Horolezecké uzly",
+          "Osmička, motýlik, prusík",
+          "−15°C"
+        ]
       },
       "half-dome-2024": {
         "title": "Half Dome",
@@ -466,7 +548,12 @@
         "why": "Návrat na známy chodník, tentoraz sólo, aby som si preverila samostatnosť na výstupe, ktorý som už absolvovala s ostatnými.",
         "challenge": "Riadenie tempa, navigácie a rozhodovania úplne sama, bez kohokoľvek iného, s kým by som sa mohla podeliť o záťaž.",
         "moment": "Stojac na vrchole sama, po tom, čo som na hore urobila každé rozhodnutie sama.",
-        "lesson": "Sólový výstup po známej ceste buduje iný druh sebadôvery než výstup so skupinou."
+        "lesson": "Sólový výstup po známej ceste buduje iný druh sebadôvery než výstup so skupinou.",
+        "conditions": [
+          "Sólový výstup",
+          "Netechnický výstup",
+          "Výšku som znášala dobre"
+        ]
       },
       "mt-whitney-2024": {
         "title": "Mt. Whitney",
@@ -474,7 +561,13 @@
         "why": "Neskorý sezónny sólový návrat, aby som konečne vystúpila na Whitney, po tom, čo predchádzajúce dva pokusy zastavili podmienky.",
         "challenge": "Táborenie samotnej cez noc pri -25 °C pred strmým výstupom na vrchol, závislým od mačiek.",
         "moment": "Konečné dosiahnutie vrcholu Whitney sólo, po tom, čo dva predchádzajúce pokusy skončili krátko pred cieľom.",
-        "lesson": "Vytrvalosť cez viacero pokusov a ochota vrátiť sa sama je to, čo napokon zavŕši výstup na vrchol."
+        "lesson": "Vytrvalosť cez viacero pokusov a ochota vrátiť sa sama je to, čo napokon zavŕši výstup na vrchol.",
+        "conditions": [
+          "Sólový výstup",
+          "Strmé úseky",
+          "Mačky a čakan",
+          "Tábor pri −25 °C"
+        ]
       },
       "mt-shasta": {
         "title": "Mt. Shasta",
@@ -482,7 +575,13 @@
         "why": "Tretí pokus o Shastu, tentoraz sólo, aby som napokon zdolala vrchol, ktorý ma predtým dvakrát odmietol.",
         "challenge": "Vyčerpávajúci 16-hodinový výstup cez noc až do dňa, sama, na veľmi strmom teréne.",
         "moment": "Vystúpenie na vrchol Shasty po 16 hodinách na hore, do tretice všetko dobré.",
-        "lesson": "Niektoré vrcholy si vyžadujú viacero pokusov a práve sólový pokus je často ten, ktorý napokon vyjde."
+        "lesson": "Niektoré vrcholy si vyžadujú viacero pokusov a práve sólový pokus je často ten, ktorý napokon vyjde.",
+        "conditions": [
+          "Sólový výstup",
+          "Veľmi strmé úseky",
+          "Mačky a čakan",
+          "16 hodín cez noc aj cez deň"
+        ]
       },
       "breithorn": {
         "title": "Breithorn",
@@ -490,7 +589,12 @@
         "why": "Švajčiarsky štvortisícovník, ktorý som zdolala ako rozcvičku a aklimatizačný krok pred Mont Blancom dva dni neskôr.",
         "challenge": "Pohyb po ľadovci na lane v tíme 2x3, so strmými úsekmi vyžadujúcimi opatrnú prácu s mačkami.",
         "moment": "Zdolanie môjho prvého alpského štvortisícovníka, s masívom Mont Blanc viditeľným v diaľke.",
-        "lesson": "Kratší aklimatizačný výstup krátko pred väčším cieľom robí ťažší deň, ktorý nasleduje, zvládnuteľnejším."
+        "lesson": "Kratší aklimatizačný výstup krátko pred väčším cieľom robí ťažší deň, ktorý nasleduje, zvládnuteľnejším.",
+        "conditions": [
+          "Strmé úseky",
+          "Mačky a čakan",
+          "Dve trojčlenné lanové družstvá"
+        ]
       },
       "mont-blanc-via-trois-monts": {
         "title": "Mont Blanc via Trois Monts",
@@ -498,7 +602,14 @@
         "why": "Najvyšší vrchol Álp a vyvrcholenie rokov budovania ľadovcových a lanových zručností na Rainieri, Bakerovi a Aconcague.",
         "challenge": "16-hodinový deň výstupu na vrchol, preskakovanie trhlín, lezenie po takmer vertikálnej stene po štyroch a pohyb na lane cez exponovaný terén celou cestou.",
         "moment": "Stojac na streche západnej Európy po technicky najnáročnejšom dni lezenia, aký som do tej doby zažila.",
-        "lesson": "Najťažšie výstupy sú tie, kde sa naraz využije každá predtým naučená zručnosť: práca s lanom, prechod cez trhliny, vytrvalosť."
+        "lesson": "Najťažšie výstupy sú tie, kde sa naraz využije každá predtým naučená zručnosť: práca s lanom, prechod cez trhliny, vytrvalosť.",
+        "conditions": [
+          "Veľmi strmé úseky",
+          "Náročné preskoky trhlín, kolmá stena a lezenie po štyroch",
+          "Mačky a čakan",
+          "16h",
+          "Dve trojčlenné lanové družstvá"
+        ]
       },
       "mount-kosciuszko": {
         "title": "Mount Kosciuszko",
@@ -506,7 +617,12 @@
         "why": "Najvyšší vrchol na austrálskej pevnine a príležitosť pridať na zoznam najvyšší bod siedmeho kontinentu.",
         "challenge": "Chladný, nárazový vietor na inak netechnickom chodníku spôsobil skôr osviežujúci než náročný výstup.",
         "moment": "Výstup na vrchol Kosciuszko do silných nárazov vetra, výrazný kontrast k zaľadneným obrom zdolaným predtým.",
-        "lesson": "Nie každý vrchol musí byť technický, aby stál za to, niekedy je celým príbehom len vietor a chlad."
+        "lesson": "Nie každý vrchol musí byť technický, aby stál za to, niekedy je celým príbehom len vietor a chlad.",
+        "conditions": [
+          "Netechnický výstup",
+          "Strmé úseky",
+          "Studený nárazový vietor"
+        ]
       }
     },
     "continents": {
@@ -517,5 +633,81 @@
       "Europe": "Európa",
       "Australia": "Austrália"
     }
+  },
+  "site": {
+    "exp": "Expedície",
+    "about": "O mne",
+    "cv": "Životopis",
+    "print": "Tlačiť alebo uložiť PDF",
+    "present": "doteraz",
+    "adventurer": "Dobrodružka",
+    "goal": "Mojím cieľom je na každom kontinente vystúpiť na horu, lyžovať, potápať sa a zabehnúť maratón.",
+    "explore": "Preskúmať expedície",
+    "scroll": "Posuňte sa nižšie",
+    "landscape": "Vyberte krajinu",
+    "sun": "Východ slnka",
+    "snow": "Zasnežené hrebene",
+    "stars": "Hviezdna obloha",
+    "newest": "Od najnovších",
+    "oldest": "Od najstarších",
+    "jump": "Vybrať výstup",
+    "skip": "Preskočiť",
+    "timeline": "Časová os výstupov",
+    "previous": "Späť",
+    "next": "Ďalej",
+    "read": "Celý príbeh",
+    "back": "Späť na výstup na časovej osi",
+    "turn": "Návrat pred vrcholom",
+    "photo": "Fotografia",
+    "terrain": "Terén",
+    "scale": "Terén · zvýraznené prevýšenie",
+    "crop": "Výrez",
+    "archive": "Archív výstupov a mapa",
+    "allAdv": "Všetky dobrodružstvá",
+    "top": "Späť hore",
+    "profile": "Profil a jazyky",
+    "menu": "Ponuka",
+    "preview": "V náhľade sa správy neodosielajú.",
+    "journal": "Cestovateľský denník",
+    "world": "Po celom svete",
+    "All": "Všetko",
+    "Countries": "Krajiny",
+    "Climbing": "Výstupy",
+    "Diving": "Potápanie",
+    "Running": "Beh",
+    "regions": "Krajiny a územia",
+    "climbs": "Výstupy a túry",
+    "dives": "Denník ponorov",
+    "runs": "Preteky",
+    "search": "Nájsť krajinu alebo aktivitu",
+    "year": "Rok cesty",
+    "years": "Všetky roky",
+    "undated": "Bez dátumu",
+    "reset": "Obnoviť",
+    "move": "Mapu posuňte potiahnutím",
+    "select": "Vyberte miesto",
+    "none": "Žiadne záznamy. Skúste iný rok.",
+    "here": "Na tomto mieste",
+    "visits": "Návštevy",
+    "depth": "Maximálna hĺbka",
+    "open": "Zobraziť glóbus",
+    "close": "Skryť glóbus",
+    "note": "Návštevy sú zoskupené podľa krajín. Značky ukazujú vrcholy, preteky a oblasti ponorov.",
+    "pb": "Osobný rekord",
+    "four": "Štyri ponory",
+    "life": "Život medzi výstupmi",
+    "beyond": "Za hranicami hôr",
+    "sea": "Na lyžiach a pod vodou",
+    "tech": "V technológiách",
+    "peace": "Nikde sa necítim taká živá, taká prítomná a pokojná ako v horách. Na strmom svahu sa celý môj svet zmestí do jedného nádychu a ďalšieho kroku.",
+    "hope": "To ticho ma prenieslo cez najťažšie obdobia. Dostala som sa ďalej, než som si vedela predstaviť. Poteší ma, ak vás môj príbeh vytiahne von, hoci len na chodník za domom.",
+    "shasta": "Pochádzam zo Slovenska. Zažila som svitanie na Kilimandžáre aj Nový rok na Aconcague. Na Shastu som sa dostala až na tretí pokus. Najprv som sa otočila pod Helen Lake, o rok neskôr som si precvičila lavínovú záchranu. V máji 2025 som po 16 hodinách sama dosiahla vrchol. Aj návraty patria do môjho denníka.",
+    "race": "V roku 2026 som zabehla 44,6 km po Great Ocean Road, potom maratóny v Sydney a Melbourne. V Melbourne som si časom 5:19:56 vytvorila osobný rekord. Pridala som niekoľko polmaratónov a prvý šprint triatlon.",
+    "water": "Pri plánovaní cesty ma zaujíma, kam môžem vystúpiť, kde sa dá lyžovať a čo je pod hladinou. Ako PADI Divemaster venujem poslednej otázke rovnakú pozornosť.",
+    "summary": "V Salesforce v Austrálii vediem podnikovú architektúru. V technológiách pôsobím vyše 16 rokov, z toho 13 v ekosystéme Salesforce. V Európe, Severnej Amerike a Ázii a Tichomorí pomáham tímom využívať dáta a AI a navrhujem predajné systémy.",
+    "loyalty": "Obnova vernostnej platformy s cieľom znížiť prevádzkové náklady o 30 %",
+    "deal": "Rýchlejšie spracovanie obchodov v troch projektoch po 1,5 mil. USD",
+    "users": "Používateľov systémov ponúk a zmlúv vo vyše 80 krajinách",
+    "portfolio": "Hodnota portfólia zmlúv, pre ktoré som určovala priority produktu"
   }
 }
