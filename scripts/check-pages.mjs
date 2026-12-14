@@ -20,6 +20,9 @@ try {
 
     '/contact',
     '/destinations',
+    '/destinations?activity=Climbing',
+    '/destinations?activity=Climbing&peak=mt-shasta-helen-lake-2023',
+    '/destinations?entry=58',
     '/adventures',
     '/adventures/mountains',
     '/adventures/diving',
@@ -56,6 +59,18 @@ try {
       assert.equal(html.split('class="language"').length, 2, path);
       assert(!html.includes('href="/work"'), path);
       assert(html.includes('YouTube'), path);
+      assert(
+        !html.includes('>GitHub</a>') && !html.includes('>Trailblazer</a>'),
+        path,
+      );
+      assert(html.includes('dateTime="2026-12-15"'), path);
+      if (path.includes('peak=mt-shasta') || path.endsWith('entry=58'))
+        assert(html.includes('openEntry') && html.includes('viewSwitch'), path);
+      if (path === '/adventures/mountains')
+        assert(
+          html.includes('trailRail') && html.includes('Root Glacier'),
+          path,
+        );
       assert(html.includes('lang="' + code + '"'), code);
     }
     i18n.t = original;

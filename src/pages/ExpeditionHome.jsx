@@ -107,7 +107,9 @@ export default function ExpeditionHome() {
           <section id="expeditions">
             <ClimbJourney stories={stories} />
             <div className="archive" id="journey-end">
-              <Link to="/adventures/mountains">{t('site.archive')}</Link>
+              <Link to="/destinations?activity=Climbing">
+                {t('site.climbs')} · {t('nav.worldMap')}
+              </Link>
               <Link to="/adventures">{t('site.allAdv')}</Link>
               <Link to="/destinations">{t('nav.worldMap')}</Link>
             </div>

@@ -40,9 +40,17 @@ export function Facts({ item }) {
     </div>
   );
 }
-export function Relief({ item, compact = false }) {
+export function Relief({
+  item,
+  compact = false,
+  photo,
+  mode: controlledMode,
+  onMode,
+}) {
   const { t } = useTranslation();
-  const [mode, setMode] = useState('Photo');
+  const [localMode, setLocalMode] = useState('Photo');
+  const mode = controlledMode ?? localMode;
+  const setMode = onMode ?? setLocalMode;
   const showPhoto = !compact || mode === 'Photo';
   return (
     <div className={'viewPair' + (compact ? ' compactView' : '')}>
@@ -59,7 +67,7 @@ export function Relief({ item, compact = false }) {
           ))}
         </div>
       )}
-      {showPhoto && <Landscape item={item} />}
+      {showPhoto && (photo ?? <Landscape item={item} />)}
       {(!compact || !showPhoto) && <TerrainView item={item} />}
     </div>
   );

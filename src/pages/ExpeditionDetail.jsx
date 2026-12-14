@@ -1,5 +1,5 @@
 import { Facts, Relief } from '../components/ClimbJourney';
-import { useParams, Link } from 'react-router-dom';
+import { useLocation, useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 import ImageGallery from '../components/ImageGallery';
@@ -7,6 +7,7 @@ import expeditions from '../data/expeditions';
 
 export default function ExpeditionDetail() {
   const { t, i18n } = useTranslation();
+  const { state } = useLocation();
   const { category, slug } = useParams();
   const expedition = expeditions.find(
     (e) => e.terrain && e.category === category && e.slug === slug,
@@ -94,10 +95,13 @@ export default function ExpeditionDetail() {
       <ImageGallery images={expedition.gallery} />
 
       <Link
-        to={`/adventures/${category}`}
+        to={state?.originMap || '/destinations?activity=Climbing&peak=' + slug}
+        state={{ mapView: state?.mapView }}
         className="inline-block text-sm font-semibold text-accent hover:underline"
       >
-        {t('common.back')}
+        {state?.originMap ? '← ' : ''}
+        {t('nav.worldMap')}
+        {!state?.originMap ? ' →' : ''}
       </Link>
     </div>
   );

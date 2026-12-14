@@ -357,3 +357,36 @@
     transition: none;
   }
 }
+.trailRail .currentStop {
+  width: 42px;
+  height: 42px;
+  background: #ffb47c;
+  color: #101d2c;
+  border: 2px solid #ffe4cf;
+  box-shadow:
+    0 0 0 5px #ffae7038,
+    0 4px 14px #04142150;
+  pointer-events: none;
+}
+.trailRail .currentStop svg {
+  width: 72%;
+  height: 72%;
+  inset: 14%;
+}
+.trailRail {
+  gap: 23px;
+}
+@media (max-width: 900px) {
+  .trailRail .currentStop {
+    width: 33px;
+    height: 33px;
+  }
+  .trailRail {
+    gap: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trailRail .currentStop {
+    transition: none;
+  }
+}

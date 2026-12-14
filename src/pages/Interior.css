@@ -615,3 +615,157 @@ form .trailSubmit svg {
     width: 48px;
   }
 }
+.siteStamp {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 28px;
+  color: #bdcbdb;
+}
+.siteStamp small {
+  font-size: 0.79rem;
+}
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  vertical-align: middle;
+}
+.expeditionHome header .brandMark .mark {
+  width: 62px;
+  height: auto;
+}
+.brandMark b {
+  font:
+    700 2rem/1 Barlow,
+    Arial,
+    sans-serif;
+  letter-spacing: 0.02em;
+  color: white;
+}
+.expeditionHome header .language {
+  font:
+    700 1.05rem/1 Barlow,
+    Arial,
+    sans-serif;
+  letter-spacing: 0.03em;
+  padding: 0;
+  z-index: 5;
+}
+.expeditionHome header .langTrigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 13px;
+  text-transform: uppercase;
+}
+.languageMenu {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  background: #101d2c;
+  border: 1px solid #ffffff33;
+  box-shadow: 0 12px 35px #09152e44;
+  padding: 6px;
+  width: 182px;
+  border-radius: 16px;
+}
+.expeditionHome header .languageMenu button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 12px;
+  color: white;
+  font:
+    700 1.05rem/1.1 Barlow,
+    Arial,
+    sans-serif;
+  border-radius: 10px;
+}
+.languageMenu button span {
+  font-size: 0.84rem;
+  text-transform: uppercase;
+  color: #ffb57c;
+}
+.expeditionHome
+  header
+  .languageMenu
+  button:is(:hover, :focus-visible, [aria-pressed='true']) {
+  background: #ffffff18;
+  color: #ffb57c;
+}
+@media (max-width: 650px) {
+  .expeditionHome header .brandMark .mark {
+    width: 43px;
+  }
+  .brandMark b {
+    font-size: 1.42rem;
+  }
+  .brandMark {
+    gap: 3px;
+  }
+  .expeditionHome header .langTrigger {
+    padding: 0 8px;
+    min-height: 36px;
+    gap: 5px;
+  }
+  .languageMenu {
+    right: -60px;
+  }
+}
+.adventureHub {
+  --ink: #101d2c;
+}
+.interior:has(.adventureHub) {
+  background: #101d2c;
+  color: white;
+}
+.interior:has(.adventureHub) .banner {
+  background-position: center 45%;
+}
+.adventureHub .directory {
+  margin-top: 40px;
+}
+.adventureHub .directory a {
+  color: white;
+  border-color: #ffffff33;
+  padding: 30px 1vw;
+  gap: 3vw;
+  transition: background 0.25s;
+}
+.adventureHub .directory a:hover {
+  background: #ffffff0b;
+}
+.adventureHub .directory svg,
+.adventureHub .directory span,
+html .paper .adventureHub .text-accent {
+  color: var(--sun);
+}
+.adventureHub .directory h2 {
+  font:
+    700 clamp(2.2rem, 4vw, 3.9rem)/1 Barlow,
+    Arial,
+    sans-serif;
+  margin: 0 0 8px;
+}
+.adventureHub .directory p,
+html .paper .adventureHub .text-muted {
+  color: #d5dee8;
+}
+.adventureHub .font-display {
+  font-size: 2.25rem !important;
+}
+@media (max-width: 639px) {
+  .adventureHub > .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .adventureHub .directory svg {
+    width: 30px;
+  }
+  .adventureHub .directory a {
+    gap: 15px;
+  }
+}

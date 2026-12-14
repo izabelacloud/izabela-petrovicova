@@ -99,7 +99,9 @@ export default function Home() {
         );
       })}
       <div className="actions">
-        <Link to="/adventures/mountains">{t('site.archive')} →</Link>
+        <Link to="/destinations?activity=Climbing">
+          {t('site.climbs')} · {t('nav.worldMap')} →
+        </Link>
         <Link to="/adventures">{t('site.allAdv')} →</Link>
       </div>
       <h2>{t('site.beyond')}</h2>

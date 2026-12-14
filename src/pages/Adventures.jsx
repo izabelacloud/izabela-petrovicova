@@ -12,7 +12,7 @@ import StatDisplay from '../components/StatDisplay';
 export default function Adventures() {
   const { t } = useTranslation();
   return (
-    <>
+    <div className="adventureHub">
       <StatDisplay stats={stats} />
       <div className="directory">
         {['mountains', 'diving', 'skiing', 'running', 'travel'].map((k, i) => {
@@ -26,15 +26,23 @@ export default function Adventures() {
           return (
             <Link
               key={k}
-              to={k === 'travel' ? '/destinations' : '/adventures/' + k}
+              to={
+                k === 'mountains'
+                  ? '/#expeditions'
+                  : k === 'travel'
+                    ? '/destinations'
+                    : '/adventures/' + k
+              }
             >
               <Icon className="size-10" />
               <div>
                 <h2>
                   {t(
-                    k === 'running'
-                      ? 'site.Running'
-                      : 'adventures.' + k + 'Label',
+                    k === 'mountains'
+                      ? 'site.exp'
+                      : k === 'running'
+                        ? 'site.Running'
+                        : 'adventures.' + k + 'Label',
                   )}
                 </h2>
                 <p>
@@ -50,6 +58,6 @@ export default function Adventures() {
           );
         })}
       </div>
-    </>
+    </div>
   );
 }

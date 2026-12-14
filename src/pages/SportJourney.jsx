@@ -1,6 +1,6 @@
 import { Credit } from '../components/Landscape';
 import { useLayoutEffect, useRef, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { date, title, country, note } from '../i18n/format';
 import { sports, photoUrl } from '../data/sports';
@@ -20,6 +20,7 @@ function scrollTo(root, i, last) {
 
 export default function SportJourney({ sport }) {
   const { t } = useTranslation();
+  const { state } = useLocation();
   const [params] = useSearchParams();
   const entries = sports[sport];
   const last = entries.length - 1;
@@ -110,6 +111,7 @@ export default function SportJourney({ sport }) {
           </div>
           <div className="journeyBody">
             <TrailRail
+              sport={sport}
               count={list.length}
               index={index}
               pick={pick}
@@ -135,7 +137,14 @@ export default function SportJourney({ sport }) {
               )}
               <p className="placeDescription">{t('places.p' + item.photo)}</p>
               {item.note && <p>{note(item.note)}</p>}
-              <Link to={'/destinations?entry=' + item.id}>
+              <Link
+                to={'/destinations?entry=' + item.id}
+                state={
+                  state?.mapView?.choice === item.id
+                    ? { mapView: state.mapView }
+                    : null
+                }
+              >
                 {t('nav.worldMap')} →
               </Link>
             </div>

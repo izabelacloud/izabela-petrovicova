@@ -5,9 +5,10 @@ import { useTranslation } from 'react-i18next';
 import LanguageSwitcher from './LanguageSwitcher';
 export default function Navigation({ home = false }) {
   const [open, setOpen] = useState(false);
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   return (
     <header
+      lang={i18n.resolvedLanguage}
       className={open ? 'open' : ''}
       onKeyDown={(event) => {
         if (event.key === 'Escape') setOpen(false);
@@ -17,7 +18,10 @@ export default function Navigation({ home = false }) {
       }}
     >
       <a href="#/#home" aria-label={'Izabela Petrovicova · ' + t('nav.home')}>
-        <img src="/ip.svg" width="76" height="44" className="mark" alt="IP" />
+        <span className="brandMark">
+          <img src="/ip.svg" width="76" height="44" className="mark" alt="" />
+          <b>IP</b>
+        </span>
       </a>
       <nav id="nav">
         <a href="#/#expeditions">{t('site.exp')}</a>

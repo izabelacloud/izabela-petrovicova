@@ -8,7 +8,6 @@ import ExpeditionHome from './pages/ExpeditionHome';
 import Home from './pages/Home';
 import SportJourney from './pages/SportJourney';
 import Adventures from './pages/Adventures';
-import AdventureCategory from './pages/AdventureCategory';
 import ExpeditionDetail from './pages/ExpeditionDetail';
 import WorldMapPage from './pages/WorldMap';
 
@@ -32,15 +31,13 @@ const routes = [
   { path: '/profile', element: Home },
 
   { path: '/adventures', element: Adventures },
-  { path: '/adventures/:category', element: AdventureCategory },
   { path: '/adventures/:category/:slug', element: ExpeditionDetail },
-  { path: '/destinations', element: WorldMapPage },
-  { path: '/destinations/:slug', element: WorldMapPage },
   { path: '/contact', element: Contact },
 ];
 
 export default function App() {
   const location = useLocation();
+  const legacy = /^\/adventures\/mountains\/?$/.test(location.pathname);
 
   useEffect(() => {
     if (
@@ -54,15 +51,17 @@ export default function App() {
       location.search.includes('entry=')
     )
       return;
-    const target = document.getElementById(location.hash.slice(1));
-    if (target && location.pathname === '/')
+    const target = document.getElementById(
+      legacy ? 'expeditions' : location.hash.slice(1),
+    );
+    if (target && (legacy || location.pathname === '/'))
       target.scrollIntoView({
         behavior: location.hash === '#expeditions' ? 'smooth' : 'instant',
       });
     else window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [location.pathname, location.hash, location.search]);
+  }, [location.pathname, location.hash, location.search, legacy]);
 
-  if (location.pathname === '/') return <ExpeditionHome />;
+  if (legacy || location.pathname === '/') return <ExpeditionHome />;
   const sport = location.pathname.match(
     /^\/adventures\/(diving|skiing|running)\/?$/,
   )?.[1];
@@ -76,7 +75,7 @@ export default function App() {
   if (location.pathname.startsWith('/destinations'))
     return (
       <>
-        <WorldMapPage key={location.pathname + location.search} />
+        <WorldMapPage key={location.key} />
         <Footer />
       </>
     );

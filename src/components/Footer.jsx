@@ -18,12 +18,11 @@ const networks = {
   spotify: 'Spotify',
   twitter: 'X',
   linkedin: 'LinkedIn',
-  github: 'GitHub',
-  trailblazer: 'Trailblazer',
 };
 
 export default function Footer() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const updated = '2026-12-15';
   return (
     <footer className="end">
       <div>
@@ -52,6 +51,18 @@ export default function Footer() {
             {name}
           </a>
         ))}
+      </div>
+      <div className="siteStamp">
+        <small>© {updated.slice(0, 4)} Izabela Petrovicova</small>
+        <small>
+          {t('site.updated')}{' '}
+          <time dateTime={updated}>
+            {new Date(updated).toLocaleDateString(
+              i18n.resolvedLanguage === 'en' ? 'en-GB' : i18n.resolvedLanguage,
+              { dateStyle: 'long', timeZone: 'UTC' },
+            )}
+          </time>
+        </small>
       </div>
     </footer>
   );

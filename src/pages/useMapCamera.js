@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { origin, transform, gesture, camera } from './mapCamera';
-export default function useMapCamera() {
-  const [view, set] = useState(origin);
+export default function useMapCamera(initial = origin) {
+  const [view, set] = useState(initial);
   const ref = useRef(null),
     points = useRef(new Map()),
     drag = useRef(false);

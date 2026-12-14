@@ -281,7 +281,7 @@
     text-transform: uppercase;
     letter-spacing: 0.05em;
   }
-  b:after {
+  details b:after {
     content: '+';
     font: 1.8rem Arial;
   }

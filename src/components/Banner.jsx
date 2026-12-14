@@ -8,7 +8,7 @@ import ice from '../assets/expeditions/ice.jpg';
 import dawn from '../assets/expeditions/dawn.jpg';
 import night from '../assets/expeditions/night.jpg';
 export default function Banner() {
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
   const [, page, category, slug] = pathname.split('/');
   const { t } = useTranslation();
   const climb = expeditions.find(
@@ -47,14 +47,17 @@ export default function Banner() {
       }[category] || 'notFound.heading',
     );
     if (climb) {
-      parent += '/mountains';
-      back = title;
+      parent = state?.originMap || '/?climb=' + climb.slug + '#expeditions';
+      back = state?.originMap?.startsWith('/destinations')
+        ? t('nav.worldMap')
+        : t('site.exp');
       title = field(climb, 'title');
       label = field(climb, 'location') + ' · ' + date(climb.date);
     }
   }
-  const image =
-    page === 'contact' || category === 'diving'
+  const image = climb
+    ? '/landscapes/' + climb.terrain + '.webp'
+    : page === 'contact' || category === 'diving'
       ? night
       : page === 'profile' || category === 'running'
         ? dawn
@@ -70,7 +73,9 @@ export default function Banner() {
       >
         <Navigation />
         <div className="bannerText">
-          <Link to={parent}>← {back}</Link>
+          <Link to={parent} state={climb ? { mapView: state?.mapView } : null}>
+            ← {back}
+          </Link>
           <div className="label">{label}</div>
           <h1>
             {title}

@@ -430,3 +430,219 @@
     width: 34%;
   }
 }
+.atlas .atlasGrid {
+  grid-template-columns: minmax(0, 1fr) clamp(330px, 29vw, 440px);
+}
+.atlasSide {
+  min-width: 0;
+  display: grid;
+  gap: 18px;
+}
+.atlas .atlasSide .deck {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 16px 18px 18px;
+  gap: 14px;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #1a3e55, #0e273b);
+  border: 1px solid #ffffff29;
+  align-content: start;
+}
+.atlasSide .deck .viewPair {
+  width: 100%;
+  border-radius: 0;
+}
+.atlasSide .deck .viewSwitch {
+  background: #081c2d99;
+  padding: 4px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 22px;
+  margin: 0 0 12px;
+}
+.atlas .atlasSide .viewSwitch button {
+  border: none;
+  min-height: 34px;
+  border-radius: 20px;
+  font-size: 0.88rem;
+  font-weight: bold;
+}
+.atlas .deck .peakPhoto,
+.atlas .deck .relief {
+  margin: 0;
+  border-radius: 14px;
+  background: #071d2e;
+  overflow: hidden;
+}
+.atlas .deck .peakPhoto img,
+.atlas .deck .relief canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.8;
+  object-fit: cover;
+}
+.atlas .deck .relief canvas {
+  object-fit: contain;
+}
+.atlas .deck figcaption {
+  padding: 7px 10px;
+  line-height: 1.2;
+  font-size: 0.7rem;
+  overflow-wrap: anywhere;
+  color: #c9d9e6;
+}
+.atlas .pinHeading,
+.atlas .deck .stack,
+.atlas .openEntry,
+.archiveNav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.atlas .pinHeading small {
+  font-size: 0.78rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.atlas .pinHeading .dismissPin {
+  border-radius: 50%;
+  border: 1px solid #ffffff44;
+  width: 34px;
+  height: 34px;
+  font: 1.4rem/1 Arial;
+  flex-shrink: 0;
+}
+.atlas .atlasSide .deck h2 {
+  margin: 0 0 7px;
+  font-size: clamp(1.7rem, 2.6vw, 2.55rem);
+}
+.atlas .deck .openEntry {
+  padding: 12px 18px;
+  border-radius: 25px;
+  background: #ffba81;
+  color: #0a2035;
+  font-weight: bold;
+  font-size: 0.94rem;
+}
+.atlas .deck .openEntry:hover {
+  background: #fff;
+}
+.atlasSide .deck .stack {
+  justify-content: center;
+}
+.atlasSide .deck + .countryIndex {
+  display: none;
+}
+.atlas .archiveNav a {
+  border: 1px solid #ffffff45;
+  border-radius: 32px;
+  padding: 10px 16px;
+}
+.atlas .archiveNav a:hover {
+  background: #ffffff18;
+}
+.peakIndex button small {
+  display: block;
+  color: #b9d0dd;
+  font-size: 0.78rem;
+  padding-top: 4px;
+}
+.peakIndex button span:last-child {
+  color: #ffba81;
+}
+.atlas .peakLog {
+  margin: 60px auto 10px;
+}
+.atlas .peakLog h2 {
+  margin-bottom: 20px;
+}
+.atlas .peakLog a {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr 0.8fr;
+  align-items: center;
+  gap: 16px;
+  border-top: 1px solid #ffffff24;
+  padding: 20px 6px;
+  color: #bbd0dc;
+  font-size: 0.92rem;
+}
+.atlas .peakLog a strong {
+  color: white;
+  font-size: 1.1rem;
+}
+.atlas .peakLog a span:last-child {
+  text-align: right;
+  color: #ffbf8c;
+}
+.atlas .peakLog a:hover {
+  background: #ffffff0a;
+}
+@media (max-width: 960px) {
+  .atlas .atlasGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .atlas .atlasSide .deck {
+    gap: 10px;
+    padding: 12px;
+  }
+  .atlas .deck .peakPhoto img,
+  .atlas .deck .relief canvas {
+    max-height: 26svh;
+  }
+  .atlas .peakLog a {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  .atlas .peakLog strong {
+    grid-row: 1;
+    grid-column: 1/-1;
+  }
+  .atlas .peakLog a span:first-child {
+    grid-column: 1/-1;
+  }
+  .atlas .archiveNav a {
+    font-size: 0.83rem;
+  }
+  .atlasGrid:has(.deck) .mapPanel {
+    position: static;
+  }
+}
+.expeditionHome.atlas {
+  background:
+    linear-gradient(180deg, #09182cd9, #101d2ce0 320px, #101d2c 720px),
+    url('../assets/expeditions/ice.jpg') center top/100% auto no-repeat,
+    #101d2c;
+}
+.atlas .mapPanel,
+.atlas .countryIndex,
+.atlas .atlasSide .deck {
+  background: #122235e8;
+  border-color: #ffffff2b;
+  border-radius: 16px;
+}
+.atlas .layers button[aria-pressed='true'] {
+  background: #ffb57c;
+  color: #101d2c;
+  border-color: #ffb57c;
+}
+.atlas .layers button[aria-pressed='true'] i {
+  box-shadow: 0 0 0 1px #101d2c;
+}
+.atlas .countryIndex h2 span,
+.atlas .countryIndex button[aria-pressed='true'] {
+  color: #ffb57c;
+}
+.atlas .countryFocus small {
+  color: #ffba81;
+}
+.atlas .countryIndex h2 {
+  font-family: Barlow, Arial, sans-serif;
+  font-size: 1.8rem;
+}
+.atlas .chartTools span {
+  color: #fff;
+}
+.atlas .atlasHead h1 span {
+  color: #ffae70;
+}

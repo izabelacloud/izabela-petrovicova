@@ -49,3 +49,13 @@ assert.deepEqual(
   [390, 233.5],
 );
 assert.equal(transform(pinch, rect, [260, 120], [260, 120], 20).zoom, 16);
+import { readFileSync } from 'node:fs';
+const data = (name) =>
+  JSON.parse(
+    readFileSync(new URL('../src/data/' + name + '.json', import.meta.url)),
+  );
+const regions = data('regions');
+for (const row of data('activities')) {
+  const heights = regions[row.coordinates.join()];
+  assert.equal(Buffer.from(heights, 'base64').length, 88 * 66, row.title);
+}

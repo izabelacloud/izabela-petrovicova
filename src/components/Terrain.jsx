@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import { field } from '../i18n/format';
+import regions from '../data/regions.json';
+import { title } from '../i18n/format';
 import { useEffect, useRef } from 'react';
 import relief from '../data/relief.json';
 
@@ -10,7 +11,9 @@ export default function Terrain({ item }) {
   const canvas = useRef(null);
   useEffect(() => {
     const ctx = canvas.current.getContext('2d');
-    const heights = atob(relief[item.terrain]);
+    const heights = atob(
+      item.terrain ? relief[item.terrain] : regions[item.coordinates.join()],
+    );
     const h = (x, y) => heights.charCodeAt(y * 88 + x) / 255;
     const point = (x, y) => [
       38 + x * 9.3 + (65 - y) * 1.7,
@@ -68,13 +71,17 @@ export default function Terrain({ item }) {
         width="1000"
         height="480"
         role="img"
-        aria-label={t('site.terrain') + ' · ' + field(item, 'title')}
+        aria-label={t('site.terrain') + ' · ' + title(item)}
       />
       <figcaption>
         {t('site.scale')} ·{' '}
-        <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">
-          Mapzen &amp; contributors
-        </a>
+        {item.terrain ? (
+          <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">
+            Mapzen &amp; contributors
+          </a>
+        ) : (
+          <a href="https://doi.org/10.1029/2019EA000658">SRTM15+ · GMT 6′</a>
+        )}
       </figcaption>
     </figure>
   );
