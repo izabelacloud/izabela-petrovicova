@@ -629,20 +629,11 @@ form .trailSubmit svg {
 .brandMark {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
   vertical-align: middle;
 }
 .expeditionHome header .brandMark .mark {
-  width: 62px;
+  width: 68px;
   height: auto;
-}
-.brandMark b {
-  font:
-    700 2rem/1 Barlow,
-    Arial,
-    sans-serif;
-  letter-spacing: 0.02em;
-  color: white;
 }
 .expeditionHome header .language {
   font:
@@ -699,13 +690,7 @@ form .trailSubmit svg {
 }
 @media (max-width: 650px) {
   .expeditionHome header .brandMark .mark {
-    width: 43px;
-  }
-  .brandMark b {
-    font-size: 1.42rem;
-  }
-  .brandMark {
-    gap: 3px;
+    width: 48px;
   }
   .expeditionHome header .langTrigger {
     padding: 0 8px;

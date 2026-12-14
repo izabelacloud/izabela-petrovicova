@@ -19,8 +19,7 @@ export default function Navigation({ home = false }) {
     >
       <a href="#/#home" aria-label={'Izabela Petrovicova · ' + t('nav.home')}>
         <span className="brandMark">
-          <img src="/ip.svg" width="76" height="44" className="mark" alt="" />
-          <b>IP</b>
+          <img src="/ip.svg" width="68" height="51" className="mark" alt="" />
         </span>
       </a>
       <nav id="nav">
