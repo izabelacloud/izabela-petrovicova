@@ -7,8 +7,7 @@
     "worldMap": "World Map",
     "about": "About",
     "fieldNotes": "Field Notes",
-    "contact": "Contact",
-    "now": "Roadmap"
+    "contact": "Contact"
   },
   "common": {
     "exploreArrow": "Explore →",
@@ -72,7 +71,7 @@
     "p1": "For more than a decade, I have been helping global organisations solve complex business challenges through technology. My career has been built at the intersection of enterprise architecture, strategic consulting, and hands-on engineering, transforming ambitious business objectives into scalable, practical solutions that deliver measurable value.",
     "p2": "As an <1>Enterprise Technical Architecture Director</1>, I partner with executives, business leaders, and delivery teams to design enterprise-scale digital transformation programs, with a focus on end-to-end enterprise architecture. My expertise spans Salesforce architecture, Quote-to-Cash, Revenue Lifecycle Management, CRM strategy, system integration, cloud platforms, and enterprise solution design across industries including Financial Services, Telecommunications, Manufacturing, SaaS, Analytics, and Professional Services.",
     "p3": "I believe great architecture is never just about technology. It's about understanding people, aligning stakeholders, simplifying complexity, and creating systems that remain adaptable for years to come.",
-    "journey": "I consider myself a global citizen. I've lived and worked in Silicon Valley, California; London, UK; Zurich, Switzerland; San Francisco, California; and Melbourne, Australia, calling several countries home along the way. Each move meant starting a new life from scratch in a new country, which has made me highly adaptable and resilient, and given me a natural ease connecting with people from any background.",
+    "journey": "A global citizen, always on the move across time zones.",
     "leadIntro": "The way I lead has been shaped just as much outside the office as inside it.",
     "divemaster": "As a <1>PADI Divemaster</1>, I've learned that preparation, calm decision-making, and trust are essential when leading people in challenging environments. Overcoming fear starts in your head, and you simply never give up.",
     "mountaineer": "As a <1>mountaineer</1>, I've experienced that meaningful achievements are built one deliberate step at a time. Success comes from resilience, planning, and adapting when conditions inevitably change, because everything is in your head: you face your fears and never give up.",
@@ -159,11 +158,6 @@
     "eyebrow": "Field Notes",
     "title": "Notes from the field and the office",
     "subtitle": "Short writing on architecture, leadership and adventure, where they overlap more than you'd think."
-  },
-  "now": {
-    "eyebrow": "Now",
-    "title": "What I'm doing right now",
-    "subtitle": "Updated periodically. Not a full timeline, just the current state."
   },
   "contact": {
     "title": "Contact",

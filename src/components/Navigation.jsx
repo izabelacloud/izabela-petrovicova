@@ -9,7 +9,6 @@ const links = [
   { to: '/work', key: 'work' },
   { to: '/adventures', key: 'adventures' },
   { to: '/destinations', key: 'worldMap' },
-  { to: '/now', key: 'now' },
   { to: '/contact', key: 'contact' },
 ];
 

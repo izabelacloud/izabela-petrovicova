@@ -7,8 +7,7 @@
     "worldMap": "Carte du monde",
     "about": "À propos",
     "fieldNotes": "Notes de terrain",
-    "contact": "Contact",
-    "now": "Maintenant"
+    "contact": "Contact"
   },
   "common": {
     "exploreArrow": "Explorer →",
@@ -72,7 +71,7 @@
     "p1": "Depuis plus d'une décennie, j'aide des organisations mondiales à résoudre des défis commerciaux complexes grâce à la technologie. Ma carrière s'est construite à l'intersection de l'architecture d'entreprise, du conseil stratégique et de l'ingénierie pratique, transformant des objectifs commerciaux ambitieux en solutions évolutives et pratiques qui apportent une valeur mesurable.",
     "p2": "En tant que <1>Directrice de l'architecture technique d'entreprise</1>, je collabore avec des dirigeants, des responsables métiers et des équipes de livraison pour concevoir des programmes de transformation numérique à l'échelle de l'entreprise, avec un accent sur l'architecture d'entreprise de bout en bout. Mon expertise couvre l'architecture Salesforce, Quote-to-Cash, Revenue Lifecycle Management, la stratégie CRM, l'intégration de systèmes, les plateformes cloud et la conception de solutions d'entreprise dans des secteurs tels que les services financiers, les télécommunications, l'industrie manufacturière, le SaaS, l'analytique et les services professionnels.",
     "p3": "Je crois qu'une bonne architecture n'est jamais seulement une question de technologie. Il s'agit de comprendre les gens, d'aligner les parties prenantes, de simplifier la complexité et de créer des systèmes qui restent adaptables pendant des années.",
-    "journey": "Je me considère comme une citoyenne du monde. J'ai vécu et travaillé dans la Silicon Valley, en Californie ; à Londres, au Royaume-Uni ; à Zurich, en Suisse ; à San Francisco, en Californie ; et à Melbourne, en Australie, faisant de plusieurs pays ma maison au fil du temps. Chaque déménagement signifiait recommencer une nouvelle vie à zéro dans un nouveau pays, ce qui m'a rendue très adaptable et résiliente, et m'a donné une aisance naturelle à créer des liens avec des personnes de tous horizons.",
+    "journey": "Citoyenne du monde, toujours en mouvement entre les fuseaux horaires.",
     "leadIntro": "Ma façon de diriger a été façonnée autant à l'extérieur du bureau qu'à l'intérieur.",
     "divemaster": "En tant que <1>PADI Divemaster</1>, j'ai appris que la préparation, la prise de décision calme et la confiance sont essentielles pour diriger des personnes dans des environnements difficiles. Surmonter la peur commence dans la tête, et on n'abandonne simplement jamais.",
     "mountaineer": "En tant qu'<1>alpiniste</1>, j'ai découvert que les réalisations significatives se construisent un pas délibéré à la fois. Le succès vient de la résilience, de la planification et de l'adaptation lorsque les conditions changent inévitablement, car tout est dans la tête : on affronte ses peurs et on n'abandonne jamais.",
@@ -159,11 +158,6 @@
     "eyebrow": "Notes de terrain",
     "title": "Notes du terrain et du bureau",
     "subtitle": "De courts écrits sur l'architecture, le leadership et l'aventure, qui se recoupent plus qu'on ne le pense."
-  },
-  "now": {
-    "eyebrow": "Maintenant",
-    "title": "Ce que je fais actuellement",
-    "subtitle": "Mis à jour périodiquement. Pas une chronologie complète, juste l'état actuel."
   },
   "contact": {
     "title": "Contact",

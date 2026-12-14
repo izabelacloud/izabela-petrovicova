@@ -11,7 +11,6 @@ import AdventureCategory from './pages/AdventureCategory';
 import ExpeditionDetail from './pages/ExpeditionDetail';
 import WorldMapPage from './pages/WorldMap';
 import DestinationDetail from './pages/DestinationDetail';
-import Now from './pages/Now';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
@@ -36,8 +35,6 @@ const routes = [
   { path: '/adventures/:category/:slug', element: ExpeditionDetail },
   { path: '/destinations', element: WorldMapPage },
   { path: '/destinations/:slug', element: DestinationDetail },
-  { path: '/now', element: Now },
-  { path: '/roadmap', element: Now },
   { path: '/contact', element: Contact },
 ];
 
@@ -45,10 +42,19 @@ export default function App() {
   const location = useLocation();
 
   useEffect(() => {
+    if (
+      location.pathname === '/' &&
+      location.hash === '#expeditions' &&
+      new URLSearchParams(location.search).has('climb')
+    )
+      return;
     const target = document.getElementById(location.hash.slice(1));
-    if (target && location.pathname === '/') target.scrollIntoView();
-    else window.scrollTo(0, 0);
-  }, [location.pathname, location.hash]);
+    if (target && location.pathname === '/')
+      target.scrollIntoView({
+        behavior: location.hash === '#expeditions' ? 'smooth' : 'instant',
+      });
+    else window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [location.pathname, location.hash, location.search]);
 
   if (location.pathname === '/') return <ExpeditionHome />;
 

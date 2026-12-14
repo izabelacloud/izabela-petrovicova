@@ -70,7 +70,6 @@ export default function ExpeditionHome() {
             <nav id="nav">
               <a href="#/#expeditions">Expeditions</a>
               <a href="#/#about">About me</a>
-              <Link to="/now">Roadmap</Link>
               <Link to="/destinations">World map</Link>
               <Link to="/work">Résumé</Link>
             </nav>
@@ -90,7 +89,9 @@ export default function ExpeditionHome() {
           </header>
           <div className="intro">
             <div className="label">
-              Mountaineer <i></i> Runner <i></i> Divemaster
+              <span>Mountaineer <i /> Skier <i /> Runner</span>
+              <i />
+              <span>PADI Divemaster <i /> Adventurer</span>
             </div>
             <h1>
               Izabela
@@ -136,15 +137,12 @@ export default function ExpeditionHome() {
             </div>
           </div>
         </section>
-        <section id="expeditions" className="pad">
-          <div className="label">From my climbing log</div>
-          <h2>Expeditions</h2>
+        <section id="expeditions">
           <ClimbJourney stories={stories} />
-          <div className="archive">
+          <div className="archive" id="journey-end">
             <Link to="/adventures/mountains">Climbing archive &amp; map</Link>
             <Link to="/adventures">All adventures</Link>
             <Link to="/destinations">World map</Link>
-            <Link to="/now">Roadmap</Link>
           </div>
         </section>
         <section id="about" className="pad">
@@ -168,7 +166,7 @@ export default function ExpeditionHome() {
               close to home, I’d love that.
             </p>
             <p>
-              I’m from Slovakia, and these days I call Melbourne home. I’ve
+              I’m from Slovakia. I’ve
               watched the sun rise from Kilimanjaro and spent New Year’s on
               Aconcagua. The mountain I keep coming back to in conversation is
               one in California that took me three tries.
@@ -194,7 +192,7 @@ export default function ExpeditionHome() {
               <h3>On the road</h3>
               <p>
                 My 2026 running season took me along 44.6 km of the Great Ocean
-                Road, through Sydney and back home to Melbourne. I finished the
+                Road, through Sydney and on to Melbourne. I finished the
                 Melbourne Marathon in 5:19:56, four seconds under 5:20 and a
                 personal best. I also ran several half marathons and finished my
                 first sprint triathlon that year.
@@ -238,7 +236,6 @@ export default function ExpeditionHome() {
         <Contact embedded />
         <div className="archive">
           <Link to="/work">Résumé</Link>
-          <Link to="/now">Roadmap</Link>
           <Link to="/destinations">World map</Link>
           <Link to="/profile">Full profile &amp; languages</Link>
         </div>

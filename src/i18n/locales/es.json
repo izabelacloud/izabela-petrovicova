@@ -7,8 +7,7 @@
     "worldMap": "Mapa mundial",
     "about": "Acerca de",
     "fieldNotes": "Notas de campo",
-    "contact": "Contacto",
-    "now": "Ahora"
+    "contact": "Contacto"
   },
   "common": {
     "exploreArrow": "Explorar →",
@@ -72,7 +71,7 @@
     "p1": "Durante más de una década, he ayudado a organizaciones globales a resolver desafíos empresariales complejos a través de la tecnología. Mi carrera se ha construido en la intersección de la arquitectura empresarial, la consultoría estratégica y la ingeniería práctica, transformando objetivos empresariales ambiciosos en soluciones prácticas y escalables que generan valor medible.",
     "p2": "Como <1>Directora de Arquitectura Técnica Empresarial</1>, colaboro con ejecutivos, líderes empresariales y equipos de entrega para diseñar programas de transformación digital a escala empresarial, con foco en arquitectura empresarial de extremo a extremo. Mi experiencia abarca la arquitectura de Salesforce, Quote-to-Cash, Revenue Lifecycle Management, estrategia de CRM, integración de sistemas, plataformas en la nube y diseño de soluciones empresariales en sectores como servicios financieros, telecomunicaciones, manufactura, SaaS, análisis y servicios profesionales.",
     "p3": "Creo que la gran arquitectura nunca es solo sobre tecnología. Se trata de entender a las personas, alinear a los interesados, simplificar la complejidad y crear sistemas que sigan siendo adaptables durante años.",
-    "journey": "Me considero una ciudadana global. He vivido y trabajado en Silicon Valley, California; Londres, Reino Unido; Zúrich, Suiza; San Francisco, California; y Melbourne, Australia, haciendo de varios países mi hogar en el camino. Cada mudanza significó empezar una nueva vida desde cero en un nuevo país, lo que me ha hecho muy adaptable y resiliente, y me ha dado una facilidad natural para conectar con personas de cualquier origen.",
+    "journey": "Ciudadana global, siempre en movimiento entre zonas horarias.",
     "leadIntro": "La forma en que lidero se ha formado tanto fuera de la oficina como dentro de ella.",
     "divemaster": "Como <1>PADI Divemaster</1>, he aprendido que la preparación, la toma de decisiones con calma y la confianza son esenciales al liderar personas en entornos desafiantes. Superar el miedo empieza en la cabeza, y simplemente nunca te rindes.",
     "mountaineer": "Como <1>montañista</1>, he experimentado que los logros significativos se construyen un paso deliberado a la vez. El éxito proviene de la resiliencia, la planificación y la adaptación cuando las condiciones inevitablemente cambian, porque todo está en la cabeza: enfrentas tus miedos y nunca te rindes.",
@@ -159,11 +158,6 @@
     "eyebrow": "Notas de campo",
     "title": "Notas desde el terreno y desde la oficina",
     "subtitle": "Textos breves sobre arquitectura, liderazgo y aventura, que se superponen más de lo que se pensaría."
-  },
-  "now": {
-    "eyebrow": "Ahora",
-    "title": "Qué estoy haciendo ahora mismo",
-    "subtitle": "Actualizado periódicamente. No es una línea de tiempo completa, solo el estado actual."
   },
   "contact": {
     "title": "Contacto",

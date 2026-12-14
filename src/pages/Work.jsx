@@ -12,7 +12,7 @@ export default function Work() {
   return (
     <article className="resume">
       <p className="uppercase tracking-widest text-sm mb-3">
-        Izabela Petrovicova · Melbourne
+        Izabela Petrovicova
       </p>
       <h1>{t('work.title')}</h1>
       <p className="max-w-3xl text-lg">{summary}</p>

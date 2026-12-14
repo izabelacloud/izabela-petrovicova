@@ -1,4 +1,4 @@
-import trips from './travelStops.json';
+import locations from './locations';
 import activities from './activities.json';
 import expeditions from './expeditions';
 import { parseFirstDate } from '../utils/helpers';
@@ -21,6 +21,7 @@ const climbs = expeditions
       dates: [...new Set(dates)],
     };
   });
+const trips=locations.map(l=>({...l,kind:'Countries',title:l.country}));
 export const atlas = [...trips, ...activities, ...climbs].map((item, id) => ({
   ...item,
   id,
@@ -33,6 +34,3 @@ export const dateLabel = (d) =>
         month: 'short',
         timeZone: 'UTC',
       });
-export const transit = new Set(
-  trips.filter((x) => x.kind === 'Transit').map((x) => x.country),
-);

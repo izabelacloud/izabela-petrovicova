@@ -1,0 +1,107 @@
+{
+  "inca": {
+    "author": "Colegota",
+    "license": "CC BY-SA 2.5 es",
+    "href": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Camino-inca-dia2-c01.jpg",
+    "label": "Inca Trail approaching Dead Woman’s Pass"
+  },
+  "ciudad": {
+    "author": "Giancarlos1234",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CIUDAD_PERDIDA_2.jpg",
+    "label": "Terraces of Ciudad Perdida"
+  },
+  "shasta": {
+    "author": "Ricraider",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta_Farm.jpg",
+    "label": "Mount Shasta from the west"
+  },
+  "whitney": {
+    "author": "Geographer",
+    "license": "CC BY 1.0",
+    "href": "https://creativecommons.org/licenses/by/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Whitney_2003-03-25.jpg",
+    "label": "Mount Whitney"
+  },
+  "dome": {
+    "author": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "href": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_%28Zuschnitt%29.jpg",
+    "label": "Half Dome from Glacier Point"
+  },
+  "kili": {
+    "author": "Sergey Pesterev",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "label": "Kilimanjaro from Amboseli"
+  },
+  "base": {
+    "author": "Goutam1962",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_from_Kala_Patther.jpg",
+    "label": "Everest Base Camp from Kala Patthar"
+  },
+  "kala": {
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "href": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kala_Patthar_Mountain%2C_Nepal%2C_Asia.jpg",
+    "label": "View from Kala Patthar"
+  },
+  "rainier": {
+    "author": "Caleb Riston",
+    "license": "CC0",
+    "href": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg",
+    "label": "Mount Rainier at dusk"
+  },
+  "aconcagua": {
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aconcagua2016.jpg",
+    "label": "Aconcagua from the air"
+  },
+  "baker": {
+    "author": "Lhb1239",
+    "license": "CC BY-SA 3.0",
+    "href": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Baker_from_Boulder_Creek.jpg",
+    "label": "Mount Baker from Boulder Creek"
+  },
+  "breithorn": {
+    "author": "Laurent-34",
+    "license": "CC BY-SA 3.0",
+    "href": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Breithorn_north.jpg",
+    "label": "North face of the Breithorn"
+  },
+  "blanc": {
+    "author": "Hseugut",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_Aiguille.jpg",
+    "label": "Mont Blanc and Aiguille du Midi"
+  },
+  "kosciuszko": {
+    "author": "Thennicke",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kosciuszko_main_range_from_Scammel_Spur_Lookout_%28cropped%29.jpg",
+    "label": "Kosciuszko Main Range"
+  },
+  "root": {
+    "author": "Neal Herbert / National Park Service",
+    "license": "Public domain",
+    "href": "https://commons.wikimedia.org/wiki/File:The_Root_Glacier_and_Erie_Lake_%28left_of_center%29_%2839998143202%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Root_Glacier_and_Erie_Lake_%28left_of_center%29_%2839998143202%29.jpg",
+    "label": "Root Glacier and Erie Lake"
+  }
+}

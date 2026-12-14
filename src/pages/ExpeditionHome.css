@@ -140,6 +140,24 @@
     text-transform: uppercase;
     gap: 14px;
   }
+  .intro .label span {
+    display: flex;
+    align-items: center;
+    gap: inherit;
+    white-space: nowrap;
+  }
+  @media (max-width: 900px) {
+    .intro .label {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.75rem;
+    }
+    .intro .label > i,
+    .intro .label:before {
+      display: none;
+    }
+  }
   .label:before {
     content: '';
     width: 44px;

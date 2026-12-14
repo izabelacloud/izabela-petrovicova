@@ -5,8 +5,7 @@
   --accent: #ffae70;
 }
 .atlas h1,
-.resume h1,
-.roadmap h1 {
+.resume h1 {
   font:
     700 clamp(3rem, 6vw, 5.5rem) / 1 Barlow,
     sans-serif;
@@ -14,8 +13,7 @@
   margin: 0 0 16px;
 }
 .atlas h2,
-.resume h2,
-.roadmap h2 {
+.resume h2 {
   font:
     700 2.15rem/1.05 Barlow,
     sans-serif;
@@ -177,5 +175,88 @@
   }
   .mapPanel .mapTools {
     font-size: 0.78rem;
+  }
+}
+.mapEyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.mapEyebrow:before {
+  content: '';
+  width: 40px;
+  height: 2px;
+  background: #dc894c;
+}
+.mapFilters {
+  margin-top: 32px;
+  gap: 6px;
+}
+.atlas .mapFilters button {
+  border: 1px solid #94a3b84d;
+  border-radius: 22px;
+  padding: 9px 16px;
+}
+.atlas .mapFilters input {
+  border: none;
+  border-bottom: 1px solid #8899aa;
+  border-radius: 0;
+  margin-left: auto;
+  max-width: 300px;
+}
+.atlas .mapLayout {
+  border-radius: 14px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 35% 40%, #172c44, #071321 70%);
+  box-shadow: 0 18px 40px #06162616;
+}
+.atlas .mapNote {
+  margin-top: 24px;
+}
+.atlasPreview {
+  background: #102337;
+}
+.atlasPreview h2 {
+  font-size: 2.25rem;
+  text-wrap: balance;
+}
+.atlas .viewPair {
+  padding: 12px 12px 0;
+}
+.atlas .viewSwitch {
+  margin: 0 0 10px;
+}
+.atlasPreview .peakPhoto figcaption {
+  font-size: 0.75rem;
+  line-height: 1.25;
+}
+.atlas .mapPanel g {
+  cursor: pointer;
+}
+.logList button {
+  border-color: #98a7b955;
+}
+@media (max-width: 780px) {
+  .atlas .mapFilters input {
+    width: 100%;
+    max-width: none;
+    flex-basis: 100%;
+  }
+  .atlas .mapFilters button {
+    padding: 8px 12px;
+  }
+  .atlasPreview:has(.viewPair) {
+    display: block;
+  }
+  .atlasPreview h2 {
+    font-size: 1.6rem;
+  }
+  .atlasPreview .viewPair img {
+    aspect-ratio: 2.25/1;
   }
 }

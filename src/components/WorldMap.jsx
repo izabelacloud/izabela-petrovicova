@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { geoOrthographic, geoPath, geoGraticule10, geoDistance, geoCircle } from 'd3-geo';
 import { feature } from 'topojson-client';
-import {transit} from '../data/atlas';
 import locations from '../data/locations';
 import worldTopology from 'world-atlas/countries-110m.json';
 
@@ -112,7 +111,7 @@ export default function WorldMap() {
     []
   );
 
-  const visibleMarkers = locations.filter(l=>!transit.has(l.country))
+  const visibleMarkers = locations
     .map((loc) => ({
       loc,
       visible: geoDistance(center, loc.coordinates) < Math.PI / 2,
@@ -207,8 +206,7 @@ export default function WorldMap() {
             {t(`locations.items.${hovered.slug}`, { defaultValue: hovered.country })}
           </p>
           <p className="text-xs text-charcoal">
-            {hovered.cities.slice(0, 3).join(', ')}
-            {hovered.cities.length > 3 ? ` +${hovered.cities.length - 3} more` : ''}
+            {hovered.yearsVisited.join(', ')}
           </p>
         </div>
       )}

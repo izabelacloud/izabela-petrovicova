@@ -7,8 +7,7 @@
     "worldMap": "Világtérkép",
     "about": "Rólam",
     "fieldNotes": "Jegyzetek",
-    "contact": "Kapcsolat",
-    "now": "Most"
+    "contact": "Kapcsolat"
   },
   "common": {
     "exploreArrow": "Felfedezés →",
@@ -72,7 +71,7 @@
     "p1": "Több mint egy évtizede segítek globális szervezeteknek összetett üzleti kihívások megoldásában a technológia segítségével. Karrierem a vállalati architektúra, a stratégiai tanácsadás és a gyakorlati mérnöki munka metszéspontjában épült fel, ambiciózus üzleti célokat skálázható, praktikus megoldásokká alakítva, amelyek mérhető értéket teremtenek.",
     "p2": "<1>Vállalati technikai architektúra igazgatójaként</1> vezetőkkel, üzleti döntéshozókkal és delivery csapatokkal együttműködve tervezek vállalati méretű digitális transzformációs programokat, a végponttól végpontig tartó vállalati architektúrára fókuszálva. Szakértelmem kiterjed a Salesforce architektúrára, a Quote-to-Cash és Revenue Lifecycle Management folyamatokra, a CRM stratégiára, a rendszerintegrációra, a felhőplatformokra és a vállalati megoldástervezésre olyan iparágakban, mint a pénzügyi szolgáltatások, a távközlés, a gyártás, a SaaS, az analitika és a professzionális szolgáltatások.",
     "p3": "Hiszem, hogy a kiváló architektúra sosem csak a technológiáról szól. Az emberek megértéséről, az érdekelt felek összehangolásáról, a bonyolultság egyszerűsítéséről és olyan rendszerek létrehozásáról, amelyek évekig alkalmazkodóképesek maradnak.",
-    "journey": "Globális állampolgárnak tartom magam. Éltem és dolgoztam Kalifornia Silicon Valley-jében, a brit Londonban, a svájci Zürichben, a kaliforniai San Franciscóban és az ausztráliai Melbourne-ben, és útközben több országot is otthonommá tettem. Minden egyes váltás azt jelentette, hogy egy új országban kellett nulláról újrakezdenem az életemet, ami nagyon alkalmazkodóvá és ellenállóvá tett, és természetes könnyedséget adott ahhoz, hogy bármilyen háttérrel rendelkező emberekkel kapcsolatot építsek.",
+    "journey": "Globális állampolgár, folyton úton az időzónák között.",
     "leadIntro": "A vezetési stílusomat ugyanannyira formálta az, ami az irodán kívül történt, mint az, ami belül.",
     "divemaster": "<1>PADI Divemasterként</1> megtanultam, hogy a felkészülés, a nyugodt döntéshozás és a bizalom elengedhetetlen, amikor embereket vezetünk kihívást jelentő környezetekben. A félelem leküzdése a fejedben kezdődik, és egyszerűen sosem adod fel.",
     "mountaineer": "<1>Hegymászóként</1> megtapasztaltam, hogy a jelentős eredmények egy tudatos lépésről a másikra épülnek fel. A siker az ellenálló képességből, a tervezésből és az elkerülhetetlenül változó körülményekhez való alkalmazkodásból ered, mert minden a fejedben dől el: szembenézel a félelmeiddel, és sosem adod fel.",
@@ -159,11 +158,6 @@
     "eyebrow": "Jegyzetek",
     "title": "Jegyzetek a terepről és az irodából",
     "subtitle": "Rövid írások architektúráról, vezetésről és kalandról, jobban átfedik egymást, mint gondolnád."
-  },
-  "now": {
-    "eyebrow": "Most",
-    "title": "Mit csinálok éppen most",
-    "subtitle": "Rendszeresen frissítve. Nem egy teljes idővonal, csak a jelenlegi állapot."
   },
   "contact": {
     "title": "Kapcsolat",

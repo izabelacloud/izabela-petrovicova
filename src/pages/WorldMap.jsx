@@ -6,15 +6,14 @@ import topology from 'world-atlas/countries-110m.json';
 import WorldMap from '../components/WorldMap';
 import { Relief } from '../components/ClimbJourney';
 import locations from '../data/locations';
-import { atlas, dateLabel, transit } from '../data/atlas';
+import { atlas, dateLabel } from '../data/atlas';
 import './Atlas.css';
 
 const colours = {
-  Travel: '#ffb47c',
+  Countries: '#ffb47c',
   Climbing: '#fff',
   Diving: '#4cdbec',
   Running: '#ff7897',
-  Transit: '#a1aabc',
 };
 const projection = geoEqualEarth().fitExtent(
   [
@@ -30,23 +29,17 @@ const years = [
   ...new Set(atlas.flatMap((a) => a.dates.map((d) => d.slice(0, 4)))),
 ].sort();
 const allYears = ['All years', ...years, 'Undated'];
-const countries = locations
-  .filter((l) => !transit.has(l.country))
-  .sort((a, b) => a.country.localeCompare(b.country));
+const countries = locations.sort((a, b) => a.country.localeCompare(b.country));
 const places = atlas.map((e) => ({ ...e, xy: projection(e.coordinates) }));
 
+const countryName = (name) =>
+  ({ USA: 'United States of America', 'North Macedonia': 'Macedonia' })[name] ||
+  name;
 function Silhouette({ item }) {
   const dive = item.kind === 'Diving',
     run = item.kind === 'Running';
   const shape = land.find(
-    (c) =>
-      c.properties.name ===
-      ({
-        USA: 'United States of America',
-        Czechia: 'Czechia',
-        'North Macedonia': 'Macedonia',
-        Russia: 'Russia',
-      }[item.country] || item.country),
+    (c) => c.properties.name === countryName(item.country),
   );
   return (
     <svg viewBox="0 0 320 120" aria-hidden="true" className="atlasArt">
@@ -111,10 +104,16 @@ function Preview({ item, year }) {
   const loc = locations.find((l) => l.country === item.country);
   return (
     <aside className="atlasPreview" aria-live="polite">
-      {item.terrain ? <Relief item={item} /> : <Silhouette item={item} />}
+      {item.terrain ? (
+        <Relief item={item} compact />
+      ) : (
+        <Silhouette item={item} />
+      )}
       <div>
         <span>
-          {item.kind} · {item.country}
+          {item.kind === 'Countries'
+            ? 'Visited'
+            : item.kind + ' · ' + item.country}
         </span>
         <h2>{item.title}</h2>
         <p>
@@ -140,12 +139,11 @@ function Preview({ item, year }) {
         )}
         {item.depth && <p>Maximum logged depth · {item.depth} m</p>}
         {item.note && <p>{item.note}</p>}
-        {item.kind === 'Transit' && <p>Airport connection</p>}
         {item.terrain ? (
           <Link to={'/adventures/mountains/' + item.slug}>
             Read the full story
           </Link>
-        ) : loc && item.kind !== 'Transit' ? (
+        ) : loc ? (
           <Link to={'/destinations/' + loc.slug}>Explore {loc.country}</Link>
         ) : null}
       </div>
@@ -186,6 +184,11 @@ export default function WorldMapPage() {
     [filter, year, query],
   );
   const selected = filtered.find((e) => e.id === choice) || filtered[0];
+  const visited = new Map(
+    filtered
+      .filter((x) => x.kind === 'Countries')
+      .map((x) => [countryName(x.country), x]),
+  );
   const groups = new Map();
   for (const e of filtered) {
     const k = e.xy.join();
@@ -210,14 +213,15 @@ export default function WorldMapPage() {
     h = 534 / zoom;
   return (
     <section className="atlas">
-      <h1>My world map</h1>
+      <div className="mapEyebrow">Travel journal</div>
+      <h1>Across the world</h1>
       <p>
         {countries.length} countries and territories ·{' '}
         {atlas.filter((a) => a.terrain).length} climbs and treks ·{' '}
         {atlas.filter((a) => a.kind === 'Diving').length} dive entries ·{' '}
         {atlas.filter((a) => a.kind === 'Running').length} running events
       </p>
-      <div className="mapTools">
+      <div className="mapTools mapFilters">
         {['All', ...Object.keys(colours)].map((k) => (
           <button
             key={k}
@@ -234,7 +238,7 @@ export default function WorldMapPage() {
         <input
           type="search"
           aria-label="Search the travel log"
-          placeholder="Find a place or climb"
+          placeholder="Find a country or activity"
           value={query}
           onChange={(e) => {
             setQuery(e.target.value);
@@ -282,7 +286,7 @@ export default function WorldMapPage() {
         <div className="mapPanel">
           <svg
             viewBox={[center[0] - w / 2, center[1] - h / 2, w, h].join(' ')}
-            aria-label="Travel and activity map"
+            aria-label="Countries and activities"
             style={{
               touchAction: zoom > 1 ? 'none' : 'pan-y',
               cursor: zoom > 1 ? 'grab' : 'default',
@@ -323,7 +327,22 @@ export default function WorldMapPage() {
             {land.map((c) => (
               <path
                 key={c.id || c.properties.name}
-                fill="#3a556b"
+                fill={
+                  countryName(selected?.country) === c.properties.name
+                    ? '#bc7751'
+                    : visited.has(c.properties.name)
+                      ? '#517c8e'
+                      : '#263d52'
+                }
+                onClick={() => {
+                  const hit = visited.get(c.properties.name);
+                  if (hit) choose(hit);
+                }}
+                style={{
+                  cursor: visited.has(c.properties.name)
+                    ? 'pointer'
+                    : undefined,
+                }}
                 stroke="#14283c"
                 strokeWidth={0.7 / zoom}
                 d={path(c)}
@@ -423,10 +442,8 @@ export default function WorldMapPage() {
         </div>
       )}
       <p className="mapNote">
-        Travel dates include departures and arrivals. Pins mark approximate
-        areas, including regional dive locations. Airport connections are listed
-        separately. Airport data from{' '}
-        <a href="https://ourairports.com/data/">OurAirports</a>.
+        Visits are grouped by country. Activity pins show the mountain, race or
+        general dive area.
       </p>
       <h2>Travel log · {filtered.length}</h2>
       <div className="logList">
@@ -443,7 +460,8 @@ export default function WorldMapPage() {
           >
             <span>{a.title}</span>
             <small>
-              {a.kind} · {a.country} ·{' '}
+              {a.kind === 'Countries' ? 'Visited' : a.kind + ' · ' + a.country}{' '}
+              ·{' '}
               {a.dates
                 .filter((d) => year === 'All years' || d.startsWith(year))
                 .map(dateLabel)

@@ -58,7 +58,6 @@ export default function About() {
           </Trans>
         </p>
         <p>{t('about.p3')}</p>
-        <p>{t('about.journey')}</p>
       </motion.div>
 
       <motion.div

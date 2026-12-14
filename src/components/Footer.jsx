@@ -142,7 +142,6 @@ export default function Footer() {
         </div>
 
         <p className="text-sm text-ink/50 dark:text-stone">
-          <Link to="/now" className="hover:text-accent">{t('nav.now')}</Link>
           {' · '}
           &copy; {new Date().getFullYear()} {t('common.fullName')}
         </p>

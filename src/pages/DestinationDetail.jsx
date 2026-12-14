@@ -3,8 +3,7 @@ import { useTranslation } from 'react-i18next';
 import SectionHeading from '../components/SectionHeading';
 import ExpeditionCard from '../components/ExpeditionCard';
 import ImageGallery from '../components/ImageGallery';
-import DestinationClock from '../components/DestinationClock';
-import { atlas, dateLabel, transit } from '../data/atlas';
+import { atlas, dateLabel } from '../data/atlas';
 import locations from '../data/locations';
 import expeditions from '../data/expeditions';
 
@@ -44,29 +43,11 @@ export default function DestinationDetail() {
         title={destinationName}
       />
 
-      <DestinationClock timezone={destination.timezone} />
-
-      {!transit.has(destination.country) &&
-        Array.isArray(destination.yearsVisited) &&
-        destination.yearsVisited.length > 0 && (
-          <p className="text-sm font-semibold text-muted">
-            {t('worldMapPage.visitedIn', {
-              years: destination.yearsVisited.join(', '),
-            })}
-          </p>
-        )}
-
-      {destination.cities.length > 0 && !transit.has(destination.country) && (
-        <p className="text-sm font-semibold text-muted">
-          {t('destinationDetail.citiesVisited', {
-            cities: destination.cities.join(', '),
-          })}
-        </p>
-      )}
       <ul className="divide-y divide-stone/40">
         {records.map((a) => (
           <li className="py-4" key={a.id}>
-            <strong>{a.title}</strong> · {a.kind}
+            <strong>{a.kind === 'Countries' ? 'Visits' : a.title}</strong>
+            {a.kind !== 'Countries' && ' · ' + a.kind}
             <p>{a.dates.map(dateLabel).join(', ') || 'Year not recorded'}</p>
             {a.note && <p>{a.note}</p>}
             {a.depth && <p>Maximum logged depth · {a.depth} m</p>}

@@ -1,111 +1,359 @@
-.expeditionHome .journey {
-  display: grid;
-  grid-template-columns: 31% minmax(0, 1fr);
-  gap: 5vw;
-  align-items: start;
-}
-.chooser {
-  display: flex;
-  gap: 14px;
-  height: clamp(475px, 65vh, 670px);
-  position: sticky;
-  top: 2rem;
-}
-.chooser input {
-  writing-mode: vertical-lr;
-  direction: ltr;
-  accent-color: #b55225;
-  width: 26px;
-  cursor: grab;
-}
-.dates {
-  overflow-y: auto;
+.journey {
   position: relative;
-  flex: 1;
-  scrollbar-width: thin;
-}
-.expeditionHome .dates button {
-  display: block;
-  width: 100%;
-  text-align: left;
-  border-bottom: 1px solid #cad4dc;
-  padding: 17px 12px;
-  font-weight: bold;
-  font-size: 1.07rem;
-}
-.dates button span {
-  display: block;
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  font-weight: 400;
-  margin-bottom: 6px;
-}
-.expeditionHome .dates button:hover {
-  background: #edf2f5;
-}
-.expeditionHome .dates button[aria-current] {
-  background: #101d2c;
+  height: calc(100svh + 19 * clamp(260px, 45svh, 590px));
+  background: #0a1929;
   color: white;
 }
-.dates button[aria-current] span {
-  color: #ffb47c;
+.journeyFrame {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 640px;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 4vh;
+  padding: 5vh 6vw;
+  overflow: hidden;
 }
-.expeditionHome .stage h3 {
-  font-size: clamp(2rem, 4vw, 4.1rem);
+.journeyFrame > img,
+.journeyFrame:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
 }
-.stage > a {
+.journeyFrame > img {
+  animation: arrive 0.48s ease-out;
+}
+@keyframes arrive {
+  from {
+    opacity: 0.38;
+    transform: scale(1.025);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.journeyFrame:after {
+  content: '';
+  z-index: -1;
+  background:
+    linear-gradient(
+      90deg,
+      #071426db,
+      rgba(7, 20, 38, 0.55) 43%,
+      transparent 85%
+    ),
+    linear-gradient(#04142994, transparent 27%, transparent 49%, #041427ce);
+}
+.journeyBar,
+.journeyBottom,
+.entryControl {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.journeyBar select {
+  margin-left: auto;
+  max-width: 40vw;
+  cursor: pointer;
+  border: 1px solid #ffffff90;
+  background: #0c192ab3;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-size: 0.93rem;
+}
+.journeyBar option {
+  color: #101d2c;
+  background: white;
+}
+.journeyBar > a,
+.entryControl {
+  font-size: 0.9rem;
+}
+.journeyBody {
+  display: grid;
+  grid-template-columns: 60px 1.45fr 1fr;
+  gap: 4vw;
+  align-items: center;
+  min-height: 0;
+}
+.trailRail {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  text-align: center;
+  gap: 14px;
+  height: 100%;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
   font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+.trailRail > div {
+  position: relative;
+}
+.trailRail svg,
+.trailRail input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+.trailRail input {
+  writing-mode: vertical-lr;
+  direction: ltr;
+  cursor: ns-resize;
+  opacity: 0;
+  touch-action: none;
+}
+.trailRail:focus-within {
+  outline: 2px solid var(--sun);
+  outline-offset: 6px;
+}
+.currentStop {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 0 6px #ffae7044;
+  transform: translate(-50%, -50%);
+  transition:
+    top 0.3s,
+    left 0.3s;
+}
+.where,
+.when {
+  font-weight: bold;
+  font-size: 0.9rem;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+.where {
+  color: #ffd0aa;
+}
+.expeditionHome .journeyText h2 {
+  font-size: clamp(3.6rem, min(6.1vw, 10vh), 7.8rem);
+  margin: 16px 0 22px;
+  line-height: 0.95;
+  text-wrap: balance;
+}
+.expeditionHome .journeyText p {
+  max-width: 48ch;
+  margin: 24px 0;
+  font-size: clamp(1rem, 1.23vw, 1.26rem);
+  line-height: 1.55;
+  text-shadow: 0 1px 4px #071426;
+}
+.expeditionHome .journeyText > a {
+  display: inline-block;
+  font-weight: bold;
+  padding-bottom: 6px;
   border-bottom: 2px solid var(--sun);
-  padding-bottom: 4px;
+}
+.terrainInset {
+  align-self: end;
+  width: 100%;
+  max-width: 500px;
+  justify-self: end;
+}
+.relief,
+.peakPhoto {
+  background: linear-gradient(#0c192a, #21394d);
+  color: #e5edf2;
+  overflow: hidden;
+  margin: 0;
+}
+.terrainInset .relief {
+  background: linear-gradient(145deg, #05152766, #0d2138d9);
+  backdrop-filter: blur(7px);
+  border: 1px solid #ffffff40;
+  border-radius: 8px;
+}
+.relief canvas,
+.peakPhoto img {
+  width: 100%;
+  display: block;
+}
+.relief figcaption,
+.peakPhoto figcaption,
+.photoCredit {
+  font:
+    0.79rem/1.5 Arial,
+    sans-serif;
+}
+.relief figcaption,
+.peakPhoto figcaption {
+  padding: 8px 14px 12px;
+}
+.relief figcaption a,
+.photoCredit a,
+.expeditionHome .relief figcaption a,
+.expeditionHome .photoCredit a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.journeyBottom {
+  justify-content: space-between;
+  border-top: 1px solid #ffffff50;
+  padding-top: 20px;
+}
+.entryControl span {
+  font-variant-numeric: tabular-nums;
+  color: #ffd0aa;
+}
+.expeditionHome .entryControl button {
+  font-weight: bold;
+  min-height: 40px;
+}
+.entryControl button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.journeyBar a:hover,
+.entryControl button:enabled:hover {
+  color: var(--sun);
+}
+.expeditionHome #journey-end {
+  padding: 32px var(--edge);
+  margin: 0;
+  justify-content: space-between;
 }
 .facts {
   margin: 12px 0 18px;
 }
-.facts p,
-.expeditionHome .facts p {
+.facts p {
   margin: 0;
   line-height: 1.6;
   font-size: 1rem;
 }
-.relief {
-  background: linear-gradient(#0c192a, #21394d);
-  color: #e5edf2;
-  margin: 0;
+.peakPhoto img {
+  aspect-ratio: 2/1;
+  object-fit: cover;
+}
+.viewPair {
   overflow: hidden;
+  border-radius: 8px;
 }
-.relief canvas {
-  width: 100%;
-  display: block;
+.viewSwitch {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
 }
-.relief figcaption {
-  padding: 6px 14px 14px;
-  font:
-    0.8rem/1.5 Arial,
-    sans-serif;
+.atlas .viewSwitch button {
+  font-size: 0.82rem;
+  padding: 6px 12px;
 }
-.relief figcaption a,
-.expeditionHome .relief figcaption a {
-  text-decoration: underline;
+.atlas .viewSwitch button[aria-pressed='true'] {
+  background: #ffba81;
+  color: #101d2c;
 }
-@media (max-width: 740px) {
-  .expeditionHome .journey {
-    display: block;
+@media (max-width: 900px) {
+  .journeyFrame {
+    min-height: 710px;
+    padding: 28px 5vw;
+    gap: 20px;
   }
-  .chooser {
-    height: 178px;
-    position: relative;
-    top: 0;
-    margin-bottom: 24px;
+  .journeyBar {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
   }
-  .expeditionHome .dates button {
-    padding: 10px;
+  .journeyBar select {
+    order: 3;
+    max-width: none;
+    width: 100%;
+    padding: 8px;
+  }
+  .journeyBody {
+    grid-template-columns: 34px 1fr;
+    grid-template-rows: 1fr auto;
+    gap: 12px 5vw;
+  }
+  .trailRail {
+    grid-row: 1/3;
+    font-size: 0.75rem;
+  }
+  .journeyText {
+    align-self: center;
+  }
+  .expeditionHome .journeyText h2 {
+    font-size: clamp(2.1rem, 8vw, 3.8rem);
+    margin: 8px 0 10px;
+  }
+  .where,
+  .when {
+    font-size: 0.76rem;
+  }
+  .expeditionHome .journeyText p {
+    margin: 12px 0;
     font-size: 1rem;
+    line-height: 1.38;
   }
-  .expeditionHome .dates button span {
-    margin-bottom: 3px;
+  .terrainInset {
+    max-width: 300px;
+    justify-self: start;
   }
-  .expeditionHome .stage p {
-    font-size: 1rem;
+  .terrainInset canvas {
+    max-height: 15svh;
+    object-fit: contain;
+  }
+  .terrainInset .relief figcaption {
+    font-size: 0.75rem;
+    padding: 3px 10px 8px;
+  }
+  .journeyBottom {
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+    padding-top: 4px;
+  }
+  .entryControl {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .journeyFrame:after {
+    background: linear-gradient(#0714266e, #071426a8 34%, #041427ed);
+  }
+}
+@media (max-height: 740px), (max-width: 365px) {
+  .journeyFrame {
+    min-height: 620px;
+    gap: 12px;
+    padding-block: 16px;
+  }
+  .expeditionHome .journeyText p {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .terrainInset canvas {
+    max-height: 110px;
+    object-fit: contain;
+  }
+}
+@media (max-height: 610px) {
+  .journeyFrame {
+    top: -45px;
+    min-height: 570px;
+  }
+  .journey {
+    height: calc(570px + 19 * 260px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journeyFrame > img {
+    animation: none;
+  }
+  .currentStop {
+    transition: none;
   }
 }

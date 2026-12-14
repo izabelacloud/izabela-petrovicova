@@ -7,8 +7,7 @@
     "worldMap": "Weltkarte",
     "about": "Über mich",
     "fieldNotes": "Feldnotizen",
-    "contact": "Kontakt",
-    "now": "Jetzt"
+    "contact": "Kontakt"
   },
   "common": {
     "exploreArrow": "Entdecken →",
@@ -72,7 +71,7 @@
     "p1": "Seit mehr als einem Jahrzehnt helfe ich globalen Organisationen, komplexe geschäftliche Herausforderungen durch Technologie zu lösen. Meine Karriere wurde an der Schnittstelle von Unternehmensarchitektur, strategischer Beratung und praktischer Entwicklung aufgebaut, um ambitionierte Geschäftsziele in skalierbare, praktische Lösungen mit messbarem Mehrwert zu verwandeln.",
     "p2": "Als <1>Direktorin für technische Unternehmensarchitektur</1> arbeite ich mit Führungskräften, Geschäftsleitern und Delivery-Teams zusammen, um digitale Transformationsprogramme im Enterprise-Maßstab zu gestalten, mit Fokus auf End-to-End-Unternehmensarchitektur. Meine Expertise umfasst Salesforce-Architektur, Quote-to-Cash, Revenue Lifecycle Management, CRM-Strategie, Systemintegration, Cloud-Plattformen und Enterprise-Lösungsdesign in Branchen wie Finanzdienstleistungen, Telekommunikation, Fertigung, SaaS, Analytik und professionelle Dienstleistungen.",
     "p3": "Ich glaube, dass gute Architektur nie nur Technologie ist. Es geht darum, Menschen zu verstehen, Stakeholder aufeinander abzustimmen, Komplexität zu vereinfachen und Systeme zu schaffen, die über Jahre hinweg anpassungsfähig bleiben.",
-    "journey": "Ich betrachte mich als Weltbürgerin. Ich habe im Silicon Valley in Kalifornien, in London im Vereinigten Königreich, in Zürich in der Schweiz, in San Francisco in Kalifornien und in Melbourne in Australien gelebt und gearbeitet und dabei in mehreren Ländern ein neues Zuhause gefunden. Jeder Umzug bedeutete, in einem neuen Land noch einmal ganz von vorne anzufangen, was mich sehr anpassungsfähig und widerstandsfähig gemacht und mir eine natürliche Leichtigkeit gegeben hat, mit Menschen jeglicher Herkunft in Kontakt zu treten.",
+    "journey": "Weltbürgerin, ständig unterwegs zwischen den Zeitzonen.",
     "leadIntro": "Die Art, wie ich führe, wurde ebenso außerhalb des Büros geprägt wie innerhalb.",
     "divemaster": "Als <1>PADI Divemaster</1> habe ich gelernt, dass Vorbereitung, ruhige Entscheidungsfindung und Vertrauen unerlässlich sind, wenn man Menschen in herausfordernden Umgebungen führt. Angst zu überwinden beginnt im Kopf, und man gibt einfach niemals auf.",
     "mountaineer": "Als <1>Bergsteigerin</1> habe ich erfahren, dass bedeutende Erfolge Schritt für Schritt entstehen. Erfolg kommt aus Widerstandsfähigkeit, Planung und der Fähigkeit, sich anzupassen, wenn sich die Bedingungen unweigerlich ändern, denn alles spielt sich im Kopf ab: Man stellt sich seinen Ängsten und gibt niemals auf.",
@@ -159,11 +158,6 @@
     "eyebrow": "Feldnotizen",
     "title": "Notizen aus dem Feld und aus dem Büro",
     "subtitle": "Kurze Texte über Architektur, Führung und Abenteuer, die sich mehr überschneiden, als man denkt."
-  },
-  "now": {
-    "eyebrow": "Jetzt",
-    "title": "Was ich gerade mache",
-    "subtitle": "Wird regelmäßig aktualisiert. Keine vollständige Timeline, nur der aktuelle Stand."
   },
   "contact": {
     "title": "Kontakt",
