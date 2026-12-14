@@ -1,3 +1,9 @@
+import {
+  MountainIcon,
+  DivingIcon,
+  RunningIcon,
+  SkiingIcon,
+} from '../components/AdventureIcons';
 import Footer from '../components/Footer';
 import SportsLinks from '../components/SportsLinks';
 import Navigation from '../components/Navigation';
@@ -68,10 +74,39 @@ export default function ExpeditionHome() {
                 <br />
                 Petrovicova<span>.</span>
               </h1>
-              <p>{t('site.goal')}</p>
-              <a className="cta" href="#/#expeditions">
-                {t('site.explore')}
-              </a>
+              <div className="meet">
+                <Link to="/profile" aria-label={t('site.about')}>
+                  <img src={portrait} alt="" width="80" height="80" />
+                </Link>
+                <div>
+                  <p>{t('site.introduction')}</p>
+                  <Link to="/profile">
+                    {t('story.title')} <span aria-hidden="true">→</span>
+                  </Link>
+                </div>
+              </div>
+              <div
+                className="homePaths"
+                role="group"
+                aria-label={t('nav.adventures')}
+              >
+                <a href="#/#expeditions">
+                  <MountainIcon aria-hidden="true" />
+                  {t('site.exp')}
+                </a>
+                <Link to="/adventures/diving">
+                  <DivingIcon aria-hidden="true" />
+                  {t('adventures.divingLabel')}
+                </Link>
+                <Link to="/adventures/running">
+                  <RunningIcon aria-hidden="true" />
+                  {t('outdoors.running')}
+                </Link>
+                <Link to="/adventures/skiing">
+                  <SkiingIcon aria-hidden="true" />
+                  {t('adventures.skiingLabel')}
+                </Link>
+              </div>
             </div>
             <div className="base">
               <a href="#/#expeditions" className="scroll">
@@ -121,7 +156,7 @@ export default function ExpeditionHome() {
               <h2>{t('home.heroEyebrow')} Izabela.</h2>
               <p>{t('site.peace')}</p>
               <p>{t('site.hope')}</p>
-              <p>{t('story.roots')}</p>
+              <p>{t('site.goal')}</p>
               <Link className="cta" to="/profile">
                 {t('story.title')} →
               </Link>

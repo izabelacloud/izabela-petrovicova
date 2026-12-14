@@ -557,3 +557,125 @@
     font-size: 0.8rem;
   }
 }
+
+.expeditionHome #home {
+  .intro {
+    padding-block: clamp(1rem, 4vh, 3rem);
+  }
+  h1 {
+    font-size: clamp(4rem, min(10vw, 14vh), 11rem);
+  }
+  .meet {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    max-width: 40rem;
+    text-shadow: 0 1px 6px #071527;
+  }
+  .meet > a {
+    flex: none;
+  }
+  .meet img {
+    display: block;
+    border-radius: 50%;
+    border: 2px solid var(--sun);
+    object-fit: cover;
+    object-position: left top;
+    aspect-ratio: 1;
+  }
+  .meet p {
+    margin: 0;
+    font-size: clamp(1rem, 1.28vw, 1.23rem);
+    line-height: 1.48;
+    text-wrap: pretty;
+  }
+  .meet div a {
+    display: inline-block;
+    padding: 8px 0;
+    color: #ffd0a9;
+    font-weight: bold;
+  }
+  .meet div a:hover {
+    text-decoration: underline;
+  }
+  .homePaths {
+    display: flex;
+    gap: clamp(1rem, 2.8vw, 3rem);
+    margin-top: 1.3rem;
+    width: fit-content;
+    border-top: 1px solid #ffffff66;
+    padding-top: 0.55rem;
+  }
+  .homePaths a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+    font:
+      700 1.2rem Barlow,
+      sans-serif;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-shadow: 0 1px 5px #071527;
+  }
+  .homePaths a:is(:hover, :focus-visible) {
+    color: var(--sun);
+  }
+  .homePaths svg {
+    width: 24px;
+    flex: none;
+    color: var(--sun);
+  }
+  @media (min-width: 701px) {
+    .landscape:after {
+      background:
+        linear-gradient(90deg, #071627b0, transparent 80%),
+        linear-gradient(#06132b66, transparent 30%, #0b1b314d 56%, #061021b0);
+    }
+  }
+  @media (max-width: 700px) {
+    h1 {
+      font-size: 15.65vw;
+      margin-block: 18px;
+    }
+    .intro .label span {
+      flex-wrap: wrap;
+      white-space: normal;
+    }
+    .meet {
+      gap: 12px;
+      align-items: flex-start;
+    }
+    .meet img {
+      width: 54px;
+      height: 54px;
+    }
+    .meet p {
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+    .homePaths {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 10px;
+      margin-top: 10px;
+      width: 100%;
+    }
+    .homePaths a {
+      font-size: clamp(0.92rem, 4.5vw, 1.15rem);
+      gap: 6px;
+      letter-spacing: 0.02em;
+    }
+    .homePaths svg {
+      width: 21px;
+    }
+    .landscape:after {
+      background: linear-gradient(
+        #0b182c88,
+        #0a152b44 22%,
+        #081226af 52%,
+        #081226e0
+      );
+    }
+  }
+}
