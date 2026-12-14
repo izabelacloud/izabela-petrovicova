@@ -74,7 +74,8 @@ function TerrainView({ item }) {
 }
 const recent = [...chronological].reverse();
 const last = chronological.length - 1;
-const year = (e) => e.date.split(' to ')[0].slice(-4);
+const year = (e) =>
+  [...new Set(e.date.split(' to ').map((d) => d.slice(-4)))].join('–');
 function scrollToEntry(element, i) {
   const span = element.offsetHeight - element.firstElementChild.offsetHeight;
   window.scrollTo({
@@ -198,7 +199,7 @@ export default function ClimbJourney({ stories }) {
             </div>
             <p>
               {(i18n.resolvedLanguage === 'en' && stories[item.slug]) ||
-                field(item, 'moment')}
+                [field(item, 'moment'), field(item, 'challenge')].join(' ')}
             </p>
             <Link to={'/adventures/mountains/' + item.slug}>
               {t('site.read')}

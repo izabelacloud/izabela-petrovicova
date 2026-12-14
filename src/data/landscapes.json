@@ -14,25 +14,25 @@
     "label": "Terraces of Ciudad Perdida"
   },
   "shasta": {
-    "author": "Ricraider",
+    "author": "Frank Schulenburg",
     "license": "CC BY-SA 4.0",
-    "href": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta_Farm.jpg",
-    "label": "Mount Shasta from the west"
+    "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:North_face_of_Mount_Shasta_at_sunset-2175.jpg",
+    "label": "North face of Mount Shasta at sunset"
   },
   "whitney": {
-    "author": "Geographer",
-    "license": "CC BY 1.0",
-    "href": "https://creativecommons.org/licenses/by/1.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mount_Whitney_2003-03-25.jpg",
-    "label": "Mount Whitney"
+    "author": "Mark and Jan Rice",
+    "license": "CC BY-SA 3.0",
+    "href": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Whitney,_east_face,_from_Trail_Camp,_Sept._17,_2014_-_panoramio.jpg",
+    "label": "Mount Whitney’s east face from Trail Camp"
   },
   "dome": {
-    "author": "Thomas Wolf, www.foto-tw.de",
+    "author": "DAVID ILIFF",
     "license": "CC BY-SA 3.0",
-    "href": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_%28Zuschnitt%29.jpg",
-    "label": "Half Dome from Glacier Point"
+    "href": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Half_Dome_from_Glacier_Point,_Yosemite_NP_-_Diliff.jpg",
+    "label": "Half Dome at sunset from Glacier Point"
   },
   "kili": {
     "author": "Sergey Pesterev",
@@ -42,11 +42,11 @@
     "label": "Kilimanjaro from Amboseli"
   },
   "base": {
-    "author": "Goutam1962",
+    "author": "Nirojsedhai",
     "license": "CC BY-SA 4.0",
-    "href": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_from_Kala_Patther.jpg",
-    "label": "Everest Base Camp from Kala Patthar"
+    "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg",
+    "label": "Everest Base Camp on the Khumbu Glacier"
   },
   "kala": {
     "author": "Vyacheslav Argenberg",
@@ -70,18 +70,18 @@
     "label": "Aconcagua from the air"
   },
   "baker": {
-    "author": "Lhb1239",
-    "license": "CC BY-SA 3.0",
-    "href": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mount_Baker_from_Boulder_Creek.jpg",
-    "label": "Mount Baker from Boulder Creek"
+    "author": "Feedmepaperr",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Moon_above_Mount_Baker_at_sunset.jpg",
+    "label": "Moonrise over Mount Baker at sunset"
   },
   "breithorn": {
-    "author": "Laurent-34",
-    "license": "CC BY-SA 3.0",
-    "href": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Breithorn_north.jpg",
-    "label": "North face of the Breithorn"
+    "author": "Cable1",
+    "license": "Public domain",
+    "href": "https://commons.wikimedia.org/wiki/File:Breithorn01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Breithorn01.jpg",
+    "label": "Breithorn above Zermatt"
   },
   "blanc": {
     "author": "Hseugut",
@@ -91,11 +91,11 @@
     "label": "Mont Blanc and Aiguille du Midi"
   },
   "kosciuszko": {
-    "author": "Thennicke",
-    "license": "CC BY-SA 4.0",
-    "href": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kosciuszko_main_range_from_Scammel_Spur_Lookout_%28cropped%29.jpg",
-    "label": "Kosciuszko Main Range"
+    "author": "Dhx1",
+    "license": "CC0",
+    "href": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_views_from_the_summit_of_Mount_Kosciuszko,_Kosciuszko_National_Park_26.jpg",
+    "label": "Sunrise from the summit of Mount Kosciuszko"
   },
   "root": {
     "author": "Neal Herbert / National Park Service",

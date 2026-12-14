@@ -514,7 +514,9 @@
   object-fit: cover;
 }
 .returns blockquote {
-  font: 700 clamp(1.65rem, 2.6vw, 2.4rem)/1.15 Barlow, sans-serif;
+  font:
+    700 clamp(1.65rem, 2.6vw, 2.4rem)/1.15 Barlow,
+    sans-serif;
   margin: 28px 0;
 }
 .offTrail {
@@ -538,5 +540,78 @@
   .offTrail {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+}
+.expeditionHome header .mark {
+  width: 86px;
+  height: auto;
+}
+.expeditionHome header .language,
+.expeditionHome header .contact,
+form .trailSubmit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 32px;
+  border: 1px solid #ffffff60;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.expeditionHome header .language {
+  background: #0b1c314a;
+  backdrop-filter: blur(12px);
+  padding: 0 13px;
+  font-size: 0.79rem;
+}
+.expeditionHome header .contact,
+form .trailSubmit {
+  background: #ffb57c;
+  border-color: transparent;
+  color: #0b2134;
+  font-weight: 700;
+}
+.expeditionHome header .language:hover,
+.expeditionHome header .contact:hover,
+form .trailSubmit:hover {
+  background: #fff;
+  color: #101d2c;
+}
+.expeditionHome header svg,
+form .trailSubmit svg {
+  flex-shrink: 0;
+}
+@media (max-width: 1100px) {
+  .expeditionHome header nav {
+    padding-left: 0;
+  }
+}
+@media (max-width: 650px) {
+  .expeditionHome header .mark {
+    width: 60px;
+  }
+  .expeditionHome header .language,
+  .expeditionHome header .contact {
+    gap: 5px;
+    min-height: 38px;
+    padding: 5px 9px;
+    font-size: 0.73rem;
+  }
+  .expeditionHome header .contact svg {
+    width: 21px;
+  }
+  .expeditionHome header .language svg:first-child {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  .expeditionHome header .contact svg {
+    display: none;
+  }
+  .expeditionHome header .mark {
+    width: 48px;
   }
 }

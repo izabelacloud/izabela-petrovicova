@@ -1,8 +1,9 @@
+import { Credit } from '../components/Landscape';
 import { useLayoutEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { date, title, country, note } from '../i18n/format';
-import { sports, photoUrl, photoSource } from '../data/sports';
+import { sports, photoUrl } from '../data/sports';
 import divingCerts from '../data/divingCerts';
 import TrailRail from '../components/TrailRail';
 import Navigation from '../components/Navigation';
@@ -132,6 +133,7 @@ export default function SportJourney({ sport }) {
                   {t('site.depth')} · <strong>{item.depth} m</strong>
                 </p>
               )}
+              <p className="placeDescription">{t('places.p' + item.photo)}</p>
               {item.note && <p>{note(item.note)}</p>}
               <Link to={'/destinations?entry=' + item.id}>
                 {t('nav.worldMap')} →
@@ -151,14 +153,7 @@ export default function SportJourney({ sport }) {
                 {t('site.next')}
               </button>
             </div>
-            <a
-              className="photoCredit"
-              href={photoSource(item.photo)}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {t('outdoors.image')} · Unsplash
-            </a>
+            <Credit item={item} />
           </div>
         </div>
       </div>

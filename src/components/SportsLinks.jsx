@@ -1,6 +1,7 @@
+import { Credit } from './Landscape';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { pictures, photoUrl } from '../data/sports';
+import { sports, photoUrl } from '../data/sports';
 import './Sports.css';
 
 export default function SportsLinks() {
@@ -8,12 +9,15 @@ export default function SportsLinks() {
   return (
     <div className="sportLinks">
       {['running', 'skiing', 'diving'].map((sport) => (
-        <Link key={sport} to={'/adventures/' + sport}>
-          <img loading="lazy" src={photoUrl(pictures[sport][0])} alt="" />
-          <span>
-            {t('outdoors.' + sport)} <span aria-hidden="true">→</span>
-          </span>
-        </Link>
+        <div key={sport}>
+          <Link to={'/adventures/' + sport}>
+            <img loading="lazy" src={photoUrl(sports[sport][0].photo)} alt="" />
+            <span>
+              {t('outdoors.' + sport)} <span aria-hidden="true">→</span>
+            </span>
+          </Link>
+          <Credit item={sports[sport][0]} />
+        </div>
       ))}
     </div>
   );

@@ -1,6 +1,6 @@
 import { country, title, note, date } from '../i18n/format';
 import { useTranslation } from 'react-i18next';
-import { useState, useRef } from 'react';
+import { useState } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router-dom';
 import { geoEqualEarth, geoPath, geoGraticule10 } from 'd3-geo';
 import { feature } from 'topojson-client';
@@ -10,6 +10,8 @@ import { Relief } from '../components/ClimbJourney';
 import { sports, photoUrl } from '../data/sports';
 import { atlas } from '../data/atlas';
 import './Atlas.css';
+import useMapCamera from './useMapCamera';
+import { Credit } from '../components/Landscape';
 
 const colours = {
   Climbing: '#ffb275',
@@ -58,7 +60,12 @@ function Deck({ items, selected, choose }) {
       {selected.terrain ? (
         <Relief item={selected} compact />
       ) : (
-        <img src={photoUrl(selected.photo)} alt="" />
+        <figure className="spot">
+          <img src={photoUrl(selected.photo)} alt="" />
+          <figcaption>
+            <Credit item={selected} />
+          </figcaption>
+        </figure>
       )}
       <div className="deckCopy">
         <small style={{ color: colours[selected.kind] }}>
@@ -121,9 +128,7 @@ export default function WorldMapPage() {
   );
   const [choice, setChoice] = useState(initial?.id);
   const [hover, setHover] = useState('');
-  const [zoom, setZoom] = useState(1);
-  const [center, setCenter] = useState([500, 267]);
-  const drag = useRef(null);
+  const { zoom, center, handlers, points, move } = useMapCamera();
   const allowed = activities.filter(
     (a) => filter === 'All' || a.kind === filter,
   );
@@ -142,11 +147,10 @@ export default function WorldMapPage() {
     setFocus(a.country);
     setChoice(a.id);
     setHover('');
-    if (zoom > 1) setCenter(a.xy);
+    if (zoom > 1) move(zoom, a.xy);
   }
   function resize(z) {
-    setZoom(z);
-    setCenter(z === 1 ? [500, 267] : selected?.xy || highlight?.xy || center);
+    move(z, z === 1 ? [500, 267] : selected?.xy || highlight?.xy || center);
   }
   function reset() {
     setFocus('');
@@ -165,7 +169,7 @@ export default function WorldMapPage() {
       onFocus: () => setHover(a),
       onBlur: () => setHover(''),
       onMouseEnter: () => {
-        if (!drag.current) setHover(a);
+        if (!points.current.size) setHover(a);
       },
       onMouseLeave: () => setHover(''),
       onClick: () => choose(a),
@@ -207,40 +211,23 @@ export default function WorldMapPage() {
             <svg
               viewBox={[center[0] - w / 2, center[1] - h / 2, w, h].join(' ')}
               aria-label={t('nav.worldMap')}
-              style={{
-                touchAction: zoom > 1 ? 'none' : 'pan-y',
-                cursor: zoom > 1 ? 'grab' : 'default',
-              }}
-              onPointerDown={(e) => {
-                if (zoom === 1 || e.target.closest('[role="button"]')) return;
-                e.currentTarget.setPointerCapture(e.pointerId);
-                drag.current = { x: e.clientX, y: e.clientY, center };
-              }}
-              onPointerMove={(e) => {
-                if (!drag.current) return;
-                const start = drag.current,
-                  unit = w / e.currentTarget.getBoundingClientRect().width;
-                setCenter([
-                  Math.max(
-                    0,
-                    Math.min(
-                      1000,
-                      start.center[0] - (e.clientX - start.x) * unit,
-                    ),
-                  ),
-                  Math.max(
-                    0,
-                    Math.min(
-                      534,
-                      start.center[1] - (e.clientY - start.y) * unit,
-                    ),
-                  ),
-                ]);
-              }}
-              onLostPointerCapture={() => {
-                drag.current = null;
-              }}
+              {...handlers}
             >
+              <defs>
+                <linearGradient id="visited" x2="0.25" y2="1">
+                  <stop stopColor="#b2ebdc" />
+                  <stop offset="1" stopColor="#52abae" />
+                </linearGradient>
+                <radialGradient id="sea">
+                  <stop stopColor="#194661" />
+                  <stop offset="1" stopColor="#0c233b" />
+                </radialGradient>
+              </defs>
+              <path
+                d={path({ type: 'Sphere' })}
+                fill="url(#sea)"
+                stroke="#b3e5fa44"
+              />
               <path
                 d={grid}
                 stroke="#a6d5ed20"
@@ -257,10 +244,10 @@ export default function WorldMapPage() {
                       hit
                         ? active === hit.country
                           ? '#ffc085'
-                          : '#83b4c5'
-                        : '#284359'
+                          : 'url(#visited)'
+                        : '#33546b'
                     }
-                    stroke="#11283b"
+                    stroke="#0a253a"
                     strokeWidth={0.75 / zoom}
                     {...(hit ? control(hit) : {})}
                   />
@@ -286,10 +273,10 @@ export default function WorldMapPage() {
                     }
                     {...control(a)}
                   >
-                    <circle r="10" fill="transparent" />
+                    <circle r="10" fill={colours[a.kind]} fillOpacity=".19" />
                     <circle
                       r={group.length > 1 ? 6 : 4.8}
-                      stroke="#102336"
+                      stroke="#112a41"
                       strokeWidth="1.6"
                       fill={colours[a.kind]}
                     />
@@ -326,6 +313,36 @@ export default function WorldMapPage() {
               </button>
               <button onClick={reset}>{t('site.reset')}</button>
             </div>
+            {focus && !items.length && !preview && (
+              <div className="countryFocus">
+                <svg viewBox="0 0 1000 534" aria-hidden="true">
+                  <path d={grid} stroke="#92caca55" fill="none" />
+                  {land.map((c) => (
+                    <path
+                      key={c.id || c.properties.name}
+                      d={c.outline}
+                      fill={
+                        visited.get(c.properties.name)?.country === focus
+                          ? '#ffbe87'
+                          : '#537789'
+                      }
+                    />
+                  ))}
+                  <circle
+                    cx={countries.find((c) => c.country === focus).xy[0]}
+                    cy={countries.find((c) => c.country === focus).xy[1]}
+                    r="20"
+                    stroke="#ffbe87"
+                    strokeWidth="8"
+                    fill="none"
+                  />
+                </svg>
+                <div>
+                  <small>{t('outdoors.visited')}</small>
+                  <h2>{country(focus)}</h2>
+                </div>
+              </div>
+            )}
             <Deck
               items={
                 preview ? allowed.filter((a) => a.country === active) : items

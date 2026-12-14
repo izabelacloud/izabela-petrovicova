@@ -1,3 +1,4 @@
+import RouteIcon from '../components/RouteIcon';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -21,11 +22,12 @@ export default function Navigation({ home = false }) {
       <nav id="nav">
         <a href="#/#expeditions">{t('site.exp')}</a>
         <a href="#/profile">{t('site.about')}</a>
-        <Link to="/destinations">{t('nav.worldMap')}</Link>
         <Link to="/adventures">{t('nav.adventures')}</Link>
+        <Link to="/destinations">{t('nav.worldMap')}</Link>
       </nav>
       <LanguageSwitcher />
       <Link className="contact" to={home ? '/#contact' : '/contact'}>
+        <RouteIcon />
         {t('contact.sendButton')}
       </Link>
       <button

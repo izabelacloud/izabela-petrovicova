@@ -1,7 +1,7 @@
 import Contact from './Contact';
 import Landscape from '../components/Landscape';
 import expeditions from '../data/expeditions';
-import { date } from '../i18n/format';
+import { date, field } from '../i18n/format';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import portrait from '../assets/ip2.jpg';
@@ -38,14 +38,6 @@ export default function Home() {
         </div>
         <Landscape item={expeditions.find((e) => e.terrain === 'inca')} />
       </section>
-      <section className="chapters reverseChapter">
-        <div>
-          <h2>Kala Patthar &amp; Aconcagua</h2>
-          <p>{t('outdoors.high')}</p>
-          <Link to="/adventures/mountains/aconcagua">Aconcagua · 2024 →</Link>
-        </div>
-        <Landscape item={expeditions.find((e) => e.terrain === 'kala')} />
-      </section>
       <section className="returns">
         <div>
           <h2>{t('story.tries')}</h2>
@@ -65,16 +57,47 @@ export default function Home() {
           <blockquote>{t('story.quote')}</blockquote>
         </div>
       </section>
-      <section className="chapters reverseChapter">
-        <div>
-          <h2>Breithorn &amp; Mont Blanc</h2>
-          <p>{t('outdoors.alps')}</p>
-          <Link to="/adventures/mountains/mont-blanc-via-trois-monts">
-            Mont Blanc · 2025 →
-          </Link>
-        </div>
-        <Landscape item={expeditions.find((e) => e.terrain === 'blanc')} />
-      </section>
+      {[
+        ['whitney', ['whitney']],
+        ['dome', ['dome']],
+        ['nepal', ['base', 'kala']],
+        ['andes', ['aconcagua']],
+        ['alps', ['breithorn', 'blanc']],
+        ['kos', ['kosciuszko']],
+      ].map(([key, terrains], i) => {
+        const entries = expeditions.filter((e) => terrains.includes(e.terrain));
+        return (
+          <section
+            className={'chapters' + (i % 2 ? '' : ' reverseChapter')}
+            key={key}
+          >
+            <div>
+              <h2>
+                {terrains
+                  .map((k) =>
+                    field(
+                      entries.find((e) => e.terrain === k),
+                      'title',
+                    ),
+                  )
+                  .join(' & ')}
+              </h2>
+              <p>{t('outdoors.' + key)}</p>
+              {entries.map((e) => (
+                <Link
+                  className="chapterLink"
+                  key={e.slug}
+                  to={'/adventures/mountains/' + e.slug}
+                >
+                  {terrains.length > 1 ? field(e, 'title') + ' · ' : ''}
+                  {date(e.summitDate && e.summitted ? e.summitDate : e.date)} →
+                </Link>
+              ))}
+            </div>
+            <Landscape item={entries.at(-1)} />
+          </section>
+        );
+      })}
       <div className="actions">
         <Link to="/adventures/mountains">{t('site.archive')} →</Link>
         <Link to="/adventures">{t('site.allAdv')} →</Link>

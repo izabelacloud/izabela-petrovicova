@@ -1,12 +1,18 @@
+import places from '../data/places.json';
 import { useTranslation } from 'react-i18next';
 import { field } from '../i18n/format';
 import photos from '../data/landscapes.json';
 
 export function Credit({ item }) {
   const { t } = useTranslation();
-  const photo = photos[item.terrain];
+  const photo = item.terrain ? photos[item.terrain] : places[item.photo];
   return (
     <span className="photoCredit">
+      {!item.terrain && (
+        <>
+          {t('outdoors.image')} · {photo.label} ·{' '}
+        </>
+      )}
       <a
         href={photo.source}
         target="_blank"

@@ -276,3 +276,157 @@
     min-height: 215px;
   }
 }
+.expeditionHome.atlas {
+  background: radial-gradient(ellipse at 32% 28%, #15354c, #071725 76%);
+}
+.atlas .layers button,
+.atlas .chartTools button,
+.atlas .stack button {
+  border-radius: 40px;
+  min-width: 39px;
+  transition: background 0.18s;
+}
+.atlas .layers button[aria-pressed='true'] {
+  background: #f2f8fa;
+  color: #0b2134;
+}
+.atlasGrid {
+  gap: 1.6vw;
+}
+.mapPanel,
+.countryIndex {
+  border: 1px solid #bdeaff21;
+  border-radius: 26px;
+  overflow: hidden;
+  background: linear-gradient(130deg, #16344b, #0b2033);
+}
+.mapPanel > svg {
+  padding: 0;
+  margin: 1.4% auto 0;
+  width: 98%;
+  aspect-ratio: 1000/534;
+  user-select: none;
+}
+.mapPanel > svg path[role='button'] {
+  transition: fill 0.2s;
+}
+.atlas .chartTools {
+  padding: 14px 20px;
+  border-top: 1px solid #bdeaff1e;
+}
+.atlas .chartTools span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #d0e6ef;
+}
+.atlas .chartTools span:before {
+  content: '';
+  display: block;
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #ffb57c;
+  box-shadow: 0 0 0 5px #ffb57c21;
+}
+.atlas .countryIndex h2 {
+  margin: 0;
+  padding: 23px 20px;
+  font-size: 1.5rem;
+}
+.countryIndex h2 span {
+  font: 600 1rem Arial;
+  padding: 7px 10px;
+  border-radius: 16px;
+  background: #ffb57c1f;
+}
+.countryIndex > div {
+  margin: 0 8px 12px;
+  scrollbar-color: #457187 transparent;
+  overscroll-behavior: contain;
+}
+.atlas .countryIndex button {
+  border: 0;
+  border-radius: 9px;
+  font-size: 0.95rem;
+}
+.countryIndex button:hover,
+.countryIndex button[aria-pressed='true'] {
+  background: #91c9d322;
+}
+.countryFocus,
+.deck {
+  background: #091c2c85;
+  border-top: 1px solid #ffffff19;
+}
+.countryFocus {
+  display: flex;
+  align-items: center;
+  padding: 12px 22px;
+  gap: 18px;
+}
+.countryFocus svg {
+  width: 24%;
+}
+.countryFocus small {
+  color: #9eddd7;
+}
+.atlas .countryFocus h2 {
+  font-size: 2rem;
+  margin: 6px 0;
+}
+.deck .spot {
+  width: 28%;
+  flex-shrink: 0;
+  margin: 0;
+}
+.spot img {
+  width: 100%;
+  aspect-ratio: 1.75;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.spot figcaption {
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 960px) {
+  .atlasGrid {
+    gap: 16px;
+  }
+  .atlas .countryIndex h2 {
+    padding: 14px;
+  }
+  .mapPanel,
+  .countryIndex {
+    border-radius: 18px;
+  }
+  .atlas .countryIndex button {
+    font-size: 0.83rem;
+  }
+  .atlas .chartTools {
+    padding: 10px 13px;
+  }
+  .atlas .chartTools span {
+    font-size: 0.78rem;
+  }
+  .atlas .chartTools button {
+    min-width: 32px;
+  }
+  .atlas .layers {
+    gap: 5px;
+  }
+  .atlas .layers button {
+    font-size: 0.76rem;
+    padding: 9px 7px;
+  }
+  .layers i {
+    margin-right: 4px;
+  }
+  .deck .spot {
+    width: 34%;
+  }
+}

@@ -1,3 +1,4 @@
+import RouteIcon from '../components/RouteIcon';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
@@ -221,8 +222,9 @@ export default function Contact({ embedded = false }) {
         <button
           type="submit"
           disabled={status === 'sending'}
-          className="rounded-full bg-accent px-6 py-2.5 font-bold text-ink shadow-sm transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60"
+          className="trailSubmit rounded-full bg-accent px-6 py-2.5 font-bold text-ink shadow-sm transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60"
         >
+          <RouteIcon />{' '}
           {status === 'sending'
             ? t('contact.sendingButton')
             : t('contact.sendButton')}
