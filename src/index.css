@@ -5,10 +5,10 @@
 @theme {
   --color-ink: #060a16;
   --color-charcoal: #121a30;
-  --color-warm: #f5efe2;
+  --color-warm: #f8fafc;
   --color-stone: #a9a08a;
   --color-muted: #7c85a0;
-  --color-accent: #e0a63e;
+  --color-accent: #ffae70;
   --color-accent-dark: #b3801f;
   --color-glow: #4d6fae;
 
@@ -53,3 +53,14 @@ h3,
   width: 100%;
   opacity: 0.35;
 }
+@media print {
+ body:has(.resume) :is(header,footer){display:none}
+ body:has(.resume),body:has(.resume) .resume{color:black;background:white;font-size:10pt}
+ .resume details::details-content{display:block;content-visibility:visible}
+ .resume details>div{display:block!important}
+ .resume h2,.resume summary{break-after:avoid}
+ .resume h1{font-size:24pt}
+}
+html:not(.dark) .text-accent {color:#994512}
+html:not(.dark) .gradient-text {color:#102335;-webkit-text-fill-color:currentColor}
+html:not(.dark) .text-muted {color:#4a5e70}

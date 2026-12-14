@@ -105,4 +105,4 @@ This project is licensed under the MIT license.
 
 ## Questions
 
-If you have any questions about the repository, contact me directly at [i.petrovicova@gmail.com](mailto:i.petrovicova@gmail.com). You can find more of my work at [github.com/izabelacloud](https://github.com/izabelacloud).
+Use the [contact form](https://izabela-petrovicova.com/#/contact) for enquiries. You can find more of my work at [github.com/izabelacloud](https://github.com/izabelacloud).

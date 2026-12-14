@@ -1,114 +1,119 @@
-import { motion } from 'framer-motion';
+import Contact from './Contact';
+import Landscape from '../components/Landscape';
+import expeditions from '../data/expeditions';
+import { date, field } from '../i18n/format';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import Hero from '../components/Hero';
-import CTA from '../components/CTA';
-import StatDisplay from '../components/StatDisplay';
-import ContourDivider from '../components/ContourDivider';
-import { DivingIcon, MountainIcon, SkiingIcon, RunningIcon } from '../components/AdventureIcons';
+import portrait from '../assets/ip2.jpg';
 import stats from '../data/stats';
-import profilePhoto from '../assets/ip2.jpg';
-
-const chipKeys = ['chipGlobal', 'chipDiver', 'chipMountaineer', 'chipSkier', 'chipRunner', 'chipCountries'];
-
-const callouts = [
-  { Icon: DivingIcon, labelKey: 'calloutDiverLabel', lineKey: 'calloutDiverLine' },
-  { Icon: MountainIcon, labelKey: 'calloutMountaineerLabel', lineKey: 'calloutMountaineerLine' },
-  { Icon: SkiingIcon, labelKey: 'calloutSkierLabel', lineKey: 'calloutSkierLine' },
-  { Icon: RunningIcon, labelKey: 'calloutRunnerLabel', lineKey: 'calloutRunnerLine' },
-];
+import StatDisplay from '../components/StatDisplay';
+import SportsLinks from '../components/SportsLinks';
+const shasta = expeditions.filter((e) => e.terrain === 'shasta');
 
 export default function Home() {
   const { t } = useTranslation();
-
   return (
-    <div>
-      <Hero
-        eyebrow={t('home.heroEyebrow')}
-        title={t('common.fullName')}
-        subtitle={t('home.heroTitle')}
-        media={
-          <div className="relative">
-            <div
-              aria-hidden
-              className="absolute -inset-3 -z-10 rotate-3 rounded-[2.5rem] bg-gradient-to-br from-accent/40 to-glow/30 blur-sm sm:-inset-4"
-            />
-            <img
-              src={profilePhoto}
-              alt={t('common.fullName')}
-              className="h-56 w-56 rounded-[2rem] object-cover shadow-2xl ring-1 ring-white/60 sm:h-64 sm:w-64 dark:ring-white/10"
-            />
-            <span className="absolute -bottom-4 -right-4 rounded-2xl border border-stone/40 bg-white/90 px-3 py-2 text-xs font-semibold uppercase tracking-wide text-ink shadow-lg backdrop-blur dark:border-charcoal dark:bg-charcoal/90 dark:text-warm">
-              {t('tagline')}
-            </span>
+    <article className="profile">
+      <div className="bio">
+        <img src={portrait} alt="Izabela Petrovicova" />
+        <div>
+          <h2>{t('about.hook')}</h2>
+          <p>{t('story.roots')}</p>
+          <p>{t('site.peace')}</p>
+          <p>{t('site.goal')}</p>
+          <div className="actions">
+            <Link to="/#expeditions">{t('site.explore')} →</Link>
+            <Link to="/destinations">{t('nav.worldMap')} →</Link>
           </div>
-        }
-      >
-        <CTA to="/work">{t('common.seeExperience')}</CTA>
-        <CTA to="/adventures" variant="secondary">{t('common.seeAdventures')}</CTA>
-      </Hero>
-
-      <div className="flex flex-wrap items-center justify-center gap-2.5 pb-6">
-        {chipKeys.map((key) => (
-          <span
-            key={key}
-            className="rounded-full border border-stone/40 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-ink/70 dark:border-charcoal dark:text-stone"
-          >
-            {t(`home.${key}`)}
-          </span>
-        ))}
-      </div>
-
-      <ContourDivider className="text-accent" />
-
-      <motion.section
-        initial={{ opacity: 0, y: 16 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '-40px' }}
-        transition={{ duration: 0.4 }}
-        className="mx-auto max-w-2xl py-14"
-      >
-        <p className="font-display text-2xl font-medium tracking-tight sm:text-3xl">
-          {t('about.hook')}
-        </p>
-        <div className="mt-6 space-y-4 text-base text-ink/70 dark:text-stone">
-          <p>{t('about.professional')}</p>
-          <p>{t('about.personal')}</p>
         </div>
-        <p className="mt-6 font-display text-lg font-medium text-accent">
-          {t('about.sameInstinct')}
-        </p>
-        <p className="mt-2 text-base text-ink/70 dark:text-stone">{t('about.explore')}</p>
-        <p className="text-base text-ink/70 dark:text-stone">{t('about.horizon')}</p>
-      </motion.section>
-
-      <ContourDivider className="text-accent" />
-
-      <section className="py-14">
-        <StatDisplay stats={stats} />
+      </div>
+      <section className="chapters">
+        <div>
+          <h2>{t('outdoors.start')}</h2>
+          <p>{t('outdoors.trail')}</p>
+          <p>{t('outdoors.ice')}</p>
+          <Link to="/adventures/mountains/dead-woman-s-pass-inca-trail">
+            Inca Trail · 2015 →
+          </Link>
+        </div>
+        <Landscape item={expeditions.find((e) => e.terrain === 'inca')} />
       </section>
-
-      <section className="grid gap-6 py-14 sm:grid-cols-3">
-        {callouts.map(({ Icon, labelKey, lineKey }) => (
-          <motion.div
-            key={labelKey}
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-40px' }}
-            transition={{ duration: 0.4 }}
-            className="rounded-2xl border border-stone/40 bg-white/40 p-6 text-center dark:border-charcoal dark:bg-white/5"
+      <section className="returns">
+        <div>
+          <h2>{t('story.tries')}</h2>
+          <ol>
+            {shasta.map((entry, i) => (
+              <li key={entry.slug}>
+                <Link to={'/adventures/mountains/' + entry.slug}>
+                  {date(entry.date)} →
+                </Link>
+                <p>{t(['story.first', 'story.second', 'story.third'][i])}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div>
+          <Landscape item={shasta[2]} />
+          <blockquote>{t('story.quote')}</blockquote>
+        </div>
+      </section>
+      {[
+        ['whitney', ['whitney']],
+        ['dome', ['dome']],
+        ['nepal', ['base', 'kala']],
+        ['andes', ['aconcagua']],
+        ['alps', ['breithorn', 'blanc']],
+        ['kos', ['kosciuszko']],
+      ].map(([key, terrains], i) => {
+        const entries = expeditions.filter((e) => terrains.includes(e.terrain));
+        return (
+          <section
+            className={'chapters' + (i % 2 ? '' : ' reverseChapter')}
+            key={key}
           >
-            <Icon className="mx-auto h-8 w-8 text-accent" />
-            <p className="mt-3 font-display text-lg font-medium">{t(`home.${labelKey}`)}</p>
-            <p className="mt-1 text-sm text-muted dark:text-stone">{t(`home.${lineKey}`)}</p>
-          </motion.div>
-        ))}
+            <div>
+              <h2>
+                {terrains
+                  .map((k) =>
+                    field(
+                      entries.find((e) => e.terrain === k),
+                      'title',
+                    ),
+                  )
+                  .join(' & ')}
+              </h2>
+              <p>{t('outdoors.' + key)}</p>
+              {entries.map((e) => (
+                <Link
+                  className="chapterLink"
+                  key={e.slug}
+                  to={'/adventures/mountains/' + e.slug}
+                >
+                  {terrains.length > 1 ? field(e, 'title') + ' · ' : ''}
+                  {date(e.summitDate && e.summitted ? e.summitDate : e.date)} →
+                </Link>
+              ))}
+            </div>
+            <Landscape item={entries.at(-1)} />
+          </section>
+        );
+      })}
+      <div className="actions">
+        <Link to="/destinations?activity=Climbing">
+          {t('site.climbs')} · {t('nav.worldMap')} →
+        </Link>
+        <Link to="/adventures">{t('site.allAdv')} →</Link>
+      </div>
+      <h2>{t('site.beyond')}</h2>
+      <SportsLinks />
+      <StatDisplay stats={stats} />
+      <section className="storyContact">
+        <div>
+          <h2>{t('story.question')}</h2>
+          <p>{t('site.hope')}</p>
+        </div>
+        <Contact embedded />
       </section>
-
-      <ContourDivider className="text-accent" />
-
-      <section className="py-10 text-center">
-        <p className="mx-auto max-w-xl font-display text-xl font-medium">{t('home.closingQuote')}</p>
-      </section>
-    </div>
+    </article>
   );
 }

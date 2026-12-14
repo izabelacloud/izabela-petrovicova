@@ -1,25 +1,47 @@
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import SectionHeading from '../components/SectionHeading';
+import { note } from '../i18n/format';
 import AdventureTimeline from '../components/AdventureTimeline';
 import MountainsMap from '../components/MountainsMap';
 import expeditions from '../data/expeditions';
+import { atlas, dateLabel } from '../data/atlas';
 import divingCerts from '../data/divingCerts';
 import { parseFirstDate } from '../utils/helpers';
-import { MountainIcon, DivingIcon, SkiingIcon } from '../components/AdventureIcons';
+import {
+  MountainIcon,
+  RunningIcon,
+  DivingIcon,
+  SkiingIcon,
+} from '../components/AdventureIcons';
 
 const meta = {
-  mountains: { labelKey: 'mountainsLabel', subtitleKey: 'mountainsSubtitle', Icon: MountainIcon },
-  diving: { labelKey: 'divingLabel', subtitleKey: 'divingSubtitle', Icon: DivingIcon },
-  skiing: { labelKey: 'skiingLabel', subtitleKey: 'skiingSubtitle', Icon: SkiingIcon },
+  running: { Icon: RunningIcon },
+  mountains: {
+    labelKey: 'mountainsLabel',
+    subtitleKey: 'mountainsSubtitle',
+    Icon: MountainIcon,
+  },
+  diving: {
+    labelKey: 'divingLabel',
+    subtitleKey: 'divingSubtitle',
+    Icon: DivingIcon,
+  },
+  skiing: {
+    labelKey: 'skiingLabel',
+    subtitleKey: 'skiingSubtitle',
+    Icon: SkiingIcon,
+  },
 };
 
 // Only the placeholder stub rows (one per unstarted category) have these fields
 // left as literal "[VERIFY ...]" markers; real entries always have a real title/date.
 function isPlaceholderStub(expedition) {
-  return [expedition.slug, expedition.title, expedition.date, expedition.moment].some(
-    (value) => typeof value === 'string' && value.includes('[VERIFY')
-  );
+  return [
+    expedition.slug,
+    expedition.title,
+    expedition.date,
+    expedition.moment,
+  ].some((value) => typeof value === 'string' && value.includes('[VERIFY'));
 }
 
 export default function AdventureCategory() {
@@ -29,13 +51,17 @@ export default function AdventureCategory() {
   const items = expeditions
     .filter((e) => e.category === category && !isPlaceholderStub(e))
     .map((e) => ({ ...e, achievement: e.moment }))
-    .sort((a, b) => (parseFirstDate(b.date) ?? 0) - (parseFirstDate(a.date) ?? 0));
+    .sort(
+      (a, b) => (parseFirstDate(b.date) ?? 0) - (parseFirstDate(a.date) ?? 0),
+    );
 
   if (!info) {
     return (
       <div className="py-10">
         <p>{t('common.categoryNotFound')}</p>
-        <Link to="/adventures" className="text-accent hover:underline">{t('common.backToAdventures')}</Link>
+        <Link to="/adventures" className="text-accent hover:underline">
+          {t('common.backToAdventures')}
+        </Link>
       </div>
     );
   }
@@ -51,14 +77,18 @@ export default function AdventureCategory() {
           {t('adventures.eyebrow')}
         </span>
       </Link>
-      <SectionHeading
-        title={t(`adventures.${info.labelKey}`)}
-        subtitle={t(`adventureCategory.${info.subtitleKey}`)}
-      />
-
+      <p className="lead">
+        {t(
+          category === 'running'
+            ? 'site.race'
+            : 'adventureCategory.' + info.subtitleKey,
+        )}
+      </p>
       {category === 'diving' && (
         <div>
-          <h2 className="font-display text-xl font-medium">{t('adventureCategory.divingCertsHeading')}</h2>
+          <h2 className="font-display text-xl font-medium">
+            {t('adventureCategory.divingCertsHeading')}
+          </h2>
           <ul className="mt-4 flex flex-wrap gap-2">
             {divingCerts.map((cert) => (
               <li
@@ -72,16 +102,52 @@ export default function AdventureCategory() {
         </div>
       )}
 
-      {items.length > 0 ? (
+      {['diving', 'running'].includes(category) ? (
+        <section>
+          <h2 className="font-display text-2xl">
+            {t(category === 'diving' ? 'site.dives' : 'site.runs')}
+          </h2>
+          <Link
+            to={
+              '/destinations?activity=' +
+              (category === 'diving' ? 'Diving' : 'Running')
+            }
+            className="underline"
+          >
+            {t('nav.worldMap')} →
+          </Link>
+          <ul className="divide-y divide-stone/40 my-6">
+            {atlas
+              .filter((a) => a.kind.toLowerCase() === category)
+              .map((a) => (
+                <li key={a.id} className="py-3">
+                  <strong>{a.title}</strong>
+                  <p>
+                    {a.dates.map(dateLabel).join(', ')}
+                    {a.note && ' · ' + note(a.note)}
+                    {a.depth ? ' · ' + a.depth + ' m' : ''}
+                  </p>
+                </li>
+              ))}
+          </ul>
+        </section>
+      ) : items.length > 0 ? (
         <>
           {category === 'mountains' && <MountainsMap items={items} />}
           <AdventureTimeline items={items} />
         </>
       ) : (
-        <p className="text-muted">{t('adventureCategory.empty')}</p>
+        <div className="ski">
+          <h2>{t('site.sea')}</h2>
+          <p>{t('site.water')}</p>
+          <Link to="/destinations">{t('nav.worldMap')} →</Link>
+        </div>
       )}
 
-      <Link to="/adventures" className="inline-block text-sm font-semibold text-accent hover:underline">
+      <Link
+        to="/adventures"
+        className="inline-block text-sm font-semibold text-accent hover:underline"
+      >
         {t('common.backToAdventures')}
       </Link>
     </div>

@@ -1,55 +1,81 @@
-import { useState } from 'react';
+import { useRef, useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import languages from '../i18n/languages';
-
 export default function LanguageSwitcher() {
-  const { i18n } = useTranslation();
+  const { i18n, t } = useTranslation();
   const [open, setOpen] = useState(false);
-  const current = languages.find((l) => l.code === i18n.language) ?? languages[0];
-
-  function selectLanguage(code) {
-    i18n.changeLanguage(code);
-    setOpen(false);
-  }
-
+  const root = useRef(null);
+  const trigger = useRef(null);
+  useEffect(() => {
+    if (!open) return;
+    function outside(e) {
+      if (!root.current.contains(e.target)) setOpen(false);
+    }
+    document.addEventListener('pointerdown', outside);
+    return () => document.removeEventListener('pointerdown', outside);
+  }, [open]);
   return (
-    <div className="relative">
+    <div
+      className="language"
+      ref={root}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false);
+      }}
+      onKeyDown={(e) => {
+        if (e.key === 'Escape') {
+          setOpen(false);
+          trigger.current.focus();
+        }
+      }}
+    >
       <button
-        type="button"
-        aria-label="Change language"
+        ref={trigger}
+        className="langTrigger"
+        aria-label={t('languages.heading') + ' · ' + i18n.resolvedLanguage}
         aria-expanded={open}
-        onClick={() => setOpen((o) => !o)}
-        className="rounded-full px-3 py-2 text-sm font-semibold text-ink/70 transition-colors hover:bg-accent/10 hover:text-ink dark:text-stone dark:hover:text-warm"
+        onClick={() => setOpen(!open)}
       >
-        {current.code.toUpperCase()}
-      </button>
-
-      {open && (
-        <>
-          <button
-            type="button"
-            tabIndex={-1}
-            aria-hidden="true"
-            onClick={() => setOpen(false)}
-            className="fixed inset-0 z-40 cursor-default"
+        <svg
+          width="17"
+          height="17"
+          viewBox="0 0 20 20"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.5"
+          aria-hidden="true"
+        >
+          <circle cx="10" cy="10" r="8.5" />
+          <ellipse cx="10" cy="10" rx="4" ry="8.5" />
+          <path d="M2 10h16" />
+        </svg>
+        {i18n.resolvedLanguage}
+        <svg width="10" height="7" viewBox="0 0 10 7" aria-hidden="true">
+          <path
+            d="m1 1 4 4 4-4"
+            stroke="currentColor"
+            strokeWidth="1.6"
+            fill="none"
           />
-          <ul className="absolute right-0 z-50 mt-2 w-44 overflow-hidden rounded-xl border border-stone/40 bg-surface shadow-lg dark:border-charcoal dark:bg-surface-dark">
-            {languages.map((lang) => (
-              <li key={lang.code}>
-                <button
-                  type="button"
-                  onClick={() => selectLanguage(lang.code)}
-                  className={`flex w-full items-center justify-between px-4 py-2 text-left text-sm transition-colors hover:bg-accent/10 ${
-                    lang.code === current.code ? 'font-semibold text-accent' : 'text-ink/80 dark:text-stone'
-                  }`}
-                >
-                  <span>{lang.nativeName}</span>
-                  <span className="text-xs text-muted">{lang.code.toUpperCase()}</span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </>
+        </svg>
+      </button>
+      {open && (
+        <div className="languageMenu">
+          {languages.map((l) => (
+            <button
+              key={l.code}
+              lang={l.code}
+              aria-pressed={i18n.resolvedLanguage === l.code}
+              onClick={() => {
+                i18n.changeLanguage(l.code);
+                setOpen(false);
+                trigger.current.focus();
+              }}
+            >
+              {l.nativeName}
+              <span>{l.code}</span>
+            </button>
+          ))}
+        </div>
       )}
     </div>
   );

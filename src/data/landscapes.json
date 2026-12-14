@@ -1,0 +1,107 @@
+{
+  "inca": {
+    "author": "Colegota",
+    "license": "CC BY-SA 2.5 es",
+    "href": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Camino-inca-dia2-c01.jpg",
+    "label": "Inca Trail approaching Dead Woman’s Pass"
+  },
+  "ciudad": {
+    "author": "Giancarlos1234",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:CIUDAD_PERDIDA_2.jpg",
+    "label": "Terraces of Ciudad Perdida"
+  },
+  "shasta": {
+    "author": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:North_face_of_Mount_Shasta_at_sunset-2175.jpg",
+    "label": "North face of Mount Shasta at sunset"
+  },
+  "whitney": {
+    "author": "Mark and Jan Rice",
+    "license": "CC BY-SA 3.0",
+    "href": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Whitney,_east_face,_from_Trail_Camp,_Sept._17,_2014_-_panoramio.jpg",
+    "label": "Mount Whitney’s east face from Trail Camp"
+  },
+  "dome": {
+    "author": "DAVID ILIFF",
+    "license": "CC BY-SA 3.0",
+    "href": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Half_Dome_from_Glacier_Point,_Yosemite_NP_-_Diliff.jpg",
+    "label": "Half Dome at sunset from Glacier Point"
+  },
+  "kili": {
+    "author": "Sergey Pesterev",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "label": "Kilimanjaro from Amboseli"
+  },
+  "base": {
+    "author": "Nirojsedhai",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg",
+    "label": "Everest Base Camp on the Khumbu Glacier"
+  },
+  "kala": {
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "href": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kala_Patthar_Mountain%2C_Nepal%2C_Asia.jpg",
+    "label": "View from Kala Patthar"
+  },
+  "rainier": {
+    "author": "Caleb Riston",
+    "license": "CC0",
+    "href": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg",
+    "label": "Mount Rainier at dusk"
+  },
+  "aconcagua": {
+    "author": "Bjørn Christian Tørrissen",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aconcagua2016.jpg",
+    "label": "Aconcagua from the air"
+  },
+  "baker": {
+    "author": "Feedmepaperr",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Moon_above_Mount_Baker_at_sunset.jpg",
+    "label": "Moonrise over Mount Baker at sunset"
+  },
+  "breithorn": {
+    "author": "Cable1",
+    "license": "Public domain",
+    "href": "https://commons.wikimedia.org/wiki/File:Breithorn01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Breithorn01.jpg",
+    "label": "Breithorn above Zermatt"
+  },
+  "blanc": {
+    "author": "Hseugut",
+    "license": "CC BY-SA 4.0",
+    "href": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_Aiguille.jpg",
+    "label": "Mont Blanc and Aiguille du Midi"
+  },
+  "kosciuszko": {
+    "author": "Dhx1",
+    "license": "CC0",
+    "href": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunrise_views_from_the_summit_of_Mount_Kosciuszko,_Kosciuszko_National_Park_26.jpg",
+    "label": "Sunrise from the summit of Mount Kosciuszko"
+  },
+  "root": {
+    "author": "Neal Herbert / National Park Service",
+    "license": "Public domain",
+    "href": "https://commons.wikimedia.org/wiki/File:The_Root_Glacier_and_Erie_Lake_%28left_of_center%29_%2839998143202%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Root_Glacier_and_Erie_Lake_%28left_of_center%29_%2839998143202%29.jpg",
+    "label": "Root Glacier and Erie Lake"
+  }
+}

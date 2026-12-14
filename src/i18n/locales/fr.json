@@ -1,14 +1,12 @@
 {
   "nav": {
     "home": "Accueil",
-    "work": "Expérience",
     "leadership": "Leadership",
     "adventures": "Aventures",
     "worldMap": "Carte du monde",
     "about": "À propos",
     "fieldNotes": "Notes de terrain",
-    "contact": "Contact",
-    "now": "Maintenant"
+    "contact": "Contact"
   },
   "common": {
     "exploreArrow": "Explorer →",
@@ -40,21 +38,12 @@
   "tagline": "Peu d'air, beaucoup de vie.",
   "home": {
     "heroEyebrow": "Bonjour, je suis",
-    "heroTitle": "Architecte de métier. Aventurière par instinct.",
-    "heroSubtitle": "Je passe ma vie professionnelle à résoudre des problèmes complexes et ma vie personnelle à en chercher de plus difficiles.",
-    "professionalEyebrow": "Professionnel",
-    "professionalTitle": "Architecture d'entreprise, construite à grande échelle",
-    "professionalSubtitle": "Directrice de l'architecture technique d'entreprise, spécialisée dans l'architecture d'entreprise de bout en bout pour des organisations mondiales.",
-    "personalEyebrow": "Personnel",
-    "personalSubtitle": "PADI Divemaster, alpiniste, skieuse et voyageuse, 58 pays sur 195, et ça continue.",
-    "quote": "Chaque étape avant celle-ci m'a menée ici. Je n'aurais jamais pu imaginer la chance que j'aurais de vivre tout cela et de rencontrer autant de personnes intéressantes en chemin. Chaque étape, chaque souffle, chaque expérience m'a façonnée et m'a permis de penser plus grand que jamais, toujours à la recherche de ce que ce monde magnifique a à offrir.",
     "chipGlobal": "Citoyenne du monde",
     "chipDiver": "PADI Divemaster",
     "chipMountaineer": "Alpiniste",
     "chipSkier": "Skieuse",
     "chipRunner": "Marathonienne",
     "chipCountries": "58 pays sur 195",
-    "spotlightEyebrow": "Dernière expédition",
     "calloutDiverLabel": "Plongeuse",
     "calloutDiverLine": "Calme sous pression, en profondeur.",
     "calloutMountaineerLabel": "Alpiniste",
@@ -62,29 +51,10 @@
     "calloutSkierLabel": "Skieuse",
     "calloutSkierLine": "4 continents sur 7 skiés.",
     "calloutRunnerLabel": "Coureuse",
-    "calloutRunnerLine": "La constance avant l'intensité.",
-    "closingQuote": "Rester assez curieuse pour me demander ce qui est possible, assez résiliente pour continuer quand ce n'est pas facile, et assez courageuse pour le découvrir. Il y a trop de vie à vivre, trop de monde à explorer, et trop en moi qu'il reste encore à découvrir."
+    "calloutRunnerLine": "La constance avant l'intensité."
   },
   "about": {
-    "greeting": "Bonjour, je suis",
-    "accentLine": "Architecte de métier. Aventurière par instinct.",
-    "locationLine": "Citoyenne du monde, toujours en mouvement entre les fuseaux horaires.",
-    "p1": "Depuis plus d'une décennie, j'aide des organisations mondiales à résoudre des défis commerciaux complexes grâce à la technologie. Ma carrière s'est construite à l'intersection de l'architecture d'entreprise, du conseil stratégique et de l'ingénierie pratique, transformant des objectifs commerciaux ambitieux en solutions évolutives et pratiques qui apportent une valeur mesurable.",
-    "p2": "En tant que <1>Directrice de l'architecture technique d'entreprise</1>, je collabore avec des dirigeants, des responsables métiers et des équipes de livraison pour concevoir des programmes de transformation numérique à l'échelle de l'entreprise, avec un accent sur l'architecture d'entreprise de bout en bout. Mon expertise couvre l'architecture Salesforce, Quote-to-Cash, Revenue Lifecycle Management, la stratégie CRM, l'intégration de systèmes, les plateformes cloud et la conception de solutions d'entreprise dans des secteurs tels que les services financiers, les télécommunications, l'industrie manufacturière, le SaaS, l'analytique et les services professionnels.",
-    "p3": "Je crois qu'une bonne architecture n'est jamais seulement une question de technologie. Il s'agit de comprendre les gens, d'aligner les parties prenantes, de simplifier la complexité et de créer des systèmes qui restent adaptables pendant des années.",
-    "journey": "Je me considère comme une citoyenne du monde. J'ai vécu et travaillé dans la Silicon Valley, en Californie ; à Londres, au Royaume-Uni ; à Zurich, en Suisse ; à San Francisco, en Californie ; et à Melbourne, en Australie, faisant de plusieurs pays ma maison au fil du temps. Chaque déménagement signifiait recommencer une nouvelle vie à zéro dans un nouveau pays, ce qui m'a rendue très adaptable et résiliente, et m'a donné une aisance naturelle à créer des liens avec des personnes de tous horizons.",
-    "leadIntro": "Ma façon de diriger a été façonnée autant à l'extérieur du bureau qu'à l'intérieur.",
-    "divemaster": "En tant que <1>PADI Divemaster</1>, j'ai appris que la préparation, la prise de décision calme et la confiance sont essentielles pour diriger des personnes dans des environnements difficiles. Surmonter la peur commence dans la tête, et on n'abandonne simplement jamais.",
-    "mountaineer": "En tant qu'<1>alpiniste</1>, j'ai découvert que les réalisations significatives se construisent un pas délibéré à la fois. Le succès vient de la résilience, de la planification et de l'adaptation lorsque les conditions changent inévitablement, car tout est dans la tête : on affronte ses peurs et on n'abandonne jamais.",
-    "marathon": "En tant que <1>marathonienne</1>, j'ai appris que la constance surpasse l'intensité. Les résultats à long terme viennent de la discipline, de la persévérance et de l'amélioration continue plutôt que des victoires rapides. C'est la preuve que tout est dans la tête : il faut surmonter la peur, et ne jamais abandonner.",
-    "continents": "Ayant <1>vécu et travaillé sur trois continents</1>, j'ai développé une perspective mondiale qui me permet de collaborer efficacement avec des équipes diverses, de comprendre différentes cultures d'entreprise et de bâtir des relations solides entre organisations.",
-    "closing": "Car les meilleures solutions ne résolvent pas simplement les problèmes d'aujourd'hui. Elles créent des opportunités pour demain.",
-    "hook": "J'ai toujours été attirée par la limite du familier.",
-    "professional": "Sur le plan professionnel, cela signifie résoudre des problèmes complexes, concevoir des architectures d'entreprise et guider des équipes dans l'incertitude. Après quinze ans, j'ai appris à transformer la complexité en clarté, les idées en solutions, et les défis en possibilités.",
-    "personal": "Au-delà de la technologie, je recherche un autre type de terrain : montagnes, océans, neige, lieux inconnus. En tant que PADI Divemaster, alpiniste, skieuse, grimpeuse et exploratrice, j'ai appris que la résilience se construit un pas difficile à la fois, que le courage ne signifie que rarement l'absence de peur, et que les plus belles vues se méritent.",
-    "sameInstinct": "Des mondes différents. Le même instinct.",
-    "explore": "Explorer. Comprendre. Aller au-delà de ce que je croyais possible.",
-    "horizon": "Et continuer d'avancer vers ce qui se trouve derrière l'horizon."
+    "hook": "J'ai toujours été attirée par la limite du familier."
   },
   "adventures": {
     "eyebrow": "Aventures",
@@ -101,7 +71,6 @@
     "mountainsSubtitle": "6 continents sur 7 gravis.",
     "divingSubtitle": "PADI Divemaster. 6 continents sur 7 plongés.",
     "skiingSubtitle": "4 continents sur 7 skiés.",
-    "empty": "[VERIFY: add expeditions for this category]",
     "divingCertsHeading": "Certifications",
     "summitted": "Sommet atteint",
     "reached": "Atteint",
@@ -134,36 +103,10 @@
     "moment": "Le moment",
     "lesson": "Leçon"
   },
-  "leadership": {
-    "eyebrow": "Leadership",
-    "title": "Des décisions calmes, prises sous une pression réelle",
-    "subtitle": "Comment les mêmes instincts qui fonctionnent sur une paroi rocheuse ou en plongée se retrouvent dans ma façon de diriger des équipes.",
-    "p1": "Une bonne architecture n'est jamais seulement une question de technologie. Il s'agit de comprendre les gens, d'aligner les parties prenantes, de simplifier la complexité et de créer des systèmes qui restent adaptables pendant des années.",
-    "p2": "Dans mon rôle actuel, je dirige de bout en bout des composantes critiques de programmes : négociations avec les clients, élaboration de SOW, comités de pilotage exécutifs et gouvernance de projet, tout en orchestrant des programmes mondiaux et multirégionaux selon des méthodologies waterfall et agiles.",
-    "quote": "La préparation, la prise de décision calme et la confiance sont essentielles pour diriger des personnes dans des environnements difficiles.",
-    "teamHeading": "Direction d'équipe",
-    "teamText": "Je dirige une équipe de 10 rapports directs et j'accompagne des Solution et Technical Architects ainsi que des équipes de livraison allant jusqu'à 80 personnes, renforçant les capacités de conseil et la profondeur technique de l'organisation.",
-    "programsHeading": "Programmes et initiatives",
-    "programsText": "J'ai dirigé plusieurs initiatives pro bono AI for Good, déployant des solutions Agentforce et Data Cloud pour élargir l'accès à l'éducation des étudiants issus de communautés sous-investies."
-  },
-  "work": {
-    "eyebrow": "Travail",
-    "title": "Architecture d'entreprise et leadership",
-    "subtitle": "Une sélection des problèmes que l'on m'a fait confiance pour résoudre. Les détails des clients et de la mise en œuvre sont anonymisés ou généralisés pour respecter la confidentialité.",
-    "clientsHeading": "Clients avec qui j'ai travaillé",
-    "executiveSummaryHeading": "Résumé exécutif",
-    "experienceHeading": "Expérience",
-    "certificationsHeading": "Certifications"
-  },
   "fieldNotes": {
     "eyebrow": "Notes de terrain",
     "title": "Notes du terrain et du bureau",
     "subtitle": "De courts écrits sur l'architecture, le leadership et l'aventure, qui se recoupent plus qu'on ne le pense."
-  },
-  "now": {
-    "eyebrow": "Maintenant",
-    "title": "Ce que je fais actuellement",
-    "subtitle": "Mis à jour périodiquement. Pas une chronologie complète, juste l'état actuel."
   },
   "contact": {
     "title": "Contact",
@@ -198,99 +141,6 @@
   "languages": {
     "heading": "Langues",
     "subtitle": "Ce site est disponible dans les langues suivantes."
-  },
-  "experience": {
-    "items": {
-      "salesforce-technical-architect-director": {
-        "role": "Directrice, Architecture technique",
-        "scope": "Conseillère de confiance et consultante stratégique auprès de grands clients en Australie, pilotant l'architecture technique et d'entreprise sur des programmes de transformation Salesforce multicloud et multi-flux.",
-        "responsibilities": [
-          "Définir les paysages d'architecture système, identifier les écarts entre l'état actuel et l'état cible, et traduire les objectifs métier en solutions au sein de l'écosystème Salesforce",
-          "Piloter les négociations avec les clients, l'élaboration des SOW, les comités de pilotage exécutifs et la gouvernance de programme",
-          "Encadrer les architectes de solutions et architectes techniques ainsi que les équipes de livraison sur l'ensemble des missions"
-        ],
-        "achievements": [
-          "Étendu son leadership en architecture technique aux missions australiennes, notamment Telstra Health et Safe Transport Victoria"
-        ]
-      },
-      "salesforce-director-solution-consulting": {
-        "role": "Directrice, Conseil en solutions",
-        "scope": "Conseillère de confiance et consultante stratégique auprès de grands clients, orchestrant des programmes de transformation Salesforce mondiaux et multirégionaux, et pilotant l'architecture technique et d'entreprise sur des missions multicloud et multi-flux.",
-        "responsibilities": [
-          "Piloter les négociations avec les clients, l'élaboration des SOW, les comités de pilotage exécutifs et la gouvernance de programme",
-          "Définir les paysages d'architecture système, identifier les écarts entre l'état actuel et l'état cible, et traduire les objectifs métier en solutions au sein de l'écosystème Salesforce",
-          "Gérer une équipe de 10 collaborateurs directs ; encadrer des architectes de solutions et architectes techniques ainsi que des équipes de livraison pouvant compter jusqu'à 80 personnes"
-        ],
-        "achievements": [
-          "Dirigé une initiative de refonte de la plateforme de fidélisation (Loyalty Management) d'un montant de $30M, automatisant les processus en vue d'une réduction des coûts de 30% prévue",
-          "Dirigé trois flux de travail de $1.5M chacun, réduisant de 40% le temps de traitement des transactions grâce à l'optimisation des KPI de prise de décision",
-          "Impliqué les membres du comité de direction (C-suite) dans les initiatives de stratégie des applications et de la page d'accueil, Account 360 et la planification de comptes",
-          "Orchestré la priorisation de la feuille de route produit sur un portefeuille de contrats dépassant $82M",
-          "Nommée Capability Stream Lead, un poste de niveau Directeur supervisant des équipes de capacités sur l'ensemble du cycle de livraison, de la planification stratégique jusqu'à la validation finale",
-          "Distinguée par le prix Agent of Change pour avoir porté une transformation significative pilotée par l'IA",
-          "Dirigé l'initiative « Voice of the Field » du Professional Services Employee Advisory Council (PEAC), animant des tables rondes au sein de l'équipe de livraison ANZ et transformant des retours fondés sur des données concrètes en axes de travail concrets pour l'organisation",
-          "Dirigé des initiatives pro bono AI for Good, déployant Agentforce et Data Cloud pour élargir l'accès à l'éducation des communautés sous-investies"
-        ]
-      },
-      "salesforce-sr-manager-solution-consulting": {
-        "role": "Manager senior, Conseil en solutions",
-        "scope": "Piloté la stratégie de programmes d'entreprise et le conseil en solutions pour des comptes mondiaux, en menant une transformation métier alignée sur les meilleures pratiques Salesforce.",
-        "responsibilities": [
-          "Orchestré des programmes mondiaux et multirégionaux alignant les objectifs stratégiques des clients avec les capacités technologiques",
-          "Mis en œuvre des stratégies de gestion du changement et de nouveaux modèles opérationnels pour la transformation métier",
-          "Établi un cadre de standardisation des processus à l'échelle de l'entreprise pour l'ensemble des opérations de programme"
-        ],
-        "achievements": [
-          "Livré une transformation métier ayant permis d'accélérer les délais de traitement et de réduire les coûts opérationnels de 20%"
-        ]
-      },
-      "salesforce-sr-solution-architect": {
-        "role": "Architecte de solutions senior",
-        "scope": "Apporté une expertise en architecture d'intégration, en stratégie de migration de données et en mise en œuvre de la gestion de versions (source control) sur des missions Salesforce.",
-        "responsibilities": [
-          "Animé des ateliers de découverte, défini les exigences métier et produit des conceptions système et fonctionnelles détaillées",
-          "Documenté les processus métier et les conceptions système à l'aide de diagrammes de flux de processus, de diagrammes UML et de diagrammes de séquence"
-        ],
-        "achievements": []
-      },
-      "apttus-sr-solution-architect": {
-        "role": "Architecte de solutions senior (évolution depuis Analyste fonctionnelle / Ingénieure de configuration)",
-        "scope": "Dirigé des implémentations Apttus de bout en bout couvrant Configure Price Quote (CPQ), la gestion de la facturation (Billing Management) et la gestion du cycle de vie des contrats (Contract Lifecycle Management, CLM), basée à Londres, Royaume-Uni, et à San Mateo, Californie.",
-        "responsibilities": [
-          "Exercé la fonction d'architecte de solutions d'entreprise pour un déploiement mondial remplaçant des systèmes existants par une plateforme unifiée destinée à 20,000 utilisateurs dans 80+ pays",
-          "Orchestré l'optimisation du cycle de vie des devis, prenant en charge 11 intégrations, 50,000 produits et 80 instances de configurateur",
-          "Géré les négociations avec les clients, l'élaboration des SOW, l'allocation des ressources et le reporting de projet"
-        ],
-        "achievements": []
-      },
-      "apttus-financial-analyst": {
-        "role": "Analyste financière / Responsable du déploiement T&E",
-        "scope": "Dirigé la mise en œuvre d'une solution d'entreprise de gestion des voyages et notes de frais (T&E) à San Mateo, Californie, incluant le déploiement de politiques à l'échelle mondiale et l'administration du système.",
-        "responsibilities": [
-          "Dirigé les initiatives de comptabilisation des revenus et les processus de clôture trimestrielle",
-          "Développé une suite d'analyse pour le suivi des revenus, l'analyse des commissions et le reporting des écarts budgétaires"
-        ],
-        "achievements": []
-      },
-      "accenture-analyst-programmer": {
-        "role": "Analyste-programmeuse",
-        "scope": "Défini et mis en œuvre des procédures de test pour un outil de tarification d'assurance à Bratislava, en Slovaquie.",
-        "responsibilities": [
-          "Collaboré avec les équipes de développement pour garantir l'accessibilité et la clarté des résultats de test",
-          "Suivi les anomalies jusqu'à leur résolution et maintenu à jour un référentiel des anomalies"
-        ],
-        "achievements": []
-      },
-      "ibm-contract-review-analyst": {
-        "role": "Analyste en révision de contrats / Analyste comptable / Support opérationnel",
-        "scope": "Réalisé des revues de contrats garantissant une comptabilisation exacte des revenus pour des transactions complexes, à Bratislava, en Slovaquie.",
-        "responsibilities": [
-          "Exécuté des ajustements comptables pour des conditions non standard, conformément aux réglementations financières",
-          "Établi des cadres de comptabilisation des revenus et des coûts, fournissant des analyses de rentabilité avec des perspectives destinées à la direction"
-        ],
-        "achievements": []
-      }
-    }
   },
   "locations": {
     "items": {
@@ -357,7 +207,12 @@
         "why": "Le point culminant classique du chemin de l'Inca, et mon premier avant-goût du trekking en altitude à pied plutôt qu'en voiture ou en téléphérique.",
         "challenge": "La montée raide et humide a mis mes jambes et mes poumons à l'épreuve plus que l'altitude elle-même, plus de 1 000 marches en pierre sans aucune escalade technique pour rompre la monotonie de l'effort.",
         "moment": "Atteindre le col et regarder en arrière la vallée, avec le sentier qui sillonne la forêt de nuages en contrebas.",
-        "lesson": "L'inconfort lié à l'altitude se gère avec un rythme régulier, même sans compétences techniques d'alpinisme."
+        "lesson": "L'inconfort lié à l'altitude se gère avec un rythme régulier, même sans compétences techniques d'alpinisme.",
+        "conditions": [
+          "Pente, chaleur et humidité",
+          "Ascension non technique",
+          "Bonne tolérance à l’altitude"
+        ]
       },
       "the-lost-city": {
         "title": "La Cité perdue",
@@ -365,7 +220,12 @@
         "why": "Un trek de plusieurs jours dans la jungle jusqu'à des ruines précolombiennes, choisi pour son mélange de culture et de défi physique.",
         "challenge": "La chaleur et l'humidité incessantes sur un terrain vallonné et escarpé ont rendu ce trek plus éprouvant que ne le suggérait son altitude modeste.",
         "moment": "Gravir les derniers escaliers de pierre menant aux ruines après des jours de trekking dans la jungle.",
-        "lesson": "La chaleur et l'humidité peuvent être un facteur limitant plus important que l'altitude ou la difficulté technique."
+        "lesson": "La chaleur et l'humidité peuvent être un facteur limitant plus important que l'altitude ou la difficulté technique.",
+        "conditions": [
+          "Très chaud et humide",
+          "Collines escarpées",
+          "Ascension non technique"
+        ]
       },
       "root-glacier-wrangell-st-elias-national-park-and-preserve": {
         "title": "Glacier Root, parc national et réserve de Wrangell-St. Elias",
@@ -373,7 +233,12 @@
         "why": "Ma première véritable initiation à la progression sur glacier et à l'escalade de glace, dans l'un des plus grands champs de glace d'Amérique du Nord.",
         "challenge": "Apprendre à faire confiance aux crampons et au piolet sur la glace glaciaire, les crevasses donnant un vrai poids à chaque pas.",
         "moment": "Se tenir sur la glace bleue au cœur de Wrangell-St. Elias, un paysage sans équivalent parmi tous ceux que j'avais parcourus jusque-là.",
-        "lesson": "L'escalade de glace et la vigilance face aux crevasses sont des compétences fondamentales à acquérir tôt, avant de s'attaquer à des sommets glaciaires plus imposants."
+        "lesson": "L'escalade de glace et la vigilance face aux crevasses sont des compétences fondamentales à acquérir tôt, avant de s'attaquer à des sommets glaciaires plus imposants.",
+        "conditions": [
+          "Crampons et piolet",
+          "Cascade de glace",
+          "Escalade en crevasse"
+        ]
       },
       "mt-shasta-helen-lake-2022": {
         "title": "Mont Shasta",
@@ -382,7 +247,10 @@
         "why": "Une ascension d'entraînement pour développer des compétences en progression sur glacier et en crampons avant des objectifs plus ambitieux.",
         "challenge": "Les conditions du jour nous ont forcés à faire demi-tour avant le lac Helen, un rappel que le sommet est optionnel, la sécurité ne l'est pas.",
         "moment": "S'exercer à l'auto-arrêt et à la technique des crampons sur le champ de neige sous le sommet.",
-        "lesson": "Faire demi-tour avant le sommet reste une ascension réussie si cela préserve la sécurité de l'équipe."
+        "lesson": "Faire demi-tour avant le sommet reste une ascension réussie si cela préserve la sécurité de l'équipe.",
+        "conditions": [
+          "Crampons et piolet"
+        ]
       },
       "mt-whitney-2022": {
         "title": "Mont Whitney",
@@ -390,7 +258,11 @@
         "why": "Le plus haut sommet des États-Unis continentaux, et une suite logique après le Shasta pour tester l'endurance en altitude.",
         "challenge": "Une longue ascension non technique où la forme physique et la gestion du rythme comptaient plus que le moindre passage technique.",
         "moment": "Gérer l'altitude avec aisance malgré une journée qui s'étirait en longueur.",
-        "lesson": "L'endurance et la gestion du rythme portent une ascension autant que la compétence technique."
+        "lesson": "L'endurance et la gestion du rythme portent une ascension autant que la compétence technique.",
+        "conditions": [
+          "Ascension non technique",
+          "Bonne tolérance à l’altitude"
+        ]
       },
       "half-dome-2022": {
         "title": "Half Dome",
@@ -398,7 +270,11 @@
         "why": "Une randonnée d'une journée emblématique de Yosemite, couronnée par la voie de câbles exposée menant au sommet.",
         "challenge": "La dernière portion sur le dôme de granit, assistée par câbles, exigeait des nerfs solides plutôt que du matériel technique.",
         "moment": "Atteindre le sommet de Half Dome avec la vallée de Yosemite déployée en contrebas.",
-        "lesson": "L'exposition, plus que l'altitude ou la cotation technique, est parfois la véritable épreuve d'une ascension."
+        "lesson": "L'exposition, plus que l'altitude ou la cotation technique, est parfois la véritable épreuve d'une ascension.",
+        "conditions": [
+          "Ascension non technique",
+          "Bonne tolérance à l’altitude"
+        ]
       },
       "mt-kilimanjaro": {
         "title": "Mont Kilimandjaro",
@@ -406,15 +282,26 @@
         "why": "Le plus haut sommet d'Afrique, et ma première ascension de style expédition sur plusieurs jours au-dessus de 5 000 mètres.",
         "challenge": "Six jours de gain d'altitude constant, avec la montée finale raide vers le pic Uhuru mettant l'endurance à l'épreuve dans l'air raréfié.",
         "moment": "Regarder le lever du soleil depuis le sommet après une montée nocturne à travers les éboulis raides jusqu'au bord du cratère.",
-        "lesson": "Une acclimatation lente et régulière sur plusieurs jours paie davantage que la seule forme physique brute."
+        "lesson": "Une acclimatation lente et régulière sur plusieurs jours paie davantage que la seule forme physique brute.",
+        "conditions": [
+          "Ascension non technique",
+          "Passages raides",
+          "Bonne tolérance à l’altitude"
+        ]
       },
       "mt-everest-base-camp": {
         "title": "Camp de base de l'Everest",
         "location": "Népal",
         "why": "Un trek jusqu'au pied de la plus haute montagne du monde, à travers la vallée du Khumbu et ses villages sherpas.",
         "challenge": "Dix jours de gain d'altitude cumulé et des nuits à -15 °C, avec des sections de sentier raides mettant l'endurance à l'épreuve chaque jour.",
-        "moment": "Se tenir au camp de base avec la cascade de glace du Khumbu qui s'élève au-dessus, l'Everest lui-même enfin en vue.",
-        "lesson": "Les treks en altitude sur plusieurs jours récompensent la patience : le corps a besoin de temps, pas de force, pour s'adapter."
+        "moment": "Le 18 avril 2023, je suis arrivée au camp de base de l’Everest. Le lendemain, je suis partie avant l’aube pour le Kala Patthar. De là, j’ai vu les premiers rayons de soleil toucher le sommet de l’Everest.",
+        "lesson": "Les treks en altitude sur plusieurs jours récompensent la patience : le corps a besoin de temps, pas de force, pour s'adapter.",
+        "conditions": [
+          "Ascension non technique",
+          "Passages raides",
+          "Bonne tolérance à l’altitude",
+          "−15°C"
+        ]
       },
       "kala-patthar": {
         "title": "Kala Patthar",
@@ -422,7 +309,12 @@
         "why": "Le point le plus élevé du trek du camp de base de l'Everest, gravi le lendemain de l'arrivée au camp de base pour la meilleure vue sur l'Everest lui-même.",
         "challenge": "L'altitude la plus élevée que j'avais atteinte jusqu'alors, lors d'une montée raide avant l'aube dans le froid.",
         "moment": "Voir la lumière du lever du soleil frapper le sommet de l'Everest depuis le point de vue de Kala Patthar.",
-        "lesson": "L'effort supplémentaire au-delà du camp de base en vaut la peine pour la perspective qu'il offre sur toute la chaîne."
+        "lesson": "L'effort supplémentaire au-delà du camp de base en vaut la peine pour la perspective qu'il offre sur toute la chaîne.",
+        "conditions": [
+          "Ascension non technique",
+          "Passages raides",
+          "Bonne tolérance à l’altitude"
+        ]
       },
       "mt-shasta-helen-lake-2023": {
         "title": "Mont Shasta",
@@ -431,7 +323,14 @@
         "why": "Un retour au Shasta pour s'entraîner à la progression en cordée et au sauvetage en crevasse, des compétences que la précédente tentative n'avait pas exigées.",
         "challenge": "La météo nous a de nouveau écartés du sommet, mais l'entraînement technique était le véritable objectif de cette ascension.",
         "moment": "S'exercer aux manœuvres de sauvetage en avalanche et en crevasse en cordée, directement sur la montagne plutôt qu'en salle de classe.",
-        "lesson": "Les compétences de sauvetage ne deviennent réelles qu'une fois pratiquées dans de véritables conditions de montagne."
+        "lesson": "Les compétences de sauvetage ne deviennent réelles qu'une fois pratiquées dans de véritables conditions de montagne.",
+        "conditions": [
+          "Progression en cordée",
+          "Passages raides",
+          "Crampons et piolet",
+          "Secours en avalanche et en crevasse",
+          "Entraînement à l’arrêt d’une glissade"
+        ]
       },
       "mt-whitney-2023": {
         "title": "Mont Whitney",
@@ -439,7 +338,12 @@
         "why": "Une deuxième tentative sur le Whitney, cette fois par une voie plus raide et plus technique, pour s'appuyer sur les ascensions d'entraînement précédentes.",
         "challenge": "La neige raide et un risque d'avalanche persistant ont forcé l'équipe à faire demi-tour avant le sommet.",
         "moment": "Effectuer des exercices de sauvetage en avalanche sur les pentes du Whitney, comme partie intégrante de l'ascension elle-même.",
-        "lesson": "Une ascension technique n'a pas besoin de se terminer au sommet pour en valoir la peine."
+        "lesson": "Une ascension technique n'a pas besoin de se terminer au sommet pour en valoir la peine.",
+        "conditions": [
+          "Crampons et piolet",
+          "Passages raides",
+          "Exercice de secours en avalanche"
+        ]
       },
       "mt-rainier-muir-camp-no-summit-conditions": {
         "title": "Mont Rainier",
@@ -448,7 +352,17 @@
         "why": "Un volcan glaciaire gravi avec une amie pour développer des compétences en cordée et en nœuds avant des objectifs plus ambitieux comme l'Aconcagua.",
         "challenge": "Nous nous sommes arrêtées au camp Muir plutôt que de pousser vers le sommet, des températures de -10 °C et une progression glaciaire raide mettant la cordée à l'épreuve.",
         "moment": "Faire des nœuds d'escalade et pratiquer l'auto-arrêt sur le glacier du Rainier, aux côtés d'une amie proche.",
-        "lesson": "Développer des compétences techniques avec le bon partenaire compte plus que de courir après chaque sommet."
+        "lesson": "Développer des compétences techniques avec le bon partenaire compte plus que de courir après chaque sommet.",
+        "conditions": [
+          "Ascension en groupe",
+          "Progression en cordée",
+          "Passages raides",
+          "Crampons et piolet",
+          "Entraînement à l’arrêt d’une glissade",
+          "Nœuds d’escalade",
+          "−10°C",
+          "Avec un ami"
+        ]
       },
       "aconcagua": {
         "title": "Aconcagua",
@@ -456,7 +370,15 @@
         "why": "Le plus haut sommet en dehors de l'Asie, et la plus grande épreuve à ce jour de tout ce qui avait été construit lors des ascensions d'entraînement sur le Shasta, le Whitney et le Rainier.",
         "challenge": "Deux semaines et demie en altitude, des températures de -30 °C le jour du sommet, et une équipe réduite à seulement 3 personnes sur 12 au sommet.",
         "moment": "Se tenir au sommet du plus haut pic des Amériques, l'une des trois seules personnes du groupe à y être arrivées.",
-        "lesson": "Sur les grandes montagnes, c'est la montagne et la météo qui décident qui atteint le sommet, pas seulement la forme physique ou la détermination."
+        "lesson": "Sur les grandes montagnes, c'est la montagne et la météo qui décident qui atteint le sommet, pas seulement la forme physique ou la détermination.",
+        "conditions": [
+          "Ascension en groupe",
+          "Passages raides",
+          "−30°C",
+          "Crampons",
+          "Bonne tolérance à l’altitude",
+          "3 sur 12 au sommet"
+        ]
       },
       "mt-baker": {
         "title": "Mont Baker",
@@ -464,7 +386,18 @@
         "why": "Un volcan des Cascades fortement englacé, et une occasion de mettre pleinement à profit les compétences en cordée et en sauvetage affinées sur l'Aconcagua.",
         "challenge": "Naviguer dans des champs de crevasses en cordée par des températures de -15 °C, avec toute la palette de nœuds et de techniques de sauvetage mobilisée.",
         "moment": "Atteindre le sommet au sein d'une cordée bien organisée après deux jours de progression glaciaire technique.",
-        "lesson": "L'accumulation régulière de compétences techniques au fil d'ascensions plus modestes rend les grands sommets glaciaires accessibles."
+        "lesson": "L'accumulation régulière de compétences techniques au fil d'ascensions plus modestes rend les grands sommets glaciaires accessibles.",
+        "conditions": [
+          "Ascension en groupe",
+          "Progression en cordée",
+          "Passages raides",
+          "Crampons et piolet",
+          "Secours en avalanche et en crevasse",
+          "Entraînement à l’arrêt d’une glissade",
+          "Nœuds d’escalade",
+          "Huit, papillon, prusik",
+          "−15°C"
+        ]
       },
       "half-dome-2024": {
         "title": "Half Dome",
@@ -472,7 +405,12 @@
         "why": "Un retour sur un sentier familier, cette fois en solo, pour tester mon autonomie sur une ascension déjà réalisée avec d'autres.",
         "challenge": "Gérer le rythme, la navigation et la prise de décision entièrement seule, sans personne avec qui partager la charge.",
         "moment": "Se tenir seule au sommet, après avoir pris chaque décision sur la montagne par moi-même.",
-        "lesson": "Faire en solo une voie déjà connue construit une confiance différente de celle acquise en groupe."
+        "lesson": "Faire en solo une voie déjà connue construit une confiance différente de celle acquise en groupe.",
+        "conditions": [
+          "Ascension en solo",
+          "Ascension non technique",
+          "Bonne tolérance à l’altitude"
+        ]
       },
       "mt-whitney-2024": {
         "title": "Mont Whitney",
@@ -480,7 +418,13 @@
         "why": "Un retour en solo en fin de saison pour enfin atteindre le sommet du Whitney, après deux tentatives précédentes stoppées par les conditions.",
         "challenge": "Camper seule par une nuit à -25 °C avant une montée raide, dépendante des crampons, jusqu'au sommet.",
         "moment": "Atteindre enfin le sommet du Whitney en solo, après deux tentatives précédentes restées en deçà du sommet.",
-        "lesson": "La persévérance à travers plusieurs tentatives, et la volonté d'y retourner seule, c'est ce qui permet de conclure un sommet."
+        "lesson": "La persévérance à travers plusieurs tentatives, et la volonté d'y retourner seule, c'est ce qui permet de conclure un sommet.",
+        "conditions": [
+          "Ascension en solo",
+          "Passages raides",
+          "Crampons et piolet",
+          "Bivouac à −25 °C"
+        ]
       },
       "mt-shasta": {
         "title": "Mont Shasta",
@@ -488,7 +432,13 @@
         "why": "Une troisième tentative sur le Shasta, cette fois en solo, pour enfin conclure un sommet qui m'avait repoussée deux fois auparavant.",
         "challenge": "Une montée éprouvante de 16 heures, de nuit puis de jour, seule, sur un terrain très raide.",
         "moment": "Atteindre le sommet du Shasta après 16 heures sur la montagne, la troisième tentative ayant enfin été la bonne.",
-        "lesson": "Certains sommets demandent plusieurs tentatives, et c'est souvent la tentative en solo qui finit par réussir."
+        "lesson": "Certains sommets demandent plusieurs tentatives, et c'est souvent la tentative en solo qui finit par réussir.",
+        "conditions": [
+          "Ascension en solo",
+          "Passages très raides",
+          "Crampons et piolet",
+          "16 heures de nuit et de jour"
+        ]
       },
       "breithorn": {
         "title": "Breithorn",
@@ -496,7 +446,12 @@
         "why": "Un 4000 suisse gravi en guise d'échauffement et d'étape d'acclimatation avant le Mont Blanc deux jours plus tard.",
         "challenge": "Progression glaciaire encordée en équipe de 2x3, avec des passages raides exigeant un travail minutieux aux crampons.",
         "moment": "Atteindre mon premier sommet alpin de 4000 mètres, avec le massif du Mont Blanc visible au loin.",
-        "lesson": "Une ascension d'acclimatation plus courte juste avant un objectif plus ambitieux rend plus gérable la journée plus difficile qui suit."
+        "lesson": "Une ascension d'acclimatation plus courte juste avant un objectif plus ambitieux rend plus gérable la journée plus difficile qui suit.",
+        "conditions": [
+          "Passages raides",
+          "Crampons et piolet",
+          "Deux cordées de trois"
+        ]
       },
       "mont-blanc-via-trois-monts": {
         "title": "Mont Blanc via Trois Monts",
@@ -504,15 +459,27 @@
         "why": "Le plus haut sommet des Alpes, et l'aboutissement d'années passées à développer des compétences en glacier et en cordée sur le Rainier, le Baker et l'Aconcagua.",
         "challenge": "Une journée de sommet de 16 heures à sauter des crevasses, à gravir une paroi quasi verticale à quatre pattes, et à progresser encordée sur un terrain exposé de bout en bout.",
         "moment": "Se tenir sur le toit de l'Europe occidentale après la journée d'ascension la plus exigeante techniquement que j'aie jamais vécue.",
-        "lesson": "Les ascensions les plus difficiles sont celles où toutes les compétences apprises auparavant, le travail à la corde, la traversée de crevasses, l'endurance, entrent en jeu en même temps."
+        "lesson": "Les ascensions les plus difficiles sont celles où toutes les compétences apprises auparavant, le travail à la corde, la traversée de crevasses, l'endurance, entrent en jeu en même temps.",
+        "conditions": [
+          "Passages très raides",
+          "Sauts de crevasses, mur vertical et montée à quatre pattes",
+          "Crampons et piolet",
+          "16h",
+          "Deux cordées de trois"
+        ]
       },
       "mount-kosciuszko": {
         "title": "Mont Kosciuszko",
         "location": "Australie",
-        "why": "Le plus haut sommet du continent australien, et l'occasion d'ajouter à la liste le point culminant d'un septième continent.",
+        "why": "Sur le plus haut sommet de l’Australie continentale, un sentier m’a menée jusqu’en haut. Je me souviens surtout des rafales glaciales qui m’y ont accueillie.",
         "challenge": "Des vents froids et violents sur un sentier par ailleurs non technique ont fait de cette ascension une épreuve tonifiante plutôt que difficile.",
         "moment": "Atteindre le sommet du Kosciuszko dans de fortes rafales de vent, un contraste frappant avec les géants glaciaires gravis auparavant.",
-        "lesson": "Un sommet n'a pas besoin d'être technique pour en valoir la peine ; parfois, le vent et le froid suffisent à raconter toute l'histoire."
+        "lesson": "Un sommet n'a pas besoin d'être technique pour en valoir la peine ; parfois, le vent et le froid suffisent à raconter toute l'histoire.",
+        "conditions": [
+          "Ascension non technique",
+          "Passages raides",
+          "Rafales froides"
+        ]
       }
     },
     "continents": {
@@ -523,5 +490,166 @@
       "Europe": "Europe",
       "Australia": "Australie"
     }
+  },
+  "site": {
+    "exp": "Expéditions",
+    "about": "À propos",
+    "present": "aujourd’hui",
+    "adventurer": "Aventurière",
+    "goal": "Mon rêve est de gravir un sommet, de skier, de plonger et de courir un marathon sur chaque continent.",
+    "explore": "Découvrir les expéditions",
+    "scroll": "Faire défiler",
+    "landscape": "Choisir un paysage",
+    "sun": "Lever du soleil",
+    "snow": "Crêtes enneigées",
+    "stars": "Ciel étoilé",
+    "newest": "Plus récentes",
+    "oldest": "Plus anciennes",
+    "jump": "Choisir une ascension",
+    "skip": "Passer",
+    "timeline": "Chronologie des ascensions",
+    "previous": "Précédente",
+    "next": "Suivante",
+    "read": "Lire le récit",
+    "back": "Revenir à cette ascension sur la frise",
+    "turn": "Demi-tour",
+    "photo": "Photo",
+    "terrain": "Relief",
+    "scale": "Relief · hauteurs amplifiées",
+    "crop": "Recadrage",
+    "archive": "Archives et carte des ascensions",
+    "allAdv": "Toutes les aventures",
+    "top": "Haut de page",
+    "menu": "Menu",
+    "preview": "L’aperçu ne permet pas l’envoi de messages.",
+    "journal": "Carnet de voyage",
+    "world": "Autour du monde",
+    "All": "Tout",
+    "Countries": "Pays",
+    "Climbing": "Alpinisme",
+    "Diving": "Plongée",
+    "Running": "Course à pied",
+    "regions": "Pays et territoires",
+    "climbs": "Ascensions et treks",
+    "dives": "Carnet de plongée",
+    "runs": "Courses",
+    "search": "Chercher un pays ou une activité",
+    "year": "Année du voyage",
+    "years": "Toutes les années",
+    "undated": "Sans date",
+    "reset": "Réinitialiser",
+    "move": "Déplacez la carte",
+    "select": "Choisissez un lieu",
+    "none": "Aucun résultat. Essayez une autre année.",
+    "here": "À cet endroit",
+    "visits": "Visites",
+    "depth": "Profondeur maximale",
+    "open": "Afficher le globe",
+    "close": "Masquer le globe",
+    "note": "Visites par pays. Les points indiquent les sommets, les courses et les sites de plongée.",
+    "pb": "Record personnel",
+    "four": "Quatre plongées",
+    "life": "Entre deux ascensions",
+    "beyond": "Au-delà des sommets",
+    "sea": "À ski et sous l’eau",
+    "peace": "Je ne me suis jamais sentie aussi vivante, aussi présente et aussi sereine qu’en montagne. Dans la pente, mon monde tient en un souffle et un pas.",
+    "hope": "Ce calme m’a portée dans les moments difficiles. Je suis allée plus loin que je ne l’imaginais. J’aimerais qu’un de mes récits vous donne envie de sortir, même sur un sentier près de chez vous.",
+    "race": "En 2026, j’ai couru 44,6 km sur la Great Ocean Road puis les marathons de Sydney et Melbourne. À Melbourne, j’ai battu mon record en 5:19:56. J’ai aussi terminé plusieurs semi-marathons et mon premier triathlon sprint.",
+    "water": "Où grimper, où skier et que cache l’eau ? En tant que PADI Divemaster, la dernière question compte autant que les deux autres quand je prépare un voyage.",
+    "updated": "Dernière mise à jour"
+  },
+  "story": {
+    "title": "Mon histoire",
+    "roots": "Je m’appelle Izabela et je viens de Slovaquie. J’ai vu le soleil se lever au Kilimandjaro et passé le Nouvel An sur l’Aconcagua. Pourtant, la montagne dont je parle le plus se trouve en Californie.",
+    "tries": "Trois tentatives au mont Shasta",
+    "first": "La première fois, nous nous sommes arrêtés sous le lac Helen. Nous avons appris à freiner une chute sur la neige avant de faire demi-tour. Cette journée compte aussi.",
+    "second": "Je suis revenue en cordée. La météo nous a encore privés du sommet. Sur place, nous avons travaillé le secours en avalanche et en crevasse.",
+    "third": "Je suis revenue seule. Je connaissais déjà les premières pentes. Après seize heures de montée, de nuit puis de jour, j’ai enfin atteint le sommet.",
+    "quote": "Je garde aussi dans mon carnet les jours où j’ai fait demi-tour. Ils racontent la moitié de l’histoire.",
+    "question": "De quelle ascension aimeriez-vous en savoir plus ?"
+  },
+  "outdoors": {
+    "running": "Course à pied",
+    "skiing": "À ski",
+    "diving": "Sous l’eau",
+    "image": "Photo d’illustration",
+    "snow": "J’ai skié sur quatre continents, des Alpes au Japon, des Rocheuses à l’Australie et à la Nouvelle-Zélande.",
+    "water": "Je suis PADI Divemaster. Mon carnet me ramène des eaux froides de Monterey et de Silfra aux récifs de Polynésie française et des Fidji.",
+    "start": "Mes débuts",
+    "trail": "En décembre 2015, j’ai gravi plus de mille marches de pierre sur le chemin de l’Inca au Pérou. À 4 200 mètres, je me suis retournée. Le sentier disparaissait dans la forêt de nuages. Jusqu’alors, j’étais montée si haut en voiture ou en téléphérique. Cette fois, je pouvais suivre des yeux le chemin parcouru à pied.",
+    "ice": "Trois ans après, je remontais des marches de pierre dans la jungle colombienne vers Ciudad Perdida. Puis, en Alaska, sur la glace bleue du glacier Root, j’ai appris à faire confiance aux pointes de mes crampons. Je voulais voir où elles me mèneraient.",
+    "alps": "En juin 2025, le Breithorn a été mon premier 4 000 dans les Alpes. Deux jours plus tard, je grimpais à quatre pattes sur le mont Blanc. En seize heures, j’ai compris tout ce que m’avaient apporté les entraînements sur les glaciers de l’État de Washington.",
+    "visited": "Destination visitée",
+    "nepal": "Le 18 avril 2023, je suis arrivée au camp de base de l’Everest. Le lendemain, je suis partie avant l’aube pour le Kala Patthar. De là, j’ai vu les premiers rayons de soleil toucher le sommet de l’Everest.",
+    "andes": "J’ai passé le Nouvel An dans les Andes. Nous étions douze au départ en décembre. Le 2 janvier 2024, nous étions trois au sommet, à 6 962 mètres. Je n’étais jamais montée aussi haut.",
+    "whitney": "Trois tentatives, trois souvenirs. Une longue journée en altitude, un exercice de secours en avalanche puis une nuit seule sous la tente à −25 °C. En novembre 2024, j’ai enfin atteint le sommet en solo.",
+    "dome": "En 2022, j’ai gravi la paroi câblée en groupe. En 2024, j’y suis retournée seule. Je connaissais le granit et la vue sur la vallée de Yosemite. Cette fois, chaque décision m’appartenait.",
+    "kos": "Sur le plus haut sommet de l’Australie continentale, un sentier m’a menée jusqu’en haut. Je me souviens surtout des rafales glaciales qui m’y ont accueillie."
+  },
+  "places": {
+    "p0": "Eau froide et forêts de laminaires près de la digue de Monterey.",
+    "p1": "Plongée à la pointe rocheuse de la Basse-Californie.",
+    "p4": "Plongée à la pointe rocheuse de la Basse-Californie.",
+    "p2": "Un tombant près de Pelican Rock dans la baie de Cabo.",
+    "p3": "Ici, la mer de Cortez rejoint le Pacifique.",
+    "p5": "Plongée en eau douce sur la rive ouest du lac Tahoe, dans la Sierra Nevada.",
+    "p6": "Plongée entre les îles volcaniques d’Hawaï.",
+    "p7": "Plongée entre les îles volcaniques d’Hawaï.",
+    "p8": "Les coraux bordent les côtes volcaniques noires de Tahiti.",
+    "p9": "Les coraux bordent les côtes volcaniques noires de Tahiti.",
+    "p10": "Les coraux bordent les côtes volcaniques noires de Tahiti.",
+    "p11": "Les crêtes de Moorea dominent le lagon.",
+    "p12": "Les crêtes de Moorea dominent le lagon.",
+    "p13": "Un récif sépare le lagon turquoise de Bora Bora du large.",
+    "p14": "Un récif sépare le lagon turquoise de Bora Bora du large.",
+    "p15": "Un récif sépare le lagon turquoise de Bora Bora du large.",
+    "p16": "Un récif sépare le lagon turquoise de Bora Bora du large.",
+    "p17": "À Quepos, la forêt rejoint les rochers de la côte pacifique.",
+    "p18": "À Quepos, la forêt rejoint les rochers de la côte pacifique.",
+    "p19": "Des formations coralliennes émergent du sable à Cozumel.",
+    "p21": "Des formations coralliennes émergent du sable à Cozumel.",
+    "p20": "Une partie de la barrière mésoaméricaine dans les Caraïbes mexicaines.",
+    "p23": "Une partie de la barrière mésoaméricaine dans les Caraïbes mexicaines.",
+    "p22": "Le récif de Santa Rosa plonge dans le grand bleu.",
+    "p24": "Le récif de Santa Rosa plonge dans le grand bleu.",
+    "p25": "Plongée sur un récif des Caraïbes au large du Yucatán.",
+    "p26": "Plongée sur un récif des Caraïbes au large du Yucatán.",
+    "p27": "L’eau de fonte traverse la lave avant de remplir la faille.",
+    "p28": "Plongée en Méditerranée le long des falaises de Crète.",
+    "p30": "Plongée en Méditerranée le long des falaises de Crète.",
+    "p31": "Plongée en Méditerranée le long des falaises de Crète.",
+    "p29": "Des fossiles d’éléphant ont donné leur nom à cette grotte immergée.",
+    "p32": "Plongée dans l’océan Indien, au large des coraux d’Afrique de l’Est.",
+    "p33": "Plongée dans l’océan Indien, au large des coraux d’Afrique de l’Est.",
+    "p34": "Plongée dans l’océan Indien, au large des coraux d’Afrique de l’Est.",
+    "p35": "Le récif de Mnemba se trouve au nord-est de Zanzibar.",
+    "p36": "Un dédale de coraux et de passages étroits dans les îles Yasawa.",
+    "p37": "Les hauts-fonds rejoignent les profondeurs de l’Atlantique.",
+    "p38": "Un semi-marathon en pleine nuit polaire au-delà du cercle arctique.",
+    "p39": "De Napa à Sonoma à travers les vignes.",
+    "p40": "Un semi-marathon là où la baie rejoint le Pacifique.",
+    "p41": "Mon premier festival de course à Melbourne au printemps austral.",
+    "p42": "Un semi-marathon d’automne au bord de la baie de Corio.",
+    "p43": "De Lorne à Apollo Bay, j’ai dépassé la distance du marathon en longeant la côte.",
+    "p44": "Du Harbour Bridge à la ligne d’arrivée devant l’Opéra.",
+    "p45": "À Melbourne, j’ai gagné près de sept minutes sur mon temps de Sydney.",
+    "p46": "L’hiver parmi les eucalyptus du plateau de Bogong.",
+    "p47": "À Hotham, le village se trouve sur la crête au-dessus des pistes.",
+    "p48": "Plusieurs domaines entourent le lac Wakatipu dans les Alpes du Sud.",
+    "p49": "À ski au-dessus des lacs d’Otago sur l’île du Sud.",
+    "p50": "L’air froid venu de la mer du Japon apporte la poudreuse à Hokkaido.",
+    "p51": "Une vallée de pistes sous les sommets des Alpes japonaises.",
+    "p52": "Chez moi, dans les Basses Tatras, les pistes descendent les deux versants du Chopok.",
+    "p53": "Longues descentes et villages de montagne dans les Alpes.",
+    "p54": "Longues descentes et villages de montagne dans les Alpes.",
+    "p55": "Longues descentes et villages de montagne dans les Alpes.",
+    "p56": "L’hiver dans la vallée de la Bow au cœur des Rocheuses canadiennes.",
+    "p57": "La face abrupte de Lone Mountain domine Big Sky dans le Montana.",
+    "p58": "Les tempêtes du Pacifique enneigent la chaîne des Cascades.",
+    "p59": "À Vail, la forêt laisse place à de vastes combes.",
+    "p60": "À ski au-dessus d’un canyon des monts San Juan dans le Colorado.",
+    "p61": "Les pistes serpentent au-dessus d’une ancienne ville minière du Wasatch.",
+    "p62": "Un sommet volcanique sur le versant est de la Sierra Nevada.",
+    "p63": "Le lac où j’ai plongé, vu cette fois depuis les pistes."
   }
 }

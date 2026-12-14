@@ -1,0 +1,756 @@
+.language {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  text-transform: uppercase;
+  font: bold 0.85rem Arial;
+  letter-spacing: 0.08em;
+  min-height: 44px;
+  padding: 0 8px;
+  white-space: nowrap;
+}
+.language select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  color: #101d2c;
+  background: white;
+}
+.language:focus-within {
+  outline: 2px solid #ffae70;
+}
+.expeditionHome header .language {
+  margin: 0 1vw 0 auto;
+}
+.expeditionHome header .contact {
+  margin-left: 0;
+}
+.expeditionHome header nav {
+  position: static;
+  transform: none;
+  margin: 0 auto;
+  padding-left: 6vw;
+}
+.expeditionHome .intro p {
+  max-width: 48em;
+}
+.expeditionHome .switchOrder {
+  color: #ffd3ae;
+  font-size: 0.94rem;
+  padding: 9px 0;
+  border-bottom: 1px solid #ffae70;
+  white-space: nowrap;
+}
+.expeditionHome .banner {
+  color: white;
+  background-position: 50% 46%;
+  background-size: cover;
+}
+.bannerText,
+.paper,
+.end > *,
+.end nav {
+  width: min(86%, 1120px);
+  margin-inline: auto;
+}
+.bannerText {
+  padding: clamp(24px, 4vw, 65px) 0 clamp(36px, 5vw, 75px);
+}
+.bannerText > a {
+  display: inline-block;
+  padding-bottom: 32px;
+  font-size: 0.92rem;
+}
+.bannerText > a:hover {
+  text-decoration: underline;
+}
+.expeditionHome .bannerText h1 {
+  font-size: clamp(2.8rem, 6.6vw, 6rem);
+  line-height: 0.98;
+  margin: 18px 0 0;
+  overflow-wrap: anywhere;
+}
+.interior {
+  font:
+    1rem/1.65 Arial,
+    sans-serif;
+  color: #101d2c;
+  background: #fff;
+  --sun: #ffae70;
+}
+.paper {
+  padding: clamp(35px, 5vw, 70px) 0 90px;
+  min-height: 42vh;
+  overflow-wrap: anywhere;
+}
+.paper .py-10 {
+  padding-block: 0;
+}
+.paper :is(h2, h3, .font-display),
+.end > div:first-child > a,
+.results strong {
+  font:
+    700 clamp(2rem, 3.4vw, 3.3rem) / 1.05 Barlow,
+    Arial,
+    sans-serif;
+  text-transform: uppercase;
+}
+.paper h3,
+.paper .font-display:not(h2) {
+  font-size: 1.65rem;
+}
+.paper :is(.resume, .profile) > h2 {
+  margin: 54px 0 22px;
+}
+.paper .lead,
+.bio p {
+  font-size: clamp(1.1rem, 1.45vw, 1.28rem);
+  max-width: 54em;
+  color: #344857;
+}
+.paper a:not(.actions a, .directory a, .atlas a) {
+  color: #894014;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-color: #eea263;
+}
+.paper a:hover {
+  opacity: 0.8;
+}
+.actions,
+.networks,
+.end nav,
+.totals {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.actions {
+  margin: 28px 0;
+}
+.actions > * {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 4px;
+  border: 1px solid #8695a3;
+  padding: 12px 18px;
+  font-weight: bold;
+  font-size: 0.94rem;
+  cursor: pointer;
+}
+.actions svg {
+  width: 19px;
+  height: 19px;
+}
+.actions svg:not([fill]) {
+  stroke: currentColor;
+  stroke-width: 1.7;
+  fill: none;
+}
+.actions > a:first-child,
+.actions [aria-pressed='true'],
+.actions > *:hover,
+.paper form button {
+  background: #101d2c;
+  color: white;
+  border-color: #101d2c;
+}
+.actions > a:first-child:hover,
+.paper form button:hover {
+  background: var(--sun);
+  color: #101d2c;
+}
+.results,
+.credentials,
+.clientList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+.results {
+  background: #101d2c;
+  color: white;
+  padding: clamp(20px, 3vw, 42px);
+  font-size: 0.96rem;
+  line-height: 1.48;
+}
+.results strong {
+  display: block;
+  color: #ffb67d;
+  margin-bottom: 12px;
+}
+.resume summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  list-style: none;
+}
+.resume summary::-webkit-details-marker {
+  display: none;
+}
+.resume summary:after {
+  content: '+';
+  font-size: 1.5rem;
+}
+.resume details[open] summary:after {
+  content: '−';
+}
+.resume summary .text-sm {
+  color: #894014;
+  letter-spacing: 0.04em;
+}
+.resume details > div {
+  color: #344857;
+}
+.clientList,
+.credentials {
+  gap: 0 24px;
+}
+.clientList li,
+.credentials li {
+  border-bottom: 1px solid #d3dde2;
+  padding: 14px 0;
+}
+.credentials {
+  grid-template-columns: 1fr 1fr;
+}
+.credentials li {
+  display: flex;
+  gap: 10px;
+}
+.credentials li:before {
+  content: '✓';
+  color: #924519;
+}
+.end {
+  background: #0e1c2b;
+  color: white;
+  padding: 60px 0;
+}
+.end > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.end span,
+.end a:hover {
+  color: var(--sun);
+}
+.end nav,
+.networks {
+  gap: 15px 28px;
+  padding-top: 28px;
+}
+.networks {
+  font-size: 0.9rem;
+  color: #c3d0dd;
+  margin-top: 30px;
+  border-top: 1px solid #ffffff42;
+}
+.bio {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 6vw;
+  align-items: center;
+  margin-bottom: 60px;
+}
+.bio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  max-height: 620px;
+}
+.bio p {
+  margin-top: 20px;
+}
+.profile blockquote,
+.ski {
+  border-left: 3px solid var(--sun);
+  padding: 12px 28px;
+  font-size: 1.23rem;
+  margin-top: 45px;
+  max-width: 52rem;
+}
+.directory {
+  margin-top: 46px;
+}
+.directory a {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 4vw;
+  padding: 32px 2vw;
+  border-top: 1px solid #c2ced8;
+}
+.directory a:hover {
+  background: #fff5ee;
+}
+.directory span {
+  font-size: 1.8rem;
+}
+.directory svg {
+  color: #894014;
+}
+.paper form {
+  max-width: 680px;
+  margin-top: 28px;
+}
+.paper form :is(input, textarea, button) {
+  border-radius: 4px;
+}
+.paper form :is(input, textarea) {
+  border: 1px solid #99aabb;
+}
+.paper form button {
+  cursor: pointer;
+  padding: 14px 24px;
+}
+.totals {
+  gap: 15px 30px;
+  margin-bottom: 32px;
+}
+.totals b {
+  font:
+    700 2rem Barlow,
+    sans-serif;
+  margin-right: 4px;
+}
+.paper .atlasPreview h2 {
+  font-size: 2rem;
+}
+.paper .peakPhoto img {
+  width: 100%;
+}
+.paper .relief,
+.paper .peakPhoto {
+  background: #101d2c;
+  color: white;
+}
+.paper .relief a,
+.paper .peakPhoto a {
+  color: white !important;
+}
+@media (max-width: 1100px) {
+  .expeditionHome header nav {
+    padding-left: 0;
+  }
+}
+@media (max-width: 1030px) {
+  .expeditionHome header nav {
+    position: absolute;
+    left: 0;
+    padding: 18px;
+  }
+}
+@media (max-width: 900px) {
+  .results,
+  .clientList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .bio {
+    grid-template-columns: 1fr;
+  }
+  .bio img {
+    max-height: 460px;
+    max-width: 450px;
+  }
+  .expeditionHome .journeyBar > .label {
+    display: none;
+  }
+  .expeditionHome .journeyText p {
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .expeditionHome .intro .label {
+    font-size: clamp(0.6rem, 2.65vw, 0.75rem);
+    letter-spacing: 0.045em;
+  }
+}
+@media (max-width: 600px) {
+  .paper,
+  .bannerText,
+  .end > *,
+  .end nav {
+    width: 89%;
+  }
+  .credentials {
+    grid-template-columns: 1fr;
+  }
+  .expeditionHome header .contact {
+    font-size: 0.75rem;
+    max-width: 40vw;
+    text-align: center;
+    margin-right: 2px;
+    padding: 10px 6px;
+  }
+  .results {
+    gap: 20px 14px;
+    font-size: 0.85rem;
+  }
+  .results strong {
+    font-size: 1.7rem;
+  }
+  .paper .sm\:grid-cols-5 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .expeditionHome .journeyText p {
+    -webkit-line-clamp: 4;
+  }
+  .expeditionHome .journeyText h2 {
+    font-size: clamp(1.6rem, 7.3vw, 2.4rem);
+    overflow-wrap: anywhere;
+  }
+  .journeyBar select {
+    min-width: 0;
+  }
+  .journeyBody {
+    min-height: 0;
+  }
+  .end > div:first-child > a {
+    font-size: 1.5rem;
+  }
+}
+@media print {
+  .interior .banner {
+    background: none !important;
+    color: black;
+  }
+  .bannerText,
+  .paper {
+    width: 100%;
+    padding: 0;
+  }
+  .bannerText > a,
+  .actions,
+  .resume summary:after {
+    display: none;
+  }
+  .expeditionHome .bannerText h1 {
+    font-size: 25pt;
+  }
+  .results {
+    background: none;
+    color: black;
+    padding: 0;
+  }
+  .results strong {
+    color: black;
+    font-size: 18pt;
+  }
+  .paper .resume h2 {
+    margin: 20pt 0 8pt;
+    font-size: 18pt;
+  }
+}
+@media (max-width: 780px) {
+  .paper .atlasPreview h2 {
+    font-size: 1.45rem;
+  }
+  .atlas .yearLine input {
+    flex-basis: 100%;
+    order: 4;
+  }
+  .atlas .yearLine {
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 0.85rem;
+  }
+}
+@media (max-height: 740px) and (max-width: 900px) {
+  .expeditionHome .journeyText p {
+    -webkit-line-clamp: 2;
+  }
+  .terrainInset canvas {
+    max-height: 12svh;
+  }
+}
+
+.returns,
+.storyContact,
+.offTrail {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5vw;
+  margin-top: 56px;
+  padding-top: 54px;
+  border-top: 1px solid #c2ced8;
+}
+.returns ol {
+  margin: 32px 0 0 7px;
+  padding-left: 29px;
+  border-left: 1px solid #c2753d;
+}
+.returns li {
+  position: relative;
+  margin-top: 26px;
+}
+.returns li:before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: -36px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #ffae70;
+  box-shadow: 0 0 0 4px white;
+}
+.returns li a,
+.offTrail a {
+  display: inline-block;
+  margin: 0 16px 8px 0;
+  font-weight: 700;
+}
+.returns .peakPhoto img {
+  aspect-ratio: 3/2;
+  object-fit: cover;
+}
+.returns blockquote {
+  font:
+    700 clamp(1.65rem, 2.6vw, 2.4rem)/1.15 Barlow,
+    sans-serif;
+  margin: 28px 0;
+}
+.offTrail {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3vw;
+  padding: 32px 0 50px;
+  margin: 0 0 45px;
+  border-bottom: 1px solid #c2ced8;
+}
+.offTrail p,
+.storyContact p {
+  margin: 18px 0;
+  color: #344857;
+}
+.storyContact form {
+  margin: 0;
+}
+@media (max-width: 820px) {
+  .returns,
+  .storyContact,
+  .offTrail {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+.expeditionHome header .mark {
+  width: 86px;
+  height: auto;
+}
+.expeditionHome header .language,
+.expeditionHome header .contact,
+form .trailSubmit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 32px;
+  border: 1px solid #ffffff60;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.expeditionHome header .language {
+  background: #0b1c314a;
+  backdrop-filter: blur(12px);
+  padding: 0 13px;
+  font-size: 0.79rem;
+}
+.expeditionHome header .contact,
+form .trailSubmit {
+  background: #ffb57c;
+  border-color: transparent;
+  color: #0b2134;
+  font-weight: 700;
+}
+.expeditionHome header .language:hover,
+.expeditionHome header .contact:hover,
+form .trailSubmit:hover {
+  background: #fff;
+  color: #101d2c;
+}
+.expeditionHome header svg,
+form .trailSubmit svg {
+  flex-shrink: 0;
+}
+@media (max-width: 1100px) {
+  .expeditionHome header nav {
+    padding-left: 0;
+  }
+}
+@media (max-width: 650px) {
+  .expeditionHome header .mark {
+    width: 60px;
+  }
+  .expeditionHome header .language,
+  .expeditionHome header .contact {
+    gap: 5px;
+    min-height: 38px;
+    padding: 5px 9px;
+    font-size: 0.73rem;
+  }
+  .expeditionHome header .contact svg {
+    width: 21px;
+  }
+  .expeditionHome header .language svg:first-child {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  .expeditionHome header .contact svg {
+    display: none;
+  }
+  .expeditionHome header .mark {
+    width: 48px;
+  }
+}
+.siteStamp {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 28px;
+  color: #bdcbdb;
+}
+.siteStamp small {
+  font-size: 0.79rem;
+}
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+.expeditionHome header .brandMark .mark {
+  width: 68px;
+  height: auto;
+}
+.expeditionHome header .language {
+  font:
+    700 1.05rem/1 Barlow,
+    Arial,
+    sans-serif;
+  letter-spacing: 0.03em;
+  padding: 0;
+  z-index: 5;
+}
+.expeditionHome header .langTrigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 13px;
+  text-transform: uppercase;
+}
+.languageMenu {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  background: #101d2c;
+  border: 1px solid #ffffff33;
+  box-shadow: 0 12px 35px #09152e44;
+  padding: 6px;
+  width: 182px;
+  border-radius: 16px;
+}
+.expeditionHome header .languageMenu button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 12px;
+  color: white;
+  font:
+    700 1.05rem/1.1 Barlow,
+    Arial,
+    sans-serif;
+  border-radius: 10px;
+}
+.languageMenu button span {
+  font-size: 0.84rem;
+  text-transform: uppercase;
+  color: #ffb57c;
+}
+.expeditionHome
+  header
+  .languageMenu
+  button:is(:hover, :focus-visible, [aria-pressed='true']) {
+  background: #ffffff18;
+  color: #ffb57c;
+}
+@media (max-width: 650px) {
+  .expeditionHome header .brandMark .mark {
+    width: 48px;
+  }
+  .expeditionHome header .langTrigger {
+    padding: 0 8px;
+    min-height: 36px;
+    gap: 5px;
+  }
+  .languageMenu {
+    right: -60px;
+  }
+}
+.adventureHub {
+  --ink: #101d2c;
+}
+.interior:has(.adventureHub) {
+  background: #101d2c;
+  color: white;
+}
+.interior:has(.adventureHub) .banner {
+  background-position: center 45%;
+}
+.adventureHub .directory {
+  margin-top: 40px;
+}
+.adventureHub .directory a {
+  color: white;
+  border-color: #ffffff33;
+  padding: 30px 1vw;
+  gap: 3vw;
+  transition: background 0.25s;
+}
+.adventureHub .directory a:hover {
+  background: #ffffff0b;
+}
+.adventureHub .directory svg,
+.adventureHub .directory span,
+html .paper .adventureHub .text-accent {
+  color: var(--sun);
+}
+.adventureHub .directory h2 {
+  font:
+    700 clamp(2.2rem, 4vw, 3.9rem)/1 Barlow,
+    Arial,
+    sans-serif;
+  margin: 0 0 8px;
+}
+.adventureHub .directory p,
+html .paper .adventureHub .text-muted {
+  color: #d5dee8;
+}
+.adventureHub .font-display {
+  font-size: 2.25rem !important;
+}
+@media (max-width: 639px) {
+  .adventureHub > .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .adventureHub .directory svg {
+    width: 30px;
+  }
+  .adventureHub .directory a {
+    gap: 15px;
+  }
+}

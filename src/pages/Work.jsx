@@ -1,110 +1,127 @@
+import { date } from '../i18n/format';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import SectionHeading from '../components/SectionHeading';
-import ExperienceTimeline from '../components/ExperienceTimeline';
-import CareerTimeline from '../components/CareerTimeline';
-import CompanyLogoBadge from '../components/CompanyLogoBadge';
-import Quote from '../components/Quote';
-import { BriefcaseIcon } from '../components/AdventureIcons';
-import certifications from '../data/certifications';
 import experience from '../data/experience';
 import clients from '../data/clients';
-import executiveSummary, { summary } from '../data/executiveSummary';
-
+import certifications from '../data/certifications';
+import social from '../data/social';
 export default function Work() {
-  const { t } = useTranslation();
-
+  const { t, i18n } = useTranslation();
   return (
-    <div className="space-y-20 py-10">
-      <Link
-        to="/"
-        className="group inline-flex items-center gap-3 text-accent transition-opacity hover:opacity-80"
-      >
-        <BriefcaseIcon className="h-10 w-10" />
-        <span className="text-xs font-semibold uppercase tracking-[0.2em] group-hover:underline">
-          {t('work.eyebrow')}
-        </span>
-      </Link>
-      <SectionHeading
-        title={t('work.title')}
-        subtitle={t('work.subtitle')}
-      />
-
-      <section>
-        <h2 className="font-display text-2xl font-medium">{t('work.clientsHeading')}</h2>
-        <ul className="mt-6 flex flex-wrap gap-2">
-          {clients.map((client) => (
-            <li
-              key={client}
-              className="flex items-center gap-2 rounded-full border border-stone/40 px-4 py-2 text-sm font-semibold dark:border-charcoal"
-            >
-              <CompanyLogoBadge company={client} className="h-6 w-6 text-xs" />
-              {client}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section>
-        <h2 className="font-display text-2xl font-medium">{t('work.executiveSummaryHeading')}</h2>
-        <p className="mt-4 max-w-3xl text-ink/70 dark:text-stone">{summary}</p>
-        <ul className="mt-6 space-y-3">
-          {executiveSummary.map((item) => (
-            <li key={item} className="flex gap-3 text-ink/70 dark:text-stone">
-              <span className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-accent" />
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section>
-        <h2 className="font-display text-2xl font-medium">{t('work.experienceHeading')}</h2>
-        <div className="mt-6">
-          <CareerTimeline items={experience} />
-        </div>
-        <div className="mt-10">
-          <ExperienceTimeline items={experience} />
-        </div>
-      </section>
-
-      <section>
-        <h2 className="font-display text-2xl font-medium">{t('work.certificationsHeading')}</h2>
-        <ul className="mt-6 flex flex-wrap gap-2">
-          {certifications.map((cert) => (
-            <li
-              key={cert.name}
-              className="rounded-full border border-stone/40 px-4 py-2 text-sm font-semibold dark:border-charcoal"
-            >
-              {cert.name}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="border-t border-stone/40 pt-16 dark:border-charcoal">
-        <SectionHeading
-          eyebrow={t('leadership.eyebrow')}
-          title={t('leadership.title')}
-          subtitle={t('leadership.subtitle')}
-        />
-        <div className="mt-6 max-w-3xl space-y-4 text-ink/70 dark:text-stone">
-          <p>{t('leadership.p1')}</p>
-          <p>{t('leadership.p2')}</p>
-        </div>
-        <div className="mt-8">
-          <Quote>{t('leadership.quote')}</Quote>
-        </div>
-        <div className="mt-10 max-w-3xl">
-          <h3 className="font-display text-xl font-medium">{t('leadership.teamHeading')}</h3>
-          <p className="mt-3 text-ink/70 dark:text-stone">{t('leadership.teamText')}</p>
-        </div>
-        <div className="mt-8 max-w-3xl">
-          <h3 className="font-display text-xl font-medium">{t('leadership.programsHeading')}</h3>
-          <p className="mt-3 text-ink/70 dark:text-stone">{t('leadership.programsText')}</p>
-        </div>
-      </section>
-
-    </div>
+    <article className="resume">
+      <p className="lead">{t('site.summary')}</p>
+      <div className="actions print:hidden">
+        <a href={social.linkedin}>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="5" cy="5" r="2.2" />
+            <path d="M3 9h4v12H3zM10 9h4v1.5c3-3.6 8-2 8 3V21h-4v-6.5c0-3-4-3-4 0V21h-4z" />
+          </svg>
+          LinkedIn
+        </a>
+        <Link to="/contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m3 6 9 7 9-7" />
+          </svg>
+          {t('contact.sendButton')}
+        </Link>
+        <button onClick={() => window.print()}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 9V2h12v7M6 18H2V9h20v9h-4M6 14h12v8H6zM18 11h1" />
+          </svg>
+          {t('site.print')}
+        </button>
+      </div>
+      <h2>{t('work.executiveSummaryHeading')}</h2>
+      <ul className="results">
+        {['loyalty', 'deal', 'users', 'portfolio'].map((k, i) => (
+          <li key={k}>
+            <strong>
+              {
+                [
+                  '$30M',
+                  '40%',
+                  (20000).toLocaleString(i18n.resolvedLanguage),
+                  '$82M+',
+                ][i]
+              }
+            </strong>
+            {t('site.' + k)}
+          </li>
+        ))}
+      </ul>
+      <h2>{t('work.experienceHeading')}</h2>
+      {experience.map((e, i) => {
+        const key = 'experience.items.' + e.slug;
+        const list = ['achievements', 'responsibilities'].flatMap((k) =>
+          t(key + '.' + k, { returnObjects: true, defaultValue: [] }),
+        );
+        return (
+          <details
+            key={e.slug}
+            open={i === 0}
+            className="border-b border-stone/50 py-5"
+          >
+            <summary className="cursor-pointer">
+              <span className="inline-block align-middle w-[90%]">
+                <span className="block text-sm">
+                  {e.period
+                    .split(' - ')
+                    .map((v) =>
+                      date(
+                        v === 'Present'
+                          ? v
+                          : v.slice(-4) +
+                              '-' +
+                              String(
+                                1 +
+                                  'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'
+                                    .split(' ')
+                                    .indexOf(v.slice(0, 3)),
+                              ).padStart(2, '0'),
+                      ),
+                    )
+                    .join(' – ')}{' '}
+                  · {e.company}
+                </span>
+                <span className="block text-xl font-bold">
+                  {t(key + '.role')}
+                </span>
+              </span>
+            </summary>
+            <div className="max-w-3xl space-y-3 mt-4">
+              <p>{t(key + '.scope')}</p>
+              <ul className="pl-5 list-disc space-y-1">
+                {list.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ul>
+              <p className="text-sm font-semibold">
+                {e.technologies.join(' · ')}
+              </p>
+            </div>
+          </details>
+        );
+      })}
+      <h2>{t('leadership.eyebrow')}</h2>
+      <div className="grid md:grid-cols-2 gap-6">
+        <p>{t('leadership.teamText')}</p>
+        <p>{t('leadership.programsText')}</p>
+      </div>
+      <h2>{t('work.clientsHeading')}</h2>
+      <ul className="clientList">
+        {clients.map((c) => (
+          <li key={c} className="flex gap-2 items-center">
+            {c}
+          </li>
+        ))}
+      </ul>
+      <h2>{t('work.certificationsHeading')}</h2>
+      <ul className="credentials">
+        {certifications.map((c) => (
+          <li key={c.name}>{c.name}</li>
+        ))}
+      </ul>
+    </article>
   );
 }

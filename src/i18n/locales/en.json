@@ -1,14 +1,12 @@
 {
   "nav": {
     "home": "Home",
-    "work": "Experience",
     "leadership": "Leadership",
     "adventures": "Adventures",
     "worldMap": "World Map",
     "about": "About",
     "fieldNotes": "Field Notes",
-    "contact": "Contact",
-    "now": "Now"
+    "contact": "Contact"
   },
   "common": {
     "exploreArrow": "Explore →",
@@ -40,21 +38,12 @@
   "tagline": "Low on air, high on life.",
   "home": {
     "heroEyebrow": "Hi, I'm",
-    "heroTitle": "Architect by profession. Adventurer by instinct.",
-    "heroSubtitle": "I spend my professional life solving complex problems and my personal life looking for harder ones.",
-    "professionalEyebrow": "Professional",
-    "professionalTitle": "Enterprise architecture, built at scale",
-    "professionalSubtitle": "Enterprise Technical Architecture Director, focused on end-to-end enterprise architecture for global organizations.",
-    "personalEyebrow": "Personal",
-    "personalSubtitle": "PADI Divemaster, mountaineer, skier and traveler, 58 of 195 countries and counting.",
-    "quote": "Every step before this one led me here. I could never have imagined how fortunate I would be to experience all of this and meet so many interesting people along the way. Every step, every breath, every experience has shaped me and let me think bigger than ever before, always seeking what this beautiful world has to give.",
     "chipGlobal": "Global citizen",
     "chipDiver": "PADI Divemaster",
     "chipMountaineer": "Mountaineer",
     "chipSkier": "Skier",
     "chipRunner": "Marathon runner",
     "chipCountries": "58 of 195 countries",
-    "spotlightEyebrow": "Latest expedition",
     "calloutDiverLabel": "Diver",
     "calloutDiverLine": "Calm under pressure, at depth.",
     "calloutMountaineerLabel": "Mountaineer",
@@ -62,29 +51,10 @@
     "calloutSkierLabel": "Skier",
     "calloutSkierLine": "4 of 7 continents skied.",
     "calloutRunnerLabel": "Runner",
-    "calloutRunnerLine": "Consistency over intensity.",
-    "closingQuote": "Stay curious enough to wonder what's possible, resilient enough to keep going when it isn't easy, and brave enough to find out. There is too much life to experience, too much world to explore, and too much within me yet to discover."
+    "calloutRunnerLine": "Consistency over intensity."
   },
   "about": {
-    "greeting": "Hi, I'm",
-    "accentLine": "Architect by profession. Adventurer by instinct.",
-    "locationLine": "A global citizen, always on the move across time zones.",
-    "p1": "For more than a decade, I have been helping global organisations solve complex business challenges through technology. My career has been built at the intersection of enterprise architecture, strategic consulting, and hands-on engineering, transforming ambitious business objectives into scalable, practical solutions that deliver measurable value.",
-    "p2": "As an <1>Enterprise Technical Architecture Director</1>, I partner with executives, business leaders, and delivery teams to design enterprise-scale digital transformation programs, with a focus on end-to-end enterprise architecture. My expertise spans Salesforce architecture, Quote-to-Cash, Revenue Lifecycle Management, CRM strategy, system integration, cloud platforms, and enterprise solution design across industries including Financial Services, Telecommunications, Manufacturing, SaaS, Analytics, and Professional Services.",
-    "p3": "I believe great architecture is never just about technology. It's about understanding people, aligning stakeholders, simplifying complexity, and creating systems that remain adaptable for years to come.",
-    "journey": "I consider myself a global citizen. I've lived and worked in Silicon Valley, California; London, UK; Zurich, Switzerland; San Francisco, California; and Melbourne, Australia, calling several countries home along the way. Each move meant starting a new life from scratch in a new country, which has made me highly adaptable and resilient, and given me a natural ease connecting with people from any background.",
-    "leadIntro": "The way I lead has been shaped just as much outside the office as inside it.",
-    "divemaster": "As a <1>PADI Divemaster</1>, I've learned that preparation, calm decision-making, and trust are essential when leading people in challenging environments. Overcoming fear starts in your head, and you simply never give up.",
-    "mountaineer": "As a <1>mountaineer</1>, I've experienced that meaningful achievements are built one deliberate step at a time. Success comes from resilience, planning, and adapting when conditions inevitably change, because everything is in your head: you face your fears and never give up.",
-    "marathon": "As a <1>marathon runner</1>, I've learned that consistency outperforms intensity. Long-term results come from discipline, persistence, and continuous improvement rather than quick wins. It's proof that everything is in your head: overcome the fear, and never give up.",
-    "continents": "Having <1>lived and worked across three continents</1>, I've developed a global perspective that allows me to collaborate effectively with diverse teams, understand different business cultures, and build strong relationships across organisations.",
-    "closing": "Because the best solutions don't simply solve today's problems. They create opportunities for tomorrow.",
-    "hook": "I have always been drawn to the edge of the familiar.",
-    "professional": "Professionally, that means solving complex problems, designing enterprise architectures, and leading people through ambiguity. Fifteen years in, I have learned to turn complexity into clarity, ideas into solutions, and challenges into possibilities.",
-    "personal": "Beyond technology, I seek a different kind of terrain: mountains, oceans, snow, unfamiliar places. As a PADI Divemaster, mountaineer, skier, climber and explorer, I have learned that resilience is built one difficult step at a time, that courage rarely means having no fear, and that the best views are usually earned.",
-    "sameInstinct": "Different worlds. The same instinct.",
-    "explore": "To explore. To understand. To push beyond what I thought was possible.",
-    "horizon": "And to keep moving toward whatever lies beyond the horizon."
+    "hook": "I have always been drawn to the edge of the familiar."
   },
   "adventures": {
     "eyebrow": "Adventures",
@@ -101,7 +71,6 @@
     "mountainsSubtitle": "6 of 7 continents climbed.",
     "divingSubtitle": "PADI Divemaster. 6 of 7 continents dived.",
     "skiingSubtitle": "4 of 7 continents skied.",
-    "empty": "[VERIFY: add expeditions for this category]",
     "divingCertsHeading": "Certifications",
     "summitted": "Summitted",
     "reached": "Reached",
@@ -134,36 +103,10 @@
     "moment": "The moment",
     "lesson": "Lesson"
   },
-  "leadership": {
-    "eyebrow": "Leadership",
-    "title": "Calm decisions, made under real pressure",
-    "subtitle": "How the same instincts that hold up on a rock face or a dive show up in how I lead teams.",
-    "p1": "Great architecture is never just about technology. It's about understanding people, aligning stakeholders, simplifying complexity, and creating systems that remain adaptable for years to come.",
-    "p2": "In my current role, I lead critical program components end to end: client negotiations, SOW development, executive steering committees, and project governance, while orchestrating global, multi-regional programs across both waterfall and agile delivery.",
-    "quote": "Preparation, calm decision-making, and trust are essential when leading people in challenging environments.",
-    "teamHeading": "Team leadership",
-    "teamText": "I manage a team of 10 direct reports, and mentor Solution and Technical Architects as well as delivery teams of up to 80 people, building consulting capability and technical depth across the organization.",
-    "programsHeading": "Programs and initiatives",
-    "programsText": "I've led multiple pro bono AI for Good initiatives, deploying Agentforce and Data Cloud solutions to expand educational access for students from underinvested communities."
-  },
-  "work": {
-    "eyebrow": "Work",
-    "title": "Enterprise Architecture and Leadership",
-    "subtitle": "A selection of the problems I've been trusted to solve. Client and implementation details are anonymized or generalized to respect confidentiality.",
-    "clientsHeading": "Clients I've worked with",
-    "executiveSummaryHeading": "Executive summary",
-    "experienceHeading": "Experience",
-    "certificationsHeading": "Certifications"
-  },
   "fieldNotes": {
     "eyebrow": "Field Notes",
     "title": "Notes from the field and the office",
     "subtitle": "Short writing on architecture, leadership and adventure, where they overlap more than you'd think."
-  },
-  "now": {
-    "eyebrow": "Now",
-    "title": "What I'm doing right now",
-    "subtitle": "Updated periodically. Not a full timeline, just the current state."
   },
   "contact": {
     "title": "Contact",
@@ -178,7 +121,7 @@
     "sendingButton": "Sending...",
     "removeButton": "Remove",
     "successMessage": "Your email was sent! I'll get back to you soon.",
-    "errorMessage": "Something went wrong sending your message. Please try again or email me directly.",
+    "errorMessage": "Your message could not be sent. Please try again later.",
     "nameRequired": "Name is required.",
     "emailRequired": "Email is required.",
     "emailInvalid": "Please enter a valid email address.",
@@ -198,99 +141,6 @@
   "languages": {
     "heading": "Languages",
     "subtitle": "This site is available in the following languages."
-  },
-  "experience": {
-    "items": {
-      "salesforce-technical-architect-director": {
-        "role": "Technical Architect Director",
-        "scope": "Trusted advisor and strategic consultant for enterprise clients in Australia, leading technical and enterprise architecture across multi-cloud, multi-workstream Salesforce transformation programs.",
-        "responsibilities": [
-          "Define system architecture landscapes, identify gaps between current and desired end-states, and translate business goals into Salesforce ecosystem solutions",
-          "Lead client negotiations, SOW development, executive steering committees, and program governance",
-          "Mentor Solution and Technical Architects and delivery teams across engagements"
-        ],
-        "achievements": [
-          "Extended technical architecture leadership to Australian engagements including Telstra Health and Safe Transport Victoria"
-        ]
-      },
-      "salesforce-director-solution-consulting": {
-        "role": "Director, Solution Consulting",
-        "scope": "Trusted advisor and strategic consultant for enterprise clients, orchestrating global, multi-regional Salesforce transformation programs and leading technical and enterprise architecture across multi-cloud, multi-workstream engagements.",
-        "responsibilities": [
-          "Lead client negotiations, SOW development, executive steering committees, and program governance",
-          "Define system architecture landscapes, identify gaps between current and desired end-states, and translate business goals into Salesforce ecosystem solutions",
-          "Manage a team of 10 direct reports; mentor Solution and Technical Architects and delivery teams of up to 80 people"
-        ],
-        "achievements": [
-          "Spearheaded a $30M Loyalty Management re-platforming initiative, automating processes toward a planned 30% cost reduction",
-          "Directed three $1.5M workstreams, reducing deal processing time by 40% through optimized decision-making KPIs",
-          "Engaged C-suite stakeholders on Apps & Home Page Strategy, Account 360, and Account Planning initiatives",
-          "Orchestrated product roadmap prioritization across a contract portfolio exceeding $82M",
-          "Appointed Capability Stream Lead, a Director-level position overseeing capability teams through the full delivery lifecycle from strategic planning to sign-off",
-          "Recognized with an Agent of Change award for driving meaningful, AI-led transformation",
-          "Led the Professional Services Employee Advisory Council (PEAC) 'Voice of the Field' effort, running roundtables across the ANZ delivery team and turning evidence-based feedback into concrete focus areas for the organization",
-          "Led pro bono AI for Good initiatives, deploying Agentforce and Data Cloud to expand educational access for underinvested communities"
-        ]
-      },
-      "salesforce-sr-manager-solution-consulting": {
-        "role": "Sr. Manager, Solution Consulting",
-        "scope": "Led enterprise program strategy and solution consulting for global accounts, driving business transformation aligned with Salesforce best practices.",
-        "responsibilities": [
-          "Orchestrated global, multi-regional programs aligning strategic client objectives with technology capabilities",
-          "Implemented change management strategies and new operational models for business transformation",
-          "Established an enterprise-wide process standardization framework across program operations"
-        ],
-        "achievements": [
-          "Delivered business transformation resulting in accelerated turnaround times and a 20% operational cost reduction"
-        ]
-      },
-      "salesforce-sr-solution-architect": {
-        "role": "Sr. Solution Architect",
-        "scope": "Provided expert guidance on integration architecture, data migration strategy, and source control implementation across Salesforce engagements.",
-        "responsibilities": [
-          "Led discovery sessions, defined business requirements, and produced detailed system and functional designs",
-          "Documented business processes and system designs using process flow diagrams, UML, and sequence diagrams"
-        ],
-        "achievements": []
-      },
-      "apttus-sr-solution-architect": {
-        "role": "Sr. Solution Architect (progressing from Business Analyst / Configuration Engineer)",
-        "scope": "Directed full-lifecycle Apttus implementations across Configure Price Quote (CPQ), Billing Management, and Contract Lifecycle Management (CLM), based in London, UK and San Mateo, CA.",
-        "responsibilities": [
-          "Served as Enterprise Solution Architect for a global rollout replacing legacy systems with a unified platform for 20,000 users across 80+ countries",
-          "Orchestrated quoting lifecycle optimization supporting 11 integrations, 50,000 products, and 80 configurator instances",
-          "Managed client negotiations, SOW development, resource allocation, and project reporting"
-        ],
-        "achievements": []
-      },
-      "apttus-financial-analyst": {
-        "role": "Financial Analyst / T&E Deployment Lead",
-        "scope": "Led enterprise travel and expense solution implementation in San Mateo, CA, including global policy deployment and system administration.",
-        "responsibilities": [
-          "Directed revenue recognition initiatives and quarterly close processes",
-          "Developed an analytics suite for revenue tracking, commission analysis, and budget variance reporting"
-        ],
-        "achievements": []
-      },
-      "accenture-analyst-programmer": {
-        "role": "Analyst Programmer",
-        "scope": "Strategized and implemented testing procedures for an insurance quoting tool in Bratislava, Slovakia.",
-        "responsibilities": [
-          "Collaborated with development teams to ensure accessibility and clarity of testing results",
-          "Tracked defects to resolution and maintained an up-to-date defect repository"
-        ],
-        "achievements": []
-      },
-      "ibm-contract-review-analyst": {
-        "role": "Contract Review Analyst / Accounting Analyst / Operational Support",
-        "scope": "Conducted contract reviews ensuring accurate revenue recognition for complex transactions, in Bratislava, Slovakia.",
-        "responsibilities": [
-          "Executed accounting adjustments for non-standard terms per financial regulations",
-          "Established revenue and cost recognition frameworks, delivering profitability analyses with executive-level insights"
-        ],
-        "achievements": []
-      }
-    }
   },
   "locations": {
     "items": {
@@ -413,7 +263,7 @@
         "location": "Nepal",
         "why": "A trek to the foot of the world's highest mountain, through the Khumbu valley and its Sherpa villages.",
         "challenge": "Ten days of cumulative altitude gain and -15 C nights, with steep trail sections testing stamina daily.",
-        "moment": "Standing at Base Camp with the Khumbu Icefall rising above, Everest itself finally in view.",
+        "moment": "I reached Everest Base Camp on 18 April 2023. Before dawn the next morning, I was on my way up Kala Patthar. That extra climb gave me the view I’d come for, the first sunlight on the summit of Everest.",
         "lesson": "Multi-day altitude treks reward patience; the body needs time, not force, to adapt."
       },
       "kala-patthar": {
@@ -509,7 +359,7 @@
       "mount-kosciuszko": {
         "title": "Mount Kosciuszko",
         "location": "Australia",
-        "why": "The highest peak on the Australian mainland, and a chance to add a seventh continent high point to the list.",
+        "why": "On the highest mountain on mainland Australia, I could follow a trail all the way to the top. What I remember most is the cold wind that caught me as I reached the summit.",
         "challenge": "Cold, gusty winds on an otherwise non-technical trail made for a bracing rather than a difficult climb.",
         "moment": "Summiting Kosciuszko into strong wind gusts, a stark contrast to the glaciated giants climbed before it.",
         "lesson": "Not every summit needs to be technical to be worth doing, sometimes the wind and cold are the whole story."
@@ -523,5 +373,166 @@
       "Europe": "Europe",
       "Australia": "Australia"
     }
+  },
+  "site": {
+    "exp": "Expeditions",
+    "about": "About me",
+    "present": "Present",
+    "adventurer": "Adventurer",
+    "goal": "My goal is to climb, ski, dive and run a marathon on every continent.",
+    "explore": "Explore expeditions",
+    "scroll": "Scroll to explore",
+    "landscape": "Choose a landscape",
+    "sun": "Sunrise",
+    "snow": "Snowy ridges",
+    "stars": "Starry sky",
+    "newest": "Newest first",
+    "oldest": "Oldest first",
+    "jump": "Jump to a climb",
+    "skip": "Skip timeline",
+    "timeline": "Climbing timeline",
+    "previous": "Previous",
+    "next": "Next",
+    "read": "Read the full entry",
+    "back": "Return to this climb on the timeline",
+    "turn": "Turnaround",
+    "photo": "Photo",
+    "terrain": "Terrain",
+    "scale": "Area terrain · vertical scale exaggerated",
+    "crop": "Cropped",
+    "archive": "Climbing archive & map",
+    "allAdv": "All adventures",
+    "top": "Back to top",
+    "menu": "Menu",
+    "preview": "Preview only. Your message was not sent.",
+    "journal": "Travel journal",
+    "world": "Across the world",
+    "All": "All",
+    "Countries": "Countries",
+    "Climbing": "Climbing",
+    "Diving": "Diving",
+    "Running": "Running",
+    "regions": "Countries and territories",
+    "climbs": "Climbs and treks",
+    "dives": "Dive log",
+    "runs": "Running events",
+    "search": "Find a country or activity",
+    "year": "Travel year",
+    "years": "All years",
+    "undated": "Undated",
+    "reset": "Reset",
+    "move": "Drag to move the map",
+    "select": "Select a place to explore",
+    "none": "No entries. Try another year.",
+    "here": "At this location",
+    "visits": "Visits",
+    "depth": "Maximum depth",
+    "open": "Show globe",
+    "close": "Hide globe",
+    "note": "Visits are grouped by country. Pins mark peaks, races and dive areas.",
+    "pb": "Personal best",
+    "four": "Four dives logged",
+    "life": "Life between climbs",
+    "beyond": "Beyond the peaks",
+    "sea": "On skis & underwater",
+    "peace": "I’ve never felt more alive, more present or more at peace than I do in the mountains. On a steep slope, my whole world gets small enough to fit into one breath and the next step.",
+    "hope": "That quiet has carried me through some of the hardest chapters of my life. I’ve gone further than I once imagined possible. If one of my stories gets you out the door, even for a walk on a trail close to home, I’d love that.",
+    "race": "In 2026 I ran 44.6 km along the Great Ocean Road, then Sydney and Melbourne. I finished Melbourne in 5:19:56, a personal best. I also ran several half marathons and completed my first sprint triathlon.",
+    "water": "When I’m planning a trip, I look for three things. What can I climb? Where can I ski? And what’s under the water? As a PADI Divemaster, I give the last question just as much thought as the first two.",
+    "updated": "Last updated"
+  },
+  "story": {
+    "title": "My story",
+    "roots": "I’m from Slovakia. I’ve watched the sun rise from Kilimanjaro and spent New Year’s on Aconcagua. But ask me which mountain I keep talking about and I’ll take you back to California.",
+    "tries": "Three tries on Mount Shasta",
+    "first": "My first climb ended below Helen Lake. We practised stopping a fall in the snow, then turned back. I still count that day.",
+    "second": "I came back with a rope team. The weather kept us off the summit again. This time we practised avalanche and crevasse rescue on the mountain.",
+    "third": "I went back alone. I knew the lower slopes by then. Sixteen hours of climbing, through the night and into daylight, finally took me to the top.",
+    "quote": "There’s a reason I keep the turnaround days in my climbing log. They’re half the story.",
+    "question": "Which part of a climb would you like to hear more about?"
+  },
+  "outdoors": {
+    "running": "Running",
+    "skiing": "On skis",
+    "diving": "Underwater",
+    "image": "Illustrative photo",
+    "snow": "I’ve skied on four continents. Winter has taken me from the Alps to the snow in Japan, across the Rockies and all the way to the Australian Alps and New Zealand.",
+    "water": "I’m a PADI Divemaster. My logbook takes me from the cold water of Monterey and Silfra to the reefs of French Polynesia and Fiji.",
+    "start": "Where it started",
+    "trail": "In December 2015, I climbed more than a thousand stone steps on the Inca Trail in Peru. At 4,200 metres, I turned around and saw the path disappear into the cloud forest below. Until then, I’d reached high places by car or cable car. On that pass, I could look down and trace the distance I’d covered on foot.",
+    "ice": "Three years later I was climbing stone steps again, this time through the Colombian jungle to Ciudad Perdida. Then came Alaska. On Root Glacier I traded those steps for blue ice and learned what it felt like to trust the points of my crampons. I wanted to find out where those skills could take me.",
+    "alps": "In June 2025, I climbed my first 4,000-metre peak in the Alps, the Breithorn. Two days later, on Mont Blanc, I was on all fours on a wall of ice. On that sixteen-hour day I finally understood just how much I’d brought home from all those practice days on the glaciers in Washington.",
+    "visited": "Visited",
+    "nepal": "I reached Everest Base Camp on 18 April 2023. Before dawn the next morning, I was on my way up Kala Patthar. That extra climb gave me the view I’d come for, the first sunlight on the summit of Everest.",
+    "andes": "I spent New Year’s high in the Andes. Twelve of us had set out in December. On 2 January 2024, three of us stood on the summit, 6,962 metres above sea level. I’d never been that high.",
+    "whitney": "Three trips, three different mountains in my memory. A long day at altitude, a steep slope where we practised avalanche rescue, then a night camping alone at −25°C. In November 2024 I finally reached the summit solo.",
+    "dome": "In 2022 I climbed the cables with company. When I came back in 2024, I was on my own. I knew the granite and the view over Yosemite Valley. This time every decision on the way up was mine.",
+    "kos": "On the highest mountain on mainland Australia, I could follow a trail all the way to the top. What I remember most is the cold wind that caught me as I reached the summit."
+  },
+  "places": {
+    "p0": "Cold Pacific water and kelp beside the Monterey breakwater.",
+    "p1": "Diving off the rocky southern tip of Baja California.",
+    "p4": "Diving off the rocky southern tip of Baja California.",
+    "p2": "A steep underwater wall near Pelican Rock in Cabo Bay.",
+    "p3": "Here the Sea of Cortez meets the open Pacific.",
+    "p5": "A freshwater dive high in the Sierra Nevada, on Tahoe’s western shore.",
+    "p6": "A Pacific dive among the volcanic islands of Hawaiʻi.",
+    "p7": "A Pacific dive among the volcanic islands of Hawaiʻi.",
+    "p8": "Beyond Tahiti’s black volcanic shores lies a fringe of coral.",
+    "p9": "Beyond Tahiti’s black volcanic shores lies a fringe of coral.",
+    "p10": "Beyond Tahiti’s black volcanic shores lies a fringe of coral.",
+    "p11": "Moorea’s mountain ridges rise straight above the lagoon.",
+    "p12": "Moorea’s mountain ridges rise straight above the lagoon.",
+    "p13": "A ring of reef separates Bora Bora’s turquoise lagoon from deep ocean.",
+    "p14": "A ring of reef separates Bora Bora’s turquoise lagoon from deep ocean.",
+    "p15": "A ring of reef separates Bora Bora’s turquoise lagoon from deep ocean.",
+    "p16": "A ring of reef separates Bora Bora’s turquoise lagoon from deep ocean.",
+    "p17": "Off Quepos, rainforest reaches the rocky Pacific coast.",
+    "p18": "Off Quepos, rainforest reaches the rocky Pacific coast.",
+    "p19": "Coral formations rise from the sand off Cozumel.",
+    "p21": "Coral formations rise from the sand off Cozumel.",
+    "p20": "Part of the Mesoamerican Reef in the Mexican Caribbean.",
+    "p23": "Part of the Mesoamerican Reef in the Mexican Caribbean.",
+    "p22": "The reef at Santa Rosa drops away into deep blue water.",
+    "p24": "The reef at Santa Rosa drops away into deep blue water.",
+    "p25": "A Caribbean reef dive off the Yucatán Peninsula.",
+    "p26": "A Caribbean reef dive off the Yucatán Peninsula.",
+    "p27": "Glacial meltwater filters through lava before filling the fissure.",
+    "p28": "A Mediterranean dive along the rocky coast of Crete.",
+    "p30": "A Mediterranean dive along the rocky coast of Crete.",
+    "p31": "A Mediterranean dive along the rocky coast of Crete.",
+    "p29": "Elephant fossils gave this submerged cave its name.",
+    "p32": "An Indian Ocean dive off East Africa’s coral coast.",
+    "p33": "An Indian Ocean dive off East Africa’s coral coast.",
+    "p34": "An Indian Ocean dive off East Africa’s coral coast.",
+    "p35": "The reef around Mnemba lies just northeast of Zanzibar.",
+    "p36": "A maze of coral and narrow passages in Fiji’s Yasawa Islands.",
+    "p37": "Shallow banks meet the deep Atlantic around these islands.",
+    "p38": "A winter half marathon above the Arctic Circle during polar night.",
+    "p39": "From Napa to Sonoma on roads lined with vineyards.",
+    "p40": "A half marathon where San Francisco Bay opens into the Pacific.",
+    "p41": "My first Melbourne running festival, in the Australian spring.",
+    "p42": "An autumn half marathon on Corio Bay in Victoria.",
+    "p43": "The coastal road from Lorne to Apollo Bay took me beyond marathon distance.",
+    "p44": "Across the Harbour Bridge and on to the Opera House finish.",
+    "p45": "Back in Melbourne, I took nearly seven minutes off my Sydney time.",
+    "p46": "Winter among the snow gums of Victoria’s Bogong High Plains.",
+    "p47": "At Hotham the village sits on the ridge above the runs.",
+    "p48": "Several ski areas surround Lake Wakatipu in the Southern Alps.",
+    "p49": "Skiing above the lakes of Otago on New Zealand’s South Island.",
+    "p50": "Cold air crossing the Sea of Japan brings deep powder to Hokkaido.",
+    "p51": "A valley of ski slopes beneath the peaks of the Japanese Alps.",
+    "p52": "Back home in the Low Tatras, the pistes run down both sides of Chopok.",
+    "p53": "Long descents and mountain villages in the European Alps.",
+    "p54": "Long descents and mountain villages in the European Alps.",
+    "p55": "Long descents and mountain villages in the European Alps.",
+    "p56": "Winter in the Bow Valley beneath the Canadian Rockies.",
+    "p57": "The steep face of Lone Mountain rises above Big Sky in Montana.",
+    "p58": "Pacific storms bring snow to the Cascade Range.",
+    "p59": "Vail’s forested slopes give way to wide open bowls.",
+    "p60": "Skiing above a box canyon in Colorado’s San Juan Mountains.",
+    "p61": "Ski trails weave through the Wasatch Range above an old mining town.",
+    "p62": "A volcanic summit on the eastern side of the Sierra Nevada.",
+    "p63": "The same alpine lake I’ve explored underwater, this time on skis."
   }
 }

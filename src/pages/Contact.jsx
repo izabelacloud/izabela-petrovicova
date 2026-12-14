@@ -1,7 +1,8 @@
+import RouteIcon from '../components/RouteIcon';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import PageHeading from '../components/PageHeading';
+
 import ContourDivider from '../components/ContourDivider';
 import CalendlyEmbed from '../components/CalendlyEmbed';
 import { validateEmail } from '../utils/helpers';
@@ -12,7 +13,7 @@ const SHOW_ATTACHMENTS = false;
 const SHOW_CALENDLY = false;
 const CALENDLY_URL = 'https://calendly.com/izabelapetrovicova';
 
-export default function Contact() {
+export default function Contact({ embedded = false }) {
   const { t } = useTranslation();
   const [formState, setFormState] = useState(initialState);
   const [errors, setErrors] = useState({});
@@ -22,14 +23,14 @@ export default function Contact() {
 
   function validate(state) {
     const nextErrors = {};
-    if (!state.name.trim()) nextErrors.name = t('contact.nameRequired');
+    if (!state.name.trim()) nextErrors.name = 'contact.nameRequired';
     if (!state.email.trim()) {
-      nextErrors.email = t('contact.emailRequired');
+      nextErrors.email = 'contact.emailRequired';
     } else if (!validateEmail(state.email)) {
-      nextErrors.email = t('contact.emailInvalid');
+      nextErrors.email = 'contact.emailInvalid';
     }
-    if (!state.subject.trim()) nextErrors.subject = t('contact.subjectRequired');
-    if (!state.message.trim()) nextErrors.message = t('contact.messageRequired');
+    if (!state.subject.trim()) nextErrors.subject = 'contact.subjectRequired';
+    if (!state.message.trim()) nextErrors.message = 'contact.messageRequired';
     return nextErrors;
   }
 
@@ -72,6 +73,10 @@ export default function Contact() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    if (!WEB3FORMS_ACCESS_KEY) {
+      setStatus('preview');
+      return;
+    }
     setStatus('sending');
     try {
       const data = new FormData();
@@ -88,7 +93,7 @@ export default function Contact() {
         body: data,
       });
       const result = await response.json();
-      if (result.success) {
+      if (response.ok && result.success) {
         setStatus('success');
         setFormState(initialState);
         setFiles([]);
@@ -108,12 +113,15 @@ export default function Contact() {
 
   return (
     <section>
-      <PageHeading title={t('contact.title')} subtitle={t('contact.subtitle')} />
+      {!embedded && <p className="lead">{t('contact.subtitle')}</p>}
 
       <form onSubmit={handleSubmit} noValidate className="max-w-lg space-y-5">
         {fields.map((field) => (
           <div key={field.name}>
-            <label htmlFor={field.name} className="mb-1.5 block text-sm font-semibold">
+            <label
+              htmlFor={field.name}
+              className="mb-1.5 block text-sm font-semibold"
+            >
               {t(`contact.${field.labelKey}`)}
             </label>
             <input
@@ -123,19 +131,27 @@ export default function Contact() {
               value={formState[field.name]}
               onChange={handleChange}
               aria-invalid={Boolean(errors[field.name])}
-              aria-describedby={errors[field.name] ? `${field.name}-error` : undefined}
+              aria-describedby={
+                errors[field.name] ? `${field.name}-error` : undefined
+              }
               className="w-full rounded-xl border border-black/10 bg-white px-4 py-2.5 outline-none transition-shadow focus:border-accent focus:ring-2 focus:ring-accent/30 dark:border-white/10 dark:bg-white/5"
             />
             {errors[field.name] && (
-              <p id={`${field.name}-error`} className="mt-1 text-sm text-red-500">
-                {errors[field.name]}
+              <p
+                id={`${field.name}-error`}
+                className="mt-1 text-sm text-red-500"
+              >
+                {t(errors[field.name])}
               </p>
             )}
           </div>
         ))}
 
         <div>
-          <label htmlFor="message" className="mb-1.5 block text-sm font-semibold">
+          <label
+            htmlFor="message"
+            className="mb-1.5 block text-sm font-semibold"
+          >
             {t('contact.messageLabel')}
           </label>
           <textarea
@@ -150,14 +166,16 @@ export default function Contact() {
           />
           {errors.message && (
             <p id="message-error" className="mt-1 text-sm text-red-500">
-              {errors.message}
+              {t(errors.message)}
             </p>
           )}
         </div>
 
         {SHOW_ATTACHMENTS && (
           <div>
-            <label className="mb-1.5 block text-sm font-semibold">{t('contact.attachmentsLabel')}</label>
+            <label className="mb-1.5 block text-sm font-semibold">
+              {t('contact.attachmentsLabel')}
+            </label>
             <label
               onDragOver={handleDragOver}
               onDragLeave={handleDragLeave}
@@ -168,7 +186,12 @@ export default function Contact() {
                   : 'border-black/10 dark:border-white/10'
               }`}
             >
-              <input type="file" multiple onChange={handleFileInputChange} className="hidden" />
+              <input
+                type="file"
+                multiple
+                onChange={handleFileInputChange}
+                className="hidden"
+              />
               <p className="text-sm text-ink/60 dark:text-stone">
                 {t('contact.dragDropText')}
               </p>
@@ -199,14 +222,21 @@ export default function Contact() {
         <button
           type="submit"
           disabled={status === 'sending'}
-          className="rounded-full bg-accent px-6 py-2.5 font-bold text-warm shadow-sm transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60"
+          className="trailSubmit rounded-full bg-accent px-6 py-2.5 font-bold text-ink shadow-sm transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60"
         >
-          {status === 'sending' ? t('contact.sendingButton') : t('contact.sendButton')}
+          <RouteIcon />{' '}
+          {status === 'sending'
+            ? t('contact.sendingButton')
+            : t('contact.sendButton')}
         </button>
 
+        <div role="status">
+          {status === 'preview' && <p>{t('site.preview')}</p>}
+        </div>
         <AnimatePresence>
           {status === 'success' && (
             <motion.p
+              role="status"
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
@@ -217,6 +247,7 @@ export default function Contact() {
           )}
           {status === 'error' && (
             <motion.p
+              role="status"
               initial={{ opacity: 0, y: -8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
@@ -233,8 +264,12 @@ export default function Contact() {
           <ContourDivider className="my-14 text-accent" />
 
           <div>
-            <h2 className="font-display text-2xl font-medium">{t('contact.scheduleHeading')}</h2>
-            <p className="mt-2 max-w-lg text-ink/60 dark:text-stone">{t('contact.scheduleSubtitle')}</p>
+            <h2 className="font-display text-2xl font-medium">
+              {t('contact.scheduleHeading')}
+            </h2>
+            <p className="mt-2 max-w-lg text-ink/60 dark:text-stone">
+              {t('contact.scheduleSubtitle')}
+            </p>
             <div className="mt-6">
               <CalendlyEmbed url={CALENDLY_URL} />
             </div>

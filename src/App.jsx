@@ -1,16 +1,16 @@
 import { useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
-import Navigation from './components/Navigation';
+import { motion } from 'framer-motion';
+import Banner from './components/Banner';
+import './pages/Interior.css';
 import Footer from './components/Footer';
+import ExpeditionHome from './pages/ExpeditionHome';
 import Home from './pages/Home';
-import Work from './pages/Work';
+import SportJourney from './pages/SportJourney';
 import Adventures from './pages/Adventures';
-import AdventureCategory from './pages/AdventureCategory';
 import ExpeditionDetail from './pages/ExpeditionDetail';
 import WorldMapPage from './pages/WorldMap';
-import DestinationDetail from './pages/DestinationDetail';
-import Now from './pages/Now';
+
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
@@ -28,29 +28,63 @@ function PageTransition({ children }) {
 }
 
 const routes = [
-  { path: '/', element: Home },
-  { path: '/work', element: Work },
+  { path: '/profile', element: Home },
+
   { path: '/adventures', element: Adventures },
-  { path: '/adventures/:category', element: AdventureCategory },
   { path: '/adventures/:category/:slug', element: ExpeditionDetail },
-  { path: '/destinations', element: WorldMapPage },
-  { path: '/destinations/:slug', element: DestinationDetail },
-  { path: '/now', element: Now },
   { path: '/contact', element: Contact },
 ];
 
 export default function App() {
   const location = useLocation();
+  const legacy = /^\/adventures\/mountains\/?$/.test(location.pathname);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [location.pathname]);
+    if (
+      location.pathname === '/' &&
+      location.hash === '#expeditions' &&
+      new URLSearchParams(location.search).has('climb')
+    )
+      return;
+    if (
+      location.pathname.startsWith('/adventures/') &&
+      location.search.includes('entry=')
+    )
+      return;
+    const target = document.getElementById(
+      legacy ? 'expeditions' : location.hash.slice(1),
+    );
+    if (target && (legacy || location.pathname === '/'))
+      target.scrollIntoView({
+        behavior: location.hash === '#expeditions' ? 'smooth' : 'instant',
+      });
+    else window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [location.pathname, location.hash, location.search, legacy]);
+
+  if (legacy || location.pathname === '/') return <ExpeditionHome />;
+  const sport = location.pathname.match(
+    /^\/adventures\/(diving|skiing|running)\/?$/,
+  )?.[1];
+  if (sport)
+    return (
+      <>
+        <SportJourney key={location.pathname + location.search} sport={sport} />
+        <Footer />
+      </>
+    );
+  if (location.pathname.startsWith('/destinations'))
+    return (
+      <>
+        <WorldMapPage key={location.key} />
+        <Footer />
+      </>
+    );
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <Navigation />
-      <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-10">
-        <AnimatePresence mode="wait">
+    <div className="interior">
+      <Banner />
+      <main className="paper">
+        <>
           <Routes location={location} key={location.pathname}>
             {routes.map(({ path, element: Element }) => (
               <Route
@@ -72,7 +106,7 @@ export default function App() {
               }
             />
           </Routes>
-        </AnimatePresence>
+        </>
       </main>
       <Footer />
     </div>
